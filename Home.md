@@ -2,3 +2,4 @@
 * [[rorosyd Hack Night info|rorosyd hack night]]
 * [[Rails buglist|bug list]]
 * [[Get a Mentor / Be a Mentor|mentoring]] ([[Available Mentors]])
+* [[tips for giving a talk]]
