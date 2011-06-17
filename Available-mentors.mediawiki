@@ -1,0 +1,15 @@
+If you're open to being a mentor, add your name below. Just to make it a bit more of a useful list, maybe add whether you're looking just for paid mentoring or free mentoring.
+
+{| 
+! Name !! Free !! Paid !! Swap !! Have !! Want !! Contact
+|- 
+| [http://freelancing-gods.com Pat Allan] || Yes || Yes || &nbsp; || &nbsp; || &nbsp; || Via [http://twitter.com/pat twitter] or email (pat at my domain dot com).
+|- 
+| [http://lindsaar.net Mikel Lindsaar] || Yes || Yes || &nbsp; || &nbsp; || &nbsp; || Via [http://twitter.com/raasdnil twitter] or email (mikel at my domain dot net).
+|- 
+| [http://rhnh.net Xavier Shay] || Yes || Yes || &nbsp; || &nbsp; || &nbsp; || Via [http://twitter.com/xshay twitter] or email (xavier at my domain dot net).
+|- 
+| [http://pythonic.com.au/ Nicholas Jefferson] || &nbsp; || Yes || Yes || PostgreSQL, Ruby || * || Via email (nicholas at my domain dot com dot au).
+|- 
+| [http://avantbard.com Gabe Hollombe] || Yes || Yes || &nbsp; || &nbsp; || &nbsp; || Via [http://twitter.com/gabehollombe twitter] or email (gabe at my domain dot com).
+|}
