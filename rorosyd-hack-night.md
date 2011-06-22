@@ -16,7 +16,7 @@ BYO drinks, we're gonna order in pizzas, bring $10 to split the cost pizza
 01. Josh Price "@joshprice": http://twitter.com/joshprice
 02. Tim McEwan "@tjmcewan": http://twitter.com/tjmcewan
 03. Sten Pittet "@stenpittet": http://twitter.com/stenpittet
-04. 
+04. Mark Kinkade "@pagetribe": http://twitter.com/pagetribe
 05. 
 06. 
 07. 
