@@ -19,7 +19,7 @@ BYO drinks, we're gonna order in pizzas, bring $10 to split the cost pizza
 04. Mark Kinkade "@pagetribe": http://twitter.com/pagetribe
 05. Leonard Garvey "@lgarvey": http://twitter.com/lgarvey
 06. Nicholas Jefferson
-07. 
+07. Ryan Bigg "@ryanbigg": http://twitter.com/ryanbigg
 08. 
 09. 
 10. 
