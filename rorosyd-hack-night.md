@@ -20,7 +20,7 @@ BYO drinks, we're gonna order in pizzas, bring $10 to split the cost pizza
 05. Leonard Garvey "@lgarvey": http://twitter.com/lgarvey
 06. Nicholas Jefferson
 07. Ryan Bigg "@ryanbigg": http://twitter.com/ryanbigg
-08. 
+08. Chris Darroch "@chrisdarroch": http://twitter.com/chrisdarroch
 09. 
 10. 
 11. 
