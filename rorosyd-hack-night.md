@@ -13,14 +13,14 @@ BYO drinks, we're gonna order in pizzas, bring $10 to split the cost pizza
 
 ### Names
 
-01. Josh Price "@joshprice": http://twitter.com/joshprice
-02. Tim McEwan "@tjmcewan": http://twitter.com/tjmcewan
-03. Sten Pittet "@stenpittet": http://twitter.com/stenpittet
-04. Mark Kinkade "@pagetribe": http://twitter.com/pagetribe
-05. Leonard Garvey "@lgarvey": http://twitter.com/lgarvey
+01. Josh Price ([@joshprice](http://twitter.com/joshprice))
+02. Tim McEwan ([@tjmcewan](http://twitter.com/tjmcewan))
+03. Sten Pittet ([@stenpittet](http://twitter.com/stenpittet))
+04. Mark Kinkade ([@pagetribe](http://twitter.com/pagetribe))
+05. Leonard Garvey ([@lgarvey](http://twitter.com/lgarvey))
 06. Nicholas Jefferson
-07. Ryan Bigg "@ryanbigg": http://twitter.com/ryanbigg
-08. Chris Darroch "@chrisdarroch": http://twitter.com/chrisdarroch
+07. Ryan Bigg ([@ryanbigg](http://twitter.com/ryanbigg))
+08. Chris Darroch ([@chrisdarroch](http://twitter.com/chrisdarroch))
 09. 
 10. 
 11. 
