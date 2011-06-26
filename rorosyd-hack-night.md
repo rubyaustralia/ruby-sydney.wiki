@@ -21,7 +21,7 @@ BYO drinks, we're gonna order in pizzas, bring $10 to split the cost pizza
 06. Nicholas Jefferson
 07. Ryan Bigg ([@ryanbigg](http://twitter.com/ryanbigg))
 08. Chris Darroch ([@chrisdarroch](http://twitter.com/chrisdarroch))
-09. 
+09. Rob Howard ([@damncabbage](http://twitter.com/damncabbage))
 10. 
 11. 
 12. 
