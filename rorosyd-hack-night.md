@@ -23,7 +23,7 @@ BYO drinks, we're gonna order in pizzas, bring $10 to split the cost pizza
 08. Chris Darroch ([@chrisdarroch](http://twitter.com/chrisdarroch))
 09. Rob Howard ([@damncabbage](http://twitter.com/damncabbage))
 10. Julio Cesar ([@julio_ody](http://twitter.com/julio_ody))
-11. 
+11. Chelsea Robb ([@chelsearobb](http://twitter.com/chelsearobb))
 12. 
 13. 
 14. 
