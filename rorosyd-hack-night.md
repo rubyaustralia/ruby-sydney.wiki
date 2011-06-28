@@ -19,11 +19,10 @@ beer/wine & pizza supplied by [ISF](http://isf.uts.edu.au)
 03. Mark Kinkade ([@pagetribe](http://twitter.com/pagetribe))
 04. Leonard Garvey ([@lgarvey](http://twitter.com/lgarvey))
 05. Nicholas Jefferson
-06. Ryan Bigg ([@ryanbigg](http://twitter.com/ryanbigg))
-07. Chris Darroch ([@chrisdarroch](http://twitter.com/chrisdarroch))
-08. Rob Howard ([@damncabbage](http://twitter.com/damncabbage))
-09. Julio Cesar ([@julio_ody](http://twitter.com/julio_ody))
-10. Chelsea Robb ([@chelsearobb](http://twitter.com/chelsearobb))
+06. Chris Darroch ([@chrisdarroch](http://twitter.com/chrisdarroch))
+07. Rob Howard ([@damncabbage](http://twitter.com/damncabbage))
+08. Julio Cesar ([@julio_ody](http://twitter.com/julio_ody))
+09. Chelsea Robb ([@chelsearobb](http://twitter.com/chelsearobb))
 11. 
 12. 
 13. 
