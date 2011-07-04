@@ -2,9 +2,8 @@
 
 ## Presentations (15min)
 
-* You - Your Talk
+* Lightning Dave Bolton - Sneak peek into Westfield
 * Andrew Harvey - Test Driven Search Development
-* You - Your Talk
 
 ## Lightning Talks (5min)
 
