@@ -3,7 +3,7 @@
 ## Presentations (15min)
 
 * You - Your Talk
-* You - Your Talk
+* Andrew Harvey - Test Driven Search Development
 * You - Your Talk
 
 ## Lightning Talks (5min)
