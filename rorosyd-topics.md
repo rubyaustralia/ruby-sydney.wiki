@@ -2,7 +2,7 @@
 
 ## Presentations (15min)
 
-* Lightning Dave Bolton - Sneak peek into Westfield
+* Lightning Dave Bolton - Sneak peek into Westfield and Ruby in the enterprise
 * Andrew Harvey - Test Driven Search Development
 
 ## Lightning Talks (5min)
