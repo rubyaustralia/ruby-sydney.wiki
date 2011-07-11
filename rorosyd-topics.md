@@ -4,6 +4,7 @@
 
 * Lightning Dave Bolton - Sneak peek into Westfield and Ruby in the enterprise
 * Andrew Harvey - Test Driven Search Development
+* Mikel Lindsaar - There be magic in Rails (multiple dynamic per instance database connections)
 
 ## Lightning Talks (5min)
 
