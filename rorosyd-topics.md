@@ -9,5 +9,5 @@
 ## Lightning Talks (5min)
 
 * Richard Heycock - Unicorn
-* You - Your Talk
+* Nicholas Jefferson - Ruby metaprogramming...
 * You - Your Talk
