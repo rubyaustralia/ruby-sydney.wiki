@@ -22,7 +22,7 @@ drinks & pizza supplied by [Ninefold](http://ninefold.com)
 05. Keith Pitty ([@keithpitty](http://twitter.com/keithpitty))
 06. Mikel Lindsaar ([@raasdnil](http://twitter.com/raasdnil))
 07. Ryan Bigg ([@ryanbigg](http://twitter.com/ryanbigg))
-08. 
+08. Andrew Grimm ([@andrewjgrimm](http://twitter.com/andrewjgrimm))
 09. 
 10. 
 11. 
