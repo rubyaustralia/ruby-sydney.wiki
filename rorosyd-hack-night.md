@@ -27,8 +27,8 @@ drinks & pizza supplied by [Ninefold](http://ninefold.com)
 10. Mark Wotton ([@mwotton](http://twitter.com/mwotton))
 11. Lisi Schappi ([@lisibet](http://twitter.com/lisibet))
 12. Sam Cavenagh
-13. 
-14. 
+13. Filippo Vitale ([@filippovitale](http://twitter.com/filippovitale))
+14. Felix Tjandrawibawa ([@cemeng](http://twitter.com/cemeng))
 15. 
 16. 
 17. 
