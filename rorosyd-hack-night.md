@@ -17,7 +17,7 @@ drinks & pizza supplied by [Ninefold](http://ninefold.com)
 
 01. Lachlan Hardy ([@lachlanhardy](http://twitter.com/lachlanhardy))
 02. Josh Price ([@joshprice](http://twitter.com/joshprice))
-03. 
+03. Daryl Manning ([@awws](http://twitter.com/awws))
 04. 
 05. 
 06. 
