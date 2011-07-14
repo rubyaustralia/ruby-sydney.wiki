@@ -20,8 +20,8 @@ drinks & pizza supplied by [Ninefold](http://ninefold.com)
 03. Daryl Manning ([@awws](http://twitter.com/awws))
 04. Tim McEwan ([@tjmcewan](http://twitter.com/tjmcewan))
 05. Keith Pitty ([@keithpitty](http://twitter.com/keithpitty))
-06. 
-07. 
+06. Mikel Lindsaar ([@raasdnil](http://twitter.com/raasdnil))
+07. Ryan Bigg ([@ryanbigg](http://twitter.com/ryanbigg))
 08. 
 09. 
 10. 
