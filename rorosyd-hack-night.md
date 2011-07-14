@@ -23,7 +23,7 @@ drinks & pizza supplied by [Ninefold](http://ninefold.com)
 06. Mikel Lindsaar ([@raasdnil](http://twitter.com/raasdnil))
 07. Ryan Bigg ([@ryanbigg](http://twitter.com/ryanbigg))
 08. Andrew Grimm ([@andrewjgrimm](http://twitter.com/andrewjgrimm))
-09. 
+09. Nicholas Jefferson
 10. 
 11. 
 12. 
