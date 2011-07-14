@@ -28,20 +28,18 @@ drinks & pizza supplied by [Ninefold](http://ninefold.com)
 12. 
 13. 
 14. 
-15.
-16.
-17.
-18.
-19.
-20.
+15. 
+16. 
+17. 
+18. 
+19. 
+20. 
 
 ### Waiting List
 
 01. 
 02. 
 03. 
-
----
 
 ## Hack Night @ ISF
 
