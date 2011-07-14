@@ -24,8 +24,8 @@ drinks & pizza supplied by [Ninefold](http://ninefold.com)
 07. Ryan Bigg ([@ryanbigg](http://twitter.com/ryanbigg))
 08. Andrew Grimm ([@andrewjgrimm](http://twitter.com/andrewjgrimm))
 09. Nicholas Jefferson
-10. 
-11. 
+10. Mark Wotton ([@mwotton](http://twitter.com/mwotton))
+11. Lisi Schappi ([@lisibet](http://twitter.com/lisibet))
 12. 
 13. 
 14. 
