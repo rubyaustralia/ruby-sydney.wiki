@@ -29,7 +29,7 @@ drinks & pizza supplied by [Ninefold](http://ninefold.com)
 12. Sam Cavenagh
 13. Filippo Vitale ([@filippovitale](http://twitter.com/filippovitale))
 14. Felix Tjandrawibawa ([@cemeng](http://twitter.com/cemeng))
-15. 
+15. Leonard Garvey ([@lgarvey](http://twitter.com/lgarvey))
 16. 
 17. 
 18. 
