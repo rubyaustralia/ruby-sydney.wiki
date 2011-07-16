@@ -31,7 +31,7 @@ drinks & pizza supplied by [Ninefold](http://ninefold.com)
 14. Felix Tjandrawibawa ([@cemeng](http://twitter.com/cemeng))
 15. Leonard Garvey ([@lgarvey](http://twitter.com/lgarvey))
 16. Iz El-Bahnasy ([@iz103](http://twitter.com/#!/elbahnasy))
-17. 
+17. Glenn Martin  ([@glennmartin76](http://twitter.com/glennmartin76))
 18. 
 19. 
 20. 
