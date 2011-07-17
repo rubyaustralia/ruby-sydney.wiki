@@ -33,7 +33,7 @@ drinks & pizza supplied by [Ninefold](http://ninefold.com)
 16. Iz El-Bahnasy ([@iz103](http://twitter.com/#!/elbahnasy))
 17. Glenn Martin  ([@glennmartin76](http://twitter.com/glennmartin76))
 18. Damien Le Berrigaud ([@its_damo](http://twitter.com/its_damo))
-19. 
+19. Rufus Post ([@rufuspost](http://twitter.com/rufuspost))
 20. 
 
 ### Waiting List
