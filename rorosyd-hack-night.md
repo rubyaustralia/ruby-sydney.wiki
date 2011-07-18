@@ -25,7 +25,7 @@ drinks & pizza supplied by [Ninefold](http://ninefold.com)
 08. Andrew Grimm ([@andrewjgrimm](http://twitter.com/andrewjgrimm))
 09. Nicholas Jefferson
 10. Mark Wotton ([@mwotton](http://twitter.com/mwotton))
-11. Lisi Schappi ([@lisibet](http://twitter.com/lisibet))
+11. Rob Howard ([@damncabbage](http://twitter.com/damncabbage))
 12. Sam Cavenagh
 13. Filippo Vitale ([@filippovitale](http://twitter.com/filippovitale))
 14. Felix Tjandrawibawa ([@cemeng](http://twitter.com/cemeng))
@@ -38,7 +38,7 @@ drinks & pizza supplied by [Ninefold](http://ninefold.com)
 
 ### Waiting List
 
-01. Rob Howard ([@damncabbage](http://twitter.com/damncabbage))
+01. 
 02. 
 03. 
 
