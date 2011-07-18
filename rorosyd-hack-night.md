@@ -38,7 +38,7 @@ drinks & pizza supplied by [Ninefold](http://ninefold.com)
 
 ### Waiting List
 
-01. 
+01. Rob Howard ([@damncabbage](http://twitter.com/damncabbage))
 02. 
 03. 
 
