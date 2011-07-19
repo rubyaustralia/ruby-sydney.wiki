@@ -24,7 +24,7 @@ drinks & pizza supplied by [Ninefold](http://ninefold.com)
 07. Ryan Bigg ([@ryanbigg](http://twitter.com/ryanbigg))
 08. Andrew Grimm ([@andrewjgrimm](http://twitter.com/andrewjgrimm))
 09. Nicholas Jefferson
-10. Mark Wotton ([@mwotton](http://twitter.com/mwotton))
+10. Ronaldo Gomes ([@linkrjr](http://twitter.com/linkrjr))
 11. Rob Howard ([@damncabbage](http://twitter.com/damncabbage))
 12. Sam Cavenagh
 13. Filippo Vitale ([@filippovitale](http://twitter.com/filippovitale))
@@ -38,7 +38,7 @@ drinks & pizza supplied by [Ninefold](http://ninefold.com)
 
 ### Waiting List
 
-01. Ronaldo Gomes ([@linkrjr](http://twitter.com/linkrjr))
+01. 
 02. 
 03. 
 
