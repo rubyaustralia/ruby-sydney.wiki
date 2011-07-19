@@ -38,7 +38,7 @@ drinks & pizza supplied by [Ninefold](http://ninefold.com)
 
 ### Waiting List
 
-01. 
+01. Ronaldo Gomes ([@linkrjr](http://twitter.com/linkrjr))([technophile](http://technophile.it))
 02. 
 03. 
 
