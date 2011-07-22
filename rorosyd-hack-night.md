@@ -16,7 +16,7 @@ drinks & pizza supplied by [Ninefold](http://ninefold.com)
 ### Names
 
 01. Lachlan Hardy ([@lachlanhardy](http://twitter.com/lachlanhardy))
-02. Josh Price ([@joshprice](http://twitter.com/joshprice))
+02. David Parry ([@suranyami](http://twitter.com/suranyami))
 03. Daryl Manning ([@awws](http://twitter.com/awws))
 04. Tim McEwan ([@tjmcewan](http://twitter.com/tjmcewan))
 05. Keith Pitty ([@keithpitty](http://twitter.com/keithpitty))
@@ -34,7 +34,7 @@ drinks & pizza supplied by [Ninefold](http://ninefold.com)
 17. Glenn Martin  ([@glennmartin76](http://twitter.com/glennmartin76))
 18. Damien Le Berrigaud ([@its_damo](http://twitter.com/its_damo))
 19. Rufus Post ([@rufuspost](http://twitter.com/rufuspost))
-20. David Parry ([@suranyami](http://twitter.com/suranyami))
+20. 
 
 ### Waiting List
 
