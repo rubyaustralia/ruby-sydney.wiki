@@ -32,7 +32,7 @@ drinks & pizza supplied by [Ninefold](http://ninefold.com)
 15. Damien Le Berrigaud ([@its_damo](http://twitter.com/its_damo))
 16. Rufus Post ([@rufuspost](http://twitter.com/rufuspost))
 17. Barry Teoh ([@nolim1t](http://twitter.com/nolim1t))  
-18.
+18. Julio Ody ([@julio_ody](http://twitter.com/julio_ody))
 19.   
 20.  
 
