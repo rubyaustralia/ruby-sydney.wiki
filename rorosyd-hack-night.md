@@ -19,21 +19,21 @@ drinks & pizza supplied by [Ninefold](http://ninefold.com)
 02. David Parry ([@suranyami](http://twitter.com/suranyami))
 03. Daryl Manning ([@awws](http://twitter.com/awws))
 04. Tim McEwan ([@tjmcewan](http://twitter.com/tjmcewan))
-05. Keith Pitty ([@keithpitty](http://twitter.com/keithpitty))
-06. Mikel Lindsaar ([@raasdnil](http://twitter.com/raasdnil))
-07. Ryan Bigg ([@ryanbigg](http://twitter.com/ryanbigg))
-08. Andrew Grimm ([@andrewjgrimm](http://twitter.com/andrewjgrimm))
-09. Nicholas Jefferson
-10. Ronaldo Gomes ([@linkrjr](http://twitter.com/linkrjr))
-11. Rob Howard ([@damncabbage](http://twitter.com/damncabbage))
-12. Sam Cavenagh
-13. Filippo Vitale ([@filippovitale](http://twitter.com/filippovitale))
-14. Felix Tjandrawibawa ([@cemeng](http://twitter.com/cemeng))
-15. Iz El-Bahnasy ([@iz103](http://twitter.com/#!/elbahnasy))
-16. Glenn Martin  ([@glennmartin76](http://twitter.com/glennmartin76))
-17. Damien Le Berrigaud ([@its_damo](http://twitter.com/its_damo))
-18. Rufus Post ([@rufuspost](http://twitter.com/rufuspost))
-19. Barry Teoh ([@nolim1t](http://twitter.com/nolim1t))
+05. Mikel Lindsaar ([@raasdnil](http://twitter.com/raasdnil))
+06. Ryan Bigg ([@ryanbigg](http://twitter.com/ryanbigg))
+07. Andrew Grimm ([@andrewjgrimm](http://twitter.com/andrewjgrimm))
+08. Nicholas Jefferson
+09. Ronaldo Gomes ([@linkrjr](http://twitter.com/linkrjr))
+10. Rob Howard ([@damncabbage](http://twitter.com/damncabbage))
+11. Sam Cavenagh
+12. Filippo Vitale ([@filippovitale](http://twitter.com/filippovitale))
+13. Felix Tjandrawibawa ([@cemeng](http://twitter.com/cemeng))
+14. Iz El-Bahnasy ([@iz103](http://twitter.com/#!/elbahnasy))
+15. Glenn Martin  ([@glennmartin76](http://twitter.com/glennmartin76))
+16. Damien Le Berrigaud ([@its_damo](http://twitter.com/its_damo))
+17. Rufus Post ([@rufuspost](http://twitter.com/rufuspost))
+18. Barry Teoh ([@nolim1t](http://twitter.com/nolim1t))
+18.
 20. 
 
 ### Waiting List
