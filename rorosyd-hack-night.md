@@ -25,14 +25,14 @@ drinks & pizza supplied by [Ninefold](http://ninefold.com)
 08. Nicholas Jefferson
 09. Ronaldo Gomes ([@linkrjr](http://twitter.com/linkrjr))
 10. Rob Howard ([@damncabbage](http://twitter.com/damncabbage))
-11. Sam Cavenagh
-12. Filippo Vitale ([@filippovitale](http://twitter.com/filippovitale))
-13. Felix Tjandrawibawa ([@cemeng](http://twitter.com/cemeng))
-14. Iz El-Bahnasy ([@iz103](http://twitter.com/#!/elbahnasy))
-15. Glenn Martin  ([@glennmartin76](http://twitter.com/glennmartin76))
-16. Damien Le Berrigaud ([@its_damo](http://twitter.com/its_damo))
-17. Rufus Post ([@rufuspost](http://twitter.com/rufuspost))
-18. Barry Teoh ([@nolim1t](http://twitter.com/nolim1t))  
+11. Filippo Vitale ([@filippovitale](http://twitter.com/filippovitale))
+12. Felix Tjandrawibawa ([@cemeng](http://twitter.com/cemeng))
+13. Iz El-Bahnasy ([@iz103](http://twitter.com/#!/elbahnasy))
+14. Glenn Martin  ([@glennmartin76](http://twitter.com/glennmartin76))
+15. Damien Le Berrigaud ([@its_damo](http://twitter.com/its_damo))
+16. Rufus Post ([@rufuspost](http://twitter.com/rufuspost))
+17. Barry Teoh ([@nolim1t](http://twitter.com/nolim1t))  
+18.
 19.   
 20.  
 
