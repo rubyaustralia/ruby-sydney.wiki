@@ -33,8 +33,8 @@ drinks & pizza supplied by [Ninefold](http://ninefold.com)
 16. Damien Le Berrigaud ([@its_damo](http://twitter.com/its_damo))
 17. Rufus Post ([@rufuspost](http://twitter.com/rufuspost))
 18. Barry Teoh ([@nolim1t](http://twitter.com/nolim1t))
-18.
-20. 
+19.
+20.
 
 ### Waiting List
 
