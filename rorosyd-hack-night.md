@@ -29,12 +29,12 @@ drinks & pizza supplied by [Ninefold](http://ninefold.com)
 12. Sam Cavenagh
 13. Filippo Vitale ([@filippovitale](http://twitter.com/filippovitale))
 14. Felix Tjandrawibawa ([@cemeng](http://twitter.com/cemeng))
-15. Leonard Garvey ([@lgarvey](http://twitter.com/lgarvey))
-16. Iz El-Bahnasy ([@iz103](http://twitter.com/#!/elbahnasy))
-17. Glenn Martin  ([@glennmartin76](http://twitter.com/glennmartin76))
-18. Damien Le Berrigaud ([@its_damo](http://twitter.com/its_damo))
-19. Rufus Post ([@rufuspost](http://twitter.com/rufuspost))
-20. Barry Teoh ([@nolim1t](http://twitter.com/nolim1t))
+15. Iz El-Bahnasy ([@iz103](http://twitter.com/#!/elbahnasy))
+16. Glenn Martin  ([@glennmartin76](http://twitter.com/glennmartin76))
+17. Damien Le Berrigaud ([@its_damo](http://twitter.com/its_damo))
+18. Rufus Post ([@rufuspost](http://twitter.com/rufuspost))
+19. Barry Teoh ([@nolim1t](http://twitter.com/nolim1t))
+20.
 
 ### Waiting List
 
