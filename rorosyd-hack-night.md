@@ -28,7 +28,7 @@ drinks & pizza supplied by [Ninefold](http://ninefold.com)
 11. Sam Cavenagh
 12. Glenn Martin  ([@glennmartin76](http://twitter.com/glennmartin76))
 13. Damien Le Berrigaud ([@its_damo](http://twitter.com/its_damo))
-14. Rufus Post ([@rufuspost](http://twitter.com/rufuspost))
+14. 
 15. Barry Teoh ([@nolim1t](http://twitter.com/nolim1t))  
 16. Julio Ody ([@julio_ody](http://twitter.com/julio_ody))
 17. Valery Yushchenko ([@vyushchenko](http://twitter.com/vyushchenko))
