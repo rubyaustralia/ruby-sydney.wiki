@@ -17,7 +17,7 @@ drinks & pizza supplied by [Ninefold](http://ninefold.com)
 
 01. Lachlan Hardy ([@lachlanhardy](http://twitter.com/lachlanhardy))
 02. David Parry ([@suranyami](http://twitter.com/suranyami))
-03. Daryl Manning ([@awws](http://twitter.com/awws))
+03. <strike>Daryl Manning ([@awws](http://twitter.com/awws))</strike>
 04. Tim McEwan ([@tjmcewan](http://twitter.com/tjmcewan))
 05. Mikel Lindsaar ([@raasdnil](http://twitter.com/raasdnil))
 06. Ryan Bigg ([@ryanbigg](http://twitter.com/ryanbigg))
