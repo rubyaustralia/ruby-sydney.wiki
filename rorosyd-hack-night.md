@@ -16,25 +16,25 @@ drinks & pizza supplied by [Ninefold](http://ninefold.com)
 ### Names
 
 01. Lachlan Hardy ([@lachlanhardy](http://twitter.com/lachlanhardy))
-02. <strike>David Parry ([@suranyami](http://twitter.com/suranyami))</strike>
-03. <strike>Daryl Manning ([@awws](http://twitter.com/awws))</strike>
-04. Tim McEwan ([@tjmcewan](http://twitter.com/tjmcewan))
-05. Mikel Lindsaar ([@raasdnil](http://twitter.com/raasdnil))
-06. Ryan Bigg ([@ryanbigg](http://twitter.com/ryanbigg))
-07. Andrew Grimm ([@andrewjgrimm](http://twitter.com/andrewjgrimm))
-08. Nicholas Jefferson
-09. Ronaldo Gomes ([@linkrjr](http://twitter.com/linkrjr))
-10. Rob Howard ([@damncabbage](http://twitter.com/damncabbage))
-11. Filippo Vitale ([@filippovitale](http://twitter.com/filippovitale))
-12. Felix Tjandrawibawa ([@cemeng](http://twitter.com/cemeng))
-13. Sam Cavenagh
-14. Glenn Martin  ([@glennmartin76](http://twitter.com/glennmartin76))
-15. Damien Le Berrigaud ([@its_damo](http://twitter.com/its_damo))
-16. Rufus Post ([@rufuspost](http://twitter.com/rufuspost))
-17. Barry Teoh ([@nolim1t](http://twitter.com/nolim1t))  
-18. Julio Ody ([@julio_ody](http://twitter.com/julio_ody))
-19. Valery Yushchenko ([@vyushchenko](http://twitter.com/vyushchenko))
-20. Chelsea Robb ([@chelsearobb](http://twitter.com/chelsearobb))
+02. Tim McEwan ([@tjmcewan](http://twitter.com/tjmcewan))
+03. Mikel Lindsaar ([@raasdnil](http://twitter.com/raasdnil))
+04. Ryan Bigg ([@ryanbigg](http://twitter.com/ryanbigg))
+05. Andrew Grimm ([@andrewjgrimm](http://twitter.com/andrewjgrimm))
+06. Nicholas Jefferson
+07. Ronaldo Gomes ([@linkrjr](http://twitter.com/linkrjr))
+08. Rob Howard ([@damncabbage](http://twitter.com/damncabbage))
+09. Filippo Vitale ([@filippovitale](http://twitter.com/filippovitale))
+10. Felix Tjandrawibawa ([@cemeng](http://twitter.com/cemeng))
+11. Sam Cavenagh
+12. Glenn Martin  ([@glennmartin76](http://twitter.com/glennmartin76))
+13. Damien Le Berrigaud ([@its_damo](http://twitter.com/its_damo))
+14. Rufus Post ([@rufuspost](http://twitter.com/rufuspost))
+15. Barry Teoh ([@nolim1t](http://twitter.com/nolim1t))  
+16. Julio Ody ([@julio_ody](http://twitter.com/julio_ody))
+17. Valery Yushchenko ([@vyushchenko](http://twitter.com/vyushchenko))
+18. Chelsea Robb ([@chelsearobb](http://twitter.com/chelsearobb))
+19.
+20.
 
 ### Waiting List
 
