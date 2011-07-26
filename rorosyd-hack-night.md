@@ -27,7 +27,7 @@ drinks & pizza supplied by [Ninefold](http://ninefold.com)
 10. Rob Howard ([@damncabbage](http://twitter.com/damncabbage))
 11. Filippo Vitale ([@filippovitale](http://twitter.com/filippovitale))
 12. Felix Tjandrawibawa ([@cemeng](http://twitter.com/cemeng))
-13. <strike>Iz El-Bahnasy ([@iz103](http://twitter.com/#!/elbahnasy))
+13. Sam Cavenagh
 14. Glenn Martin  ([@glennmartin76](http://twitter.com/glennmartin76))
 15. Damien Le Berrigaud ([@its_damo](http://twitter.com/its_damo))
 16. Rufus Post ([@rufuspost](http://twitter.com/rufuspost))
