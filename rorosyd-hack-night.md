@@ -33,7 +33,7 @@ drinks & pizza supplied by [Ninefold](http://ninefold.com)
 16. Rufus Post ([@rufuspost](http://twitter.com/rufuspost))
 17. Barry Teoh ([@nolim1t](http://twitter.com/nolim1t))  
 18. Julio Ody ([@julio_ody](http://twitter.com/julio_ody))
-19.   
+19. Valery Yushchenko ([@vyushchenko](http://twitter.com/vyushchenko))
 20.  
 
 ### Waiting List
