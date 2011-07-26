@@ -33,8 +33,8 @@ drinks & pizza supplied by [Ninefold](http://ninefold.com)
 16. Julio Ody ([@julio_ody](http://twitter.com/julio_ody))
 17. Valery Yushchenko ([@vyushchenko](http://twitter.com/vyushchenko))
 18. Chelsea Robb ([@chelsearobb](http://twitter.com/chelsearobb))
-19.
-20.
+19.  
+20.  
 
 ### Waiting List
 
