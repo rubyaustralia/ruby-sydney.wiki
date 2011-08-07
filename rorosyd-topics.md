@@ -3,6 +3,7 @@
 ## Presentations (15min)
 
 * Twist (Ryan Bigg) 
+* Nihon-go, mother******, do you speak it? (Andrew Grimm)
 * You?
 
 ## Lightning Talks (5min)
