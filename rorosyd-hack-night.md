@@ -1,3 +1,41 @@
+## Hack Night @ The Project Factory
+
+*Wednesday 24th August* 2011, 6pm til 10ish
+
+*The Project Factory*  
+_Suite 305_
+_50 Holt Street_
+_Surry Hills_
+
+call David Parry on 0413 191 438 to be let in.
+
+RSVP below. there is room for about 12 people, add yourself to the waiting list if it fills up.
+If you pull out please add the first name on the waiting list to the list and let them know.
+
+Currently no catering. Anyone want to chip in?
+
+### Names
+
+01. David Parry ([@suranyami](http://twitter.com/suranyami))
+02. Josh Price ([@joshprice](http://twitter.com/joshprice))
+03. Tony Schofield
+04. 
+05. 
+06. 
+07. 
+08. 
+09. 
+10. 
+11. 
+12. 
+
+### Waiting List
+
+01. 
+02. 
+03. 
+
+
 ## Hack Night @ Ninefold
 
 *Tuesday 26th July* 2011, 6pm til 10ish
