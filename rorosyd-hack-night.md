@@ -12,7 +12,6 @@ call David Parry on 0413 191 438 to be let in.
 RSVP below. there is room for about 12 people, add yourself to the waiting list if it fills up.
 If you pull out please add the first name on the waiting list to the list and let them know.
 
-Currently no catering. Anyone want to chip in?
 
 ### Names
 
