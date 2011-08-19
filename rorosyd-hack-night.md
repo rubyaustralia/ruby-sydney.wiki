@@ -20,7 +20,7 @@ If you pull out please add the first name on the waiting list to the list and le
 03. Tony Schofield
 04. Navin K ([@novemberkilo](http://twitter.com/novemberkilo))
 05. Mark Wotton @mwotton
-06. 
+06. James Sadler ([@freshtonic](http://twitter.com/freshtonic))
 07. 
 08. 
 09. 
