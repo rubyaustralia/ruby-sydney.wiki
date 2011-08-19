@@ -19,9 +19,9 @@ If you pull out please add the first name on the waiting list to the list and le
 02. Josh Price ([@joshprice](http://twitter.com/joshprice))
 03. Tony Schofield
 04. Navin K ([@novemberkilo](http://twitter.com/novemberkilo))
-05. Mark Wotton @mwotton
+05. Mark Wotton ([@mwotton](http://twitter.com/mwotton))
 06. James Sadler ([@freshtonic](http://twitter.com/freshtonic))
-07. 
+07. Keith Pitty ([@keithpitty](http://twitter.com/keithpitty))
 08. 
 09. 
 10. 
