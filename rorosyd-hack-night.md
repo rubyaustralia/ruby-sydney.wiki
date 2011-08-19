@@ -23,7 +23,7 @@ If you pull out please add the first name on the waiting list to the list and le
 06. James Sadler ([@freshtonic](http://twitter.com/freshtonic))
 07. Keith Pitty ([@keithpitty](http://twitter.com/keithpitty))
 08. Rob Howard ([@damncabbage](http://twitter.com/damncabbage))
-09. 
+09. Scott Harvey ([@scottharveyco](http://twitter.com/scottharveyco))
 10. 
 11. 
 12. 
