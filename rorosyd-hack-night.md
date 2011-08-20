@@ -26,7 +26,7 @@ If you pull out please add the first name on the waiting list to the list and le
 09. Scott Harvey ([@scottharveyco](http://twitter.com/scottharveyco))
 10. Chris Darroch ([@chrisdarroch](http://twitter.com/chrisdarroch))
 11. Tim McEwan
-12. 
+12. Damien Le Berrigaud ([@its_damo](http://twitter.com/its_damo))
 
 ### Waiting List
 
