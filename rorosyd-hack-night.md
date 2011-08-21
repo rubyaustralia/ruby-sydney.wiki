@@ -30,7 +30,7 @@ If you pull out please add the first name on the waiting list to the list and le
 
 ### Waiting List
 
-01. 
+01. Gabe Hollombe ([@gabehollombe](http://twitter.com/gabehollombe))
 02. 
 03. 
 
