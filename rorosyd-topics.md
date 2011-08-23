@@ -8,6 +8,6 @@
 
 ## Lightning Talks (5min)
 
-* You?
+* Felix Tjandrawibawa - Well Grounded Rubyist is Awesome
 * You?
 * You?
