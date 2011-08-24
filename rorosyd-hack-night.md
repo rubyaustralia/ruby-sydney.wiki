@@ -22,7 +22,7 @@ If you pull out please add the first name on the waiting list to the list and le
 05. Mark Wotton ([@mwotton](http://twitter.com/mwotton))
 06. James Sadler ([@freshtonic](http://twitter.com/freshtonic))
 07. Keith Pitty ([@keithpitty](http://twitter.com/keithpitty))
-08. Rob Howard ([@damncabbage](http://twitter.com/damncabbage))
+08. 
 09. Scott Harvey ([@scottharveyco](http://twitter.com/scottharveyco))
 10. Chris Darroch ([@chrisdarroch](http://twitter.com/chrisdarroch))
 11. Tim McEwan
