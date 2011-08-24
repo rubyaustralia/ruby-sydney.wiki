@@ -17,7 +17,7 @@ If you pull out please add the first name on the waiting list to the list and le
 
 01. David Parry ([@suranyami](http://twitter.com/suranyami))
 02. Josh Price ([@joshprice](http://twitter.com/joshprice))
-03. Tony Schofield
+03. 
 04. Navin K ([@novemberkilo](http://twitter.com/novemberkilo))
 05. Mark Wotton ([@mwotton](http://twitter.com/mwotton))
 06. James Sadler ([@freshtonic](http://twitter.com/freshtonic))
