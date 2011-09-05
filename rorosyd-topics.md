@@ -9,5 +9,5 @@
 ## Lightning Talks (5min)
 
 * Felix Tjandrawibawa - Well Grounded Rubyist is Awesome
-* You?
+* Steve Ringo - View inheritance in Rails 3.1
 * You?
