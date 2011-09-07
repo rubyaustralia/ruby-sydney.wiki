@@ -8,6 +8,6 @@
 
 ## Lightning Talks (5min)
 
-* Well Grounded Rubyist is Awesome - Felix Tjandrawibawa, [cemeng](https://twitter.com/#!/cemeng)
-* View inheritance in Rails 3.1 - Steve Ringo, [stevenringo](https://twitter.com/#!/stevenringo)
+* Well Grounded Rubyist is Awesome - Felix Tjandrawibawa, [@cemeng](https://twitter.com/#!/cemeng)
+* View inheritance in Rails 3.1 - Steve Ringo, [@stevenringo](https://twitter.com/#!/stevenringo)
 * You?
