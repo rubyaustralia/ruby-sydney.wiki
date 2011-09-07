@@ -2,7 +2,7 @@
 
 ## Presentations (15min)
 
-* You?
+* Handling the rouge elements of our extended community
 * You?
 * You?
 
