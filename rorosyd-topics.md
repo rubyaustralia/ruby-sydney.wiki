@@ -2,7 +2,7 @@
 
 ## Presentations (15min)
 
-* Roguenomics
+* Roguenomics - [[https://twitter.com/raasdnil]]
 * You?
 * You?
 
