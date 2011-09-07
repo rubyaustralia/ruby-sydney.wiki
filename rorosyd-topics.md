@@ -2,12 +2,12 @@
 
 ## Presentations (15min)
 
-* Roguenomics - [@raasdnil](https://twitter.com/raasdnil)
+* Roguenomics - [Mikel Lindsaar](http://lindsaar.net), [@raasdnil](https://twitter.com/#!/raasdnil)
 * You?
 * You?
 
 ## Lightning Talks (5min)
 
-* Felix Tjandrawibawa - Well Grounded Rubyist is Awesome
-* Steve Ringo - View inheritance in Rails 3.1
+* Well Grounded Rubyist is Awesome - Felix Tjandrawibawa, [cemeng](https://twitter.com/#!/cemeng)
+* View inheritance in Rails 3.1 - Steve Ringo, [stevenringo](https://twitter.com/#!/stevenringo)
 * You?
