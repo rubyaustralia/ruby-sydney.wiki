@@ -2,7 +2,7 @@
 
 ## Presentations (15min)
 
-* Handling the rouge elements of our extended community
+* Roguenomics
 * You?
 * You?
 
