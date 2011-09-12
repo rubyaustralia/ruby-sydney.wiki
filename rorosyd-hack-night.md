@@ -18,8 +18,8 @@ If you pull out please add the first name on the waiting list to the list and le
 01. Gareth Stokes ([@garrydanger](http://twitter.com/garrydanger))
 02. Josh Price ([@joshprice](http://twitter.com/joshprice))
 03. Thomas Sinclair ([@anathematic](http://twitter.com/anathematic))
-04. 
-05. 
+04. Lucas Willett ([@ltw_](http://twitter.com/ltw_))
+05. Adrian Smith ([@adrianlsmith](http://twitter.com/adrianlsmith)) 
 06. 
 07. 
 08. 
