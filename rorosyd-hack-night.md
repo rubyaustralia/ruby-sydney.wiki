@@ -1,3 +1,43 @@
+## Hack Night @ Digital Five
+
+*Tuesday 28th September* 2011, 6pm til 10ish
+
+*Digital Five*  
+_level 14_
+_61 lavender st_
+_milsons point_
+
+just head up to level 14, otherwise call Gareth Stokes on 0414 072 676 to be let in.
+
+RSVP below. there is room for about 16 people, add yourself to the waiting list if it fills up.
+If you pull out please add the first name on the waiting list to the list and let them know.
+
+
+### Names
+
+01. Gareth Stokes ([@garrydanger](http://twitter.com/garrydanger))
+02. Josh Price ([@joshprice](http://twitter.com/joshprice))
+03. 
+04. 
+05. 
+06. 
+07. 
+08. 
+09. 
+10. 
+11. 
+12. 
+13. 
+14. 
+15. 
+16. 
+ 
+### Waiting List
+
+01. 
+02. 
+03. 
+
 ## Hack Night @ The Project Factory
 
 *Wednesday 24th August* 2011, 6pm til 10ish
