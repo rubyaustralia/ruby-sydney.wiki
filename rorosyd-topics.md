@@ -11,5 +11,5 @@
 * Well Grounded Rubyist is Awesome - Felix Tjandrawibawa, [@cemeng](https://twitter.com/#!/cemeng)
 * View inheritance in Rails 3.1 - Steve Ringo, [@stevenringo](https://twitter.com/#!/stevenringo)
 * An Introduction to Pry - [Keith Pitty](http://keithpitty.com), [@keithpitty](http://twitter.com/#!/keithpitty)
-* Hack Night experiment - [Josh Price](http://joshprice.com) [@joshprice](http://twitter.com/#!/joshprice)
+* A Hack Night Experiment - [Josh Price](http://joshprice.com) [@joshprice](http://twitter.com/#!/joshprice)
 
