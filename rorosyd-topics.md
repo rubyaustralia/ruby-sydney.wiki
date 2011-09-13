@@ -2,7 +2,7 @@
 
 ## Presentations (15min)
 
-* Roguenomics - [Mikel Lindsaar](http://lindsaar.net), [@raasdnil](https://twitter.com/#!/raasdnil)
+* You? 
 * You?
 * You?
 
