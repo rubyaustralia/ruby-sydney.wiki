@@ -1,6 +1,6 @@
 ## Hack Night @ Digital Five
 
-*Tuesday 28th September* 2011, 6pm til 10ish
+*Tuesday 27th September* 2011, 6pm til 10ish
 
 *Digital Five*  
 _level 14_
