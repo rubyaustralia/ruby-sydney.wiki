@@ -36,7 +36,7 @@ This will be similar to a mini code retreat. We'll be tackling Conway's Game of 
 06. David Parry ([@suranyami](http://twitter.com/suranyami)) 
 07. Shane Niu ([@anklos](http://twitter.com/anklos)) 
 08. jules parry ([@julesparry](http://twitter.com/julesparry))
-09. 
+09. Andrew Grimm ([@andrewjgrimm](http://twitter.com/andrewjgrimm))
 10. 
 11. 
 12. 
