@@ -41,7 +41,7 @@ This will be similar to a mini code retreat. We'll be tackling Conway's Game of 
 11. Tim McEwan ([@tjmcewan](http://twitter.com/tjmcewan))
 12. Rufus Post ([@rufuspost](http://twitter.com/rufuspost))
 13. Chris Herring ([@nitecoder](http://twitter.com/nitecoder))
-14. 
+14. Richard Heycock ([@filterfish](http://twitter.com/filterfish))
 15. 
 16. 
  
