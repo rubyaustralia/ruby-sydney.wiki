@@ -47,7 +47,7 @@ This will be similar to a mini code retreat. We'll be tackling Conway's Game of 
  
 ### Waiting List
 
-01. 
+01. Ben X Tan ([@benxtan](http://twitter.com/benxtan))
 02. 
 03. 
 
