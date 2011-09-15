@@ -40,7 +40,7 @@ This will be similar to a mini code retreat. We'll be tackling Conway's Game of 
 10. Scott Harvey ([@scottharveyco](http://twitter.com/scottharveyco))
 11. Tim McEwan ([@tjmcewan](http://twitter.com/tjmcewan))
 12. Rufus Post ([@rufuspost](http://twitter.com/rufuspost))
-13. 
+13. Chris Herring ([@nitecoder](http://twitter.com/nitecoder))
 14. 
 15. 
 16. 
