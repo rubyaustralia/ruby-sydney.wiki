@@ -48,7 +48,7 @@ This will be similar to a mini code retreat. We'll be tackling Conway's Game of 
 ### Waiting List
 
 01. Ben X Tan ([@benxtan](http://twitter.com/benxtan))
-02. 
+02. Rob Howard ([@damncabbage](http://twitter.com/damncabbage))
 03. 
 
 ## Hack Night @ The Project Factory
