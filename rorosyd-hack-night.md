@@ -42,7 +42,7 @@ This will be similar to a mini code retreat. We'll be tackling Conway's Game of 
 12. Rufus Post ([@rufuspost](http://twitter.com/rufuspost))
 13. Chris Herring ([@nitecoder](http://twitter.com/nitecoder))
 14. Richard Heycock ([@filterfish](http://twitter.com/filterfish))
-15. 
+15. Mark Wotton @mwotton
 16. 
  
 ### Waiting List
