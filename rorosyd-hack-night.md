@@ -49,7 +49,7 @@ This will be similar to a mini code retreat. We'll be tackling Conway's Game of 
 
 01. Ben X Tan ([@benxtan](http://twitter.com/benxtan))
 02. Rob Howard ([@damncabbage](http://twitter.com/damncabbage))
-03. 
+03. Trev Nowak ([@teeerevor](http://twitter.com/teeerevor))
 
 ## Hack Night @ The Project Factory
 
