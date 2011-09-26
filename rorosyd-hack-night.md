@@ -40,16 +40,16 @@ This will be similar to a mini code retreat. We'll be tackling Conway's Game of 
 10. Scott Harvey ([@scottharveyco](http://twitter.com/scottharveyco))
 11. Tim McEwan ([@tjmcewan](http://twitter.com/tjmcewan))
 12. Rufus Post ([@rufuspost](http://twitter.com/rufuspost))
-13. Chris Herring ([@nitecoder](http://twitter.com/nitecoder))
-14. Richard Heycock ([@filterfish](http://twitter.com/filterfish))
-15. Mark Wotton @mwotton
-16. Daniel Tsui @epochally
- 
+13. Richard Heycock ([@filterfish](http://twitter.com/filterfish))
+14. Mark Wotton @mwotton
+15. Daniel Tsui @epochally
+16. Ben X Tan ([@benxtan](http://twitter.com/benxtan))
+
 ### Waiting List
 
-01. Ben X Tan ([@benxtan](http://twitter.com/benxtan))
-02. Rob Howard ([@damncabbage](http://twitter.com/damncabbage))
-03. Trev Nowak ([@teeerevor](http://twitter.com/teeerevor))
+01. Rob Howard ([@damncabbage](http://twitter.com/damncabbage))
+02. Trev Nowak ([@teeerevor](http://twitter.com/teeerevor))
+03.
 
 ## Hack Night @ The Project Factory
 
