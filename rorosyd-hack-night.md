@@ -32,7 +32,7 @@ This will be similar to a mini code retreat. We'll be tackling Conway's Game of 
 02. Josh Price ([@joshprice](http://twitter.com/joshprice))
 03. Thomas Sinclair ([@anathematic](http://twitter.com/anathematic))
 04. Lucas Willett ([@ltw_](http://twitter.com/ltw_))
-05. Adrian Smith ([@adrianlsmith](http://twitter.com/adrianlsmith)) 
+05. 
 06. David Parry ([@suranyami](http://twitter.com/suranyami)) 
 07. Shane Niu ([@anklos](http://twitter.com/anklos)) 
 08. jules parry ([@julesparry](http://twitter.com/julesparry))
