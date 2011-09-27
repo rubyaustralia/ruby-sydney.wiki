@@ -35,7 +35,7 @@ This will be similar to a mini code retreat. We'll be tackling Conway's Game of 
 05. 
 06.  
 07. Shane Niu ([@anklos](http://twitter.com/anklos)) 
-08. Jules Parry ([@julesparry](http://twitter.com/julesparry))
+08. 
 09. Andrew Grimm ([@andrewjgrimm](http://twitter.com/andrewjgrimm))
 10. Scott Harvey ([@scottharveyco](http://twitter.com/scottharveyco))
 11. Tim McEwan ([@tjmcewan](http://twitter.com/tjmcewan))
