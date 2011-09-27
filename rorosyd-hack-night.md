@@ -30,7 +30,7 @@ This will be similar to a mini code retreat. We'll be tackling Conway's Game of 
 
 01. Gareth Stokes ([@garrydanger](http://twitter.com/garrydanger))
 02. Josh Price ([@joshprice](http://twitter.com/joshprice))
-03. Thomas Sinclair ([@anathematic](http://twitter.com/anathematic))
+03. 
 04. Lucas Willett ([@ltw_](http://twitter.com/ltw_))
 05. 
 06. David Parry ([@suranyami](http://twitter.com/suranyami)) 
