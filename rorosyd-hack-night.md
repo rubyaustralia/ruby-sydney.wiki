@@ -31,7 +31,7 @@ This will be similar to a mini code retreat. We'll be tackling Conway's Game of 
 01. Gareth Stokes ([@garrydanger](http://twitter.com/garrydanger))
 02. Josh Price ([@joshprice](http://twitter.com/joshprice))
 03. Rob Howard ([@damncabbage](http://twitter.com/damncabbage))
-04. Trev Nowak ([@teeerevor](http://twitter.com/teeerevor))
+04. 
 05. 
 06.  
 07. Shane Niu ([@anklos](http://twitter.com/anklos)) 
