@@ -43,7 +43,7 @@ This will be similar to a mini code retreat. We'll be tackling Conway's Game of 
 13. Richard Heycock ([@filterfish](http://twitter.com/filterfish))
 14. Mark Wotton @mwotton
 15. Daniel Tsui @epochally
-16. Ben X Tan ([@benxtan](http://twitter.com/benxtan))
+16.
 
 ### Waiting List
 
