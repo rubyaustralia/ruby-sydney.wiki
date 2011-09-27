@@ -42,7 +42,7 @@ This will be similar to a mini code retreat. We'll be tackling Conway's Game of 
 12. Rufus Post ([@rufuspost](http://twitter.com/rufuspost))
 13. Richard Heycock ([@filterfish](http://twitter.com/filterfish))
 14.
-15. Daniel Tsui ([@epochally](http://twitter.com/epochally))
+15. 
 16.
 
 
