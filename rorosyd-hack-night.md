@@ -41,7 +41,7 @@ This will be similar to a mini code retreat. We'll be tackling Conway's Game of 
 11. Tim McEwan ([@tjmcewan](http://twitter.com/tjmcewan))
 12. Rufus Post ([@rufuspost](http://twitter.com/rufuspost))
 13. Richard Heycock ([@filterfish](http://twitter.com/filterfish))
-14. Mark Wotton ([@mwotton](http://twitter.com/mwotton))
+14.
 15. Daniel Tsui ([@epochally](http://twitter.com/epochally))
 16.
 
