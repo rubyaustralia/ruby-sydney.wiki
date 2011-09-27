@@ -35,21 +35,23 @@ This will be similar to a mini code retreat. We'll be tackling Conway's Game of 
 05. 
 06.  
 07. Shane Niu ([@anklos](http://twitter.com/anklos)) 
-08. jules parry ([@julesparry](http://twitter.com/julesparry))
+08. Jules Parry ([@julesparry](http://twitter.com/julesparry))
 09. Andrew Grimm ([@andrewjgrimm](http://twitter.com/andrewjgrimm))
 10. Scott Harvey ([@scottharveyco](http://twitter.com/scottharveyco))
 11. Tim McEwan ([@tjmcewan](http://twitter.com/tjmcewan))
 12. Rufus Post ([@rufuspost](http://twitter.com/rufuspost))
 13. Richard Heycock ([@filterfish](http://twitter.com/filterfish))
-14. Mark Wotton @mwotton
-15. Daniel Tsui @epochally
+14. Mark Wotton ([@mwotton](http://twitter.com/mwotton))
+15. Daniel Tsui ([@epochally](http://twitter.com/epochally))
 16.
+
 
 ### Waiting List
 
 01. 
 02. 
 03.
+
 
 ## Hack Night @ The Project Factory
 
