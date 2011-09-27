@@ -31,7 +31,7 @@ This will be similar to a mini code retreat. We'll be tackling Conway's Game of 
 01. Gareth Stokes ([@garrydanger](http://twitter.com/garrydanger))
 02. Josh Price ([@joshprice](http://twitter.com/joshprice))
 03. 
-04. Lucas Willett ([@ltw_](http://twitter.com/ltw_))
+04. 
 05. 
 06.  
 07. Shane Niu ([@anklos](http://twitter.com/anklos)) 
