@@ -30,7 +30,7 @@ This will be similar to a mini code retreat. We'll be tackling Conway's Game of 
 
 01. Gareth Stokes ([@garrydanger](http://twitter.com/garrydanger))
 02. Josh Price ([@joshprice](http://twitter.com/joshprice))
-03. Rob Howard ([@damncabbage](http://twitter.com/damncabbage))
+03. 
 04. 
 05. 
 06.  
