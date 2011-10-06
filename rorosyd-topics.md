@@ -2,8 +2,8 @@
 
 ## Presentations (15min)
 
-* You? 
-* You?
+* Polar curves and TDOP parsers, Navin (@novemberkilo) 
+* Refactoring with ActiveSupport, Josh Kunzmann (@kunzmann)
 * You?
 
 ## Lightning Talks (5min)
