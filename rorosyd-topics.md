@@ -3,7 +3,7 @@
 ## Presentations (15min)
 
 * Polar curves and TDOP parsers, Navin [@novemberkilo](http://twitter.com/novemberkilo) 
-* Refactoring with ActiveSupport, Josh Kunzmann [@kunzmann](http://twitter.com/kunzmann)
+* Gambling with ActiveSupport, Josh Kunzmann [@kunzmann](http://twitter.com/kunzmann)
 * CoffeeScript Array Comprehensions: Winning! David Parry [@suranyami](http://twitter.com/suranyami)
 
 ## Lightning Talks (5min)
