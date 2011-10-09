@@ -8,7 +8,7 @@
 
 ## Lightning Talks (5min)
 
-* You? 
+* Implementing concepts from the Valve multiplayer networking whitepapers with Coffeescript and Node.js - Gabe Hollombe [@gabehollombe](http://twitter.com/gabehollombe) 
 * You?
 * You?
 
