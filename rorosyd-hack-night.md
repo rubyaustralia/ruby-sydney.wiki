@@ -1,3 +1,61 @@
+## Hack Night @ ThoughtWorks
+
+*Wednesday 26th October* 2011, 6pm til 10ish
+
+*ThoughtWorks*  
+_level 8_
+_51 Pitt St_
+_Sydney_
+
+Head up to level 8, otherwise call Julian Parry on 0416 978 192 to be let in.
+
+RSVP below. there is room for about 20 people, add yourself to the waiting list if it fills up.
+If you pull out please add the first name on the waiting list to the list and let them know.
+
+Please don't put your name down if you're not going to show up!
+
+ThoughtWorks will provide dinner and beer.
+
+### The Format
+
+This will be similar to a mini code retreat. We'll be tackling Conway's Game of Life in pairs in 3 sessions of 45mins each.
+
+* The intention is provide an environment for deliberate practice outside of the pressures of work (deadlines, pressure etc)
+* The problem is too big to solve in 45mins, so your focus should be on writing the best possible code in the time
+* A TDD/BDD approach is *strongly* encouraged
+* At the end of the 45mins, stop working on the problem and delete the code
+* We'll do a quick 5-10 min discussion of learnings, etc between sessions
+* For the next session we'll swap pairs and start again
+
+
+### Names
+
+01. Julian Parry
+02. Josh Price ([@joshprice](http://twitter.com/joshprice))
+03. 
+04. 
+05. 
+06.  
+07. 
+08. 
+09. 
+10. 
+11. 
+12. 
+13. 
+14.
+15. 
+16.
+
+
+### Waiting List
+
+01. 
+02. 
+03.
+
+
+
 ## Hack Night @ Digital Five
 
 *Tuesday 27th September* 2011, 6pm til 10ish
