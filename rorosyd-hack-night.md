@@ -32,7 +32,7 @@ This will be similar to a mini code retreat. We'll be tackling Conway's Game of 
 
 01. Julian Parry
 02. Josh Price ([@joshprice](http://twitter.com/joshprice))
-03. 
+03. Leonardo Borges ([@leonardo_borges](twitter.com/leonardo_borges))
 04. 
 05. 
 06.  
