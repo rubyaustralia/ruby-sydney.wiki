@@ -35,7 +35,7 @@ This will be similar to a mini code retreat. We'll be tackling Conway's Game of 
 03. Leonardo Borges ([@leonardo_borges](twitter.com/leonardo_borges))
 04. Marcio Marinho ([@marciomarinho](twitter.com/marciomarinho))
 05. Shane Niu ([@anklos](twitter.com/anklos))
-06.  
+06. Tim McEwan
 07. 
 08. 
 09. 
@@ -43,16 +43,16 @@ This will be similar to a mini code retreat. We'll be tackling Conway's Game of 
 11. 
 12. 
 13. 
-14.
+14. 
 15. 
-16.
+16. 
 
 
 ### Waiting List
 
 01. 
 02. 
-03.
+03. 
 
 
 
