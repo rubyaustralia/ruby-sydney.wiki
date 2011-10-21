@@ -34,7 +34,7 @@ This will be similar to a mini code retreat. We'll be tackling Conway's Game of 
 02. Josh Price ([@joshprice](http://twitter.com/joshprice))
 03. Leonardo Borges ([@leonardo_borges](twitter.com/leonardo_borges))
 04. Marcio Marinho ([@marciomarinho](twitter.com/marciomarinho))
-05. 
+05. Shane Niu ([@anklos](twitter.com/anklos))
 06.  
 07. 
 08. 
