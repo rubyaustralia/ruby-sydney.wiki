@@ -37,7 +37,7 @@ This will be similar to a mini code retreat. We'll be tackling Conway's Game of 
 05. Shane Niu ([@anklos](http://twitter.com/anklos))
 06. Tim McEwan ([@tjmcewan](http://twitter.com/tjmcewan))
 07. Sam Cavenagh
-08. 
+08. James Sadler ([@freshtonic](http://twitter.com/freshtonic))
 09. 
 10. 
 11. 
