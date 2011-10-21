@@ -32,10 +32,10 @@ This will be similar to a mini code retreat. We'll be tackling Conway's Game of 
 
 01. Julian Parry
 02. Josh Price ([@joshprice](http://twitter.com/joshprice))
-03. Leonardo Borges ([@leonardo_borges](twitter.com/leonardo_borges))
-04. Marcio Marinho ([@marciomarinho](twitter.com/marciomarinho))
-05. Shane Niu ([@anklos](twitter.com/anklos))
-06. Tim McEwan
+03. Leonardo Borges ([@leonardo_borges](http://twitter.com/leonardo_borges))
+04. Marcio Marinho ([@marciomarinho](http://twitter.com/marciomarinho))
+05. Shane Niu ([@anklos](http://twitter.com/anklos))
+06. Tim McEwan ([@tjmcewan](http://twitter.com/tjmcewan))
 07. 
 08. 
 09. 
