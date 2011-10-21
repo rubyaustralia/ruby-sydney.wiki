@@ -36,7 +36,7 @@ This will be similar to a mini code retreat. We'll be tackling Conway's Game of 
 04. Marcio Marinho ([@marciomarinho](http://twitter.com/marciomarinho))
 05. Shane Niu ([@anklos](http://twitter.com/anklos))
 06. Tim McEwan ([@tjmcewan](http://twitter.com/tjmcewan))
-07. 
+07. Sam Cavenagh
 08. 
 09. 
 10. 
