@@ -39,7 +39,7 @@ This will be similar to a mini code retreat. We'll be tackling Conway's Game of 
 07. Sam Cavenagh
 08. James Sadler ([@freshtonic](http://twitter.com/freshtonic))
 09. Ben Wiseley ([@wiseleyb](http://twitter.com/wiseleyb))
-10. 
+10. Felix Tjandrawibawa ([@cemeng](http://twitter.com/cemeng))
 11. 
 12. 
 13. 
