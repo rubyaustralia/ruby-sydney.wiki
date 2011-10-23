@@ -42,7 +42,7 @@ This will be similar to a mini code retreat. We'll be tackling Conway's Game of 
 10. Felix Tjandrawibawa ([@cemeng](http://twitter.com/cemeng))
 11. Ronaldo Gomes ([@linkrjr](http://twitter.com/linkrjr))
 12. Charles Dale ([@chuckdbacon](http://twitter.com/chuckdbacon))
-13. 
+13. Sam Gibson ([@capnkrump])(http://twitter.com/capnkrump)
 14. 
 15. 
 16. 
