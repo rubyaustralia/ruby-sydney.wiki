@@ -43,7 +43,7 @@ This will be similar to a mini code retreat. We'll be tackling Conway's Game of 
 11. Ronaldo Gomes ([@linkrjr](http://twitter.com/linkrjr))
 12. Charles Dale ([@chuckdbacon](http://twitter.com/chuckdbacon))
 13. Arvind Kunday([@kunday](http://twitter.com/kunday))
-14. 
+14. Chris Bushell ([@chrisbushelloz](http://twitter.com/chrisbushelloz)) 
 15. 
 16. 
 
