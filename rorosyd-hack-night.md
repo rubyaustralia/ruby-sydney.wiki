@@ -44,7 +44,7 @@ This will be similar to a mini code retreat. We'll be tackling Conway's Game of 
 12. Charles Dale ([@chuckdbacon](http://twitter.com/chuckdbacon))
 13. Arvind Kunday([@kunday](http://twitter.com/kunday))
 14. Chris Bushell ([@chrisbushelloz](http://twitter.com/chrisbushelloz)) 
-15. Francisco Trindade ([@frankmt](http://twitter.com/frankmt)) 
+15. 
 16. David Parry ([@suranyami](http://twitter.com/suranyami))
 
 
