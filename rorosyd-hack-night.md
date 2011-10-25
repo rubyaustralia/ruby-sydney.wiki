@@ -38,7 +38,7 @@ This will be similar to a mini code retreat. We'll be tackling Conway's Game of 
 06. Tim McEwan ([@tjmcewan](http://twitter.com/tjmcewan))
 07. Sam Cavenagh
 08. James Sadler ([@freshtonic](http://twitter.com/freshtonic))
-09. Ben Wiseley ([@wiseleyb](http://twitter.com/wiseleyb))
+09. 
 10. Felix Tjandrawibawa ([@cemeng](http://twitter.com/cemeng))
 11. Ronaldo Gomes ([@linkrjr](http://twitter.com/linkrjr))
 12. Charles Dale ([@chuckdbacon](http://twitter.com/chuckdbacon))
@@ -55,7 +55,8 @@ This will be similar to a mini code retreat. We'll be tackling Conway's Game of 
 03. 
 
 
-
+### Bailed
+01. Ben Wiseley ([@wiseleyb](http://twitter.com/wiseleyb)) - sorry guys... just moved here and have to look at apartments tonight in Coogee.  Really wanted to come.
 ## Hack Night @ Digital Five
 
 *Tuesday 27th September* 2011, 6pm til 10ish
