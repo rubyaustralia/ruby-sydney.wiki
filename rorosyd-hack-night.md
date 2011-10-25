@@ -38,7 +38,7 @@ This will be similar to a mini code retreat. We'll be tackling Conway's Game of 
 06. Tim McEwan ([@tjmcewan](http://twitter.com/tjmcewan))
 07. Sam Cavenagh
 08. James Sadler ([@freshtonic](http://twitter.com/freshtonic))
-09. 
+09. Luke Chadwick ([@vertis](http://twitter.com/vertis))
 10. Felix Tjandrawibawa ([@cemeng](http://twitter.com/cemeng))
 11. Ronaldo Gomes ([@linkrjr](http://twitter.com/linkrjr))
 12. Charles Dale ([@chuckdbacon](http://twitter.com/chuckdbacon))
