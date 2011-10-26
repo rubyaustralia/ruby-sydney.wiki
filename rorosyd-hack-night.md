@@ -43,7 +43,7 @@ This will be similar to a mini code retreat. We'll be tackling Conway's Game of 
 11. Ronaldo Gomes ([@linkrjr](http://twitter.com/linkrjr))
 12. Charles Dale ([@chuckdbacon](http://twitter.com/chuckdbacon))
 13. Arvind Kunday([@kunday](http://twitter.com/kunday))
-14. Chris Bushell ([@chrisbushelloz](http://twitter.com/chrisbushelloz)) 
+14. 
 15. Ryan Bigg ([@ryanbigg](http://twitter.com/ryanbigg))
 16. David Parry ([@suranyami](http://twitter.com/suranyami))
 
@@ -58,7 +58,7 @@ This will be similar to a mini code retreat. We'll be tackling Conway's Game of 
 ### Bailed
 01. Ben Wiseley ([@wiseleyb](http://twitter.com/wiseleyb)) - sorry guys... just moved here and have to look at apartments tonight in Coogee.  Really wanted to come.
 02. Leonardo Borges ([@leonardo_borges](http://twitter.com/leonardo_borges))
-
+03. Chris Bushell ([@chrisbushelloz](http://twitter.com/chrisbushelloz)) 
 
 ## Hack Night @ Digital Five
 
