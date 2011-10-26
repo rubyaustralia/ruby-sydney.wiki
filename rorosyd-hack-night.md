@@ -32,7 +32,7 @@ This will be similar to a mini code retreat. We'll be tackling Conway's Game of 
 
 01. Julian Parry
 02. Josh Price ([@joshprice](http://twitter.com/joshprice))
-03. Leonardo Borges ([@leonardo_borges](http://twitter.com/leonardo_borges))
+03. 
 04. Marcio Marinho ([@marciomarinho](http://twitter.com/marciomarinho))
 05. Shane Niu ([@anklos](http://twitter.com/anklos))
 06. Tim McEwan ([@tjmcewan](http://twitter.com/tjmcewan))
@@ -57,6 +57,7 @@ This will be similar to a mini code retreat. We'll be tackling Conway's Game of 
 
 ### Bailed
 01. Ben Wiseley ([@wiseleyb](http://twitter.com/wiseleyb)) - sorry guys... just moved here and have to look at apartments tonight in Coogee.  Really wanted to come.
+02. Leonardo Borges ([@leonardo_borges](http://twitter.com/leonardo_borges))
 ## Hack Night @ Digital Five
 
 *Tuesday 27th September* 2011, 6pm til 10ish
