@@ -58,6 +58,8 @@ This will be similar to a mini code retreat. We'll be tackling Conway's Game of 
 ### Bailed
 01. Ben Wiseley ([@wiseleyb](http://twitter.com/wiseleyb)) - sorry guys... just moved here and have to look at apartments tonight in Coogee.  Really wanted to come.
 02. Leonardo Borges ([@leonardo_borges](http://twitter.com/leonardo_borges))
+
+
 ## Hack Night @ Digital Five
 
 *Tuesday 27th September* 2011, 6pm til 10ish
