@@ -1,3 +1,4 @@
+* **[[Sydney Code Retreat Info & Signup|syd code retreat]]**
 * **[[confirmed topics for rorosyd|rorosyd topics]]**
 * **[[rorosyd Hack Night info|rorosyd hack night]]**
 * [[Rails buglist|bug list]]
