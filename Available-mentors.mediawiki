@@ -14,4 +14,7 @@ If you're open to being a mentor, add your name below. Just to make it a bit mor
 | [http://avantbard.com Gabe Hollombe] || Yes || Yes || &nbsp; || CSS, HTML, JavaScript, Ruby, etc || &nbsp; || Via [http://twitter.com/gabehollombe twitter] or email (gabe at my domain dot com).
 |- 
 | [http://chrisdarroch.com Chris Darroch] || Yes || Yes || &nbsp; || CSS, HTML, JavaScript, Git || &nbsp; || Via [http://twitter.com/chrisdarroch twitter] or email (me at my domain dot com).
+|
+|- 
+| [http://scottharvey.co Scott Harvey] || Yes || Yes || &nbsp; || Ruby, Rails, Javascript, Backbone || &nbsp; || Via [http://twitter.com/scottharveyco twitter]
 |}
