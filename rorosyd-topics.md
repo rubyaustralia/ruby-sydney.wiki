@@ -8,7 +8,7 @@
 
 ## Lightning Talks (5min)
 
-* You?
+* Quick Ruby Tips, Scott Harvey [@scottharveyco](http://twitter.com/scottharveyco)
 * You?
 * You?
 
