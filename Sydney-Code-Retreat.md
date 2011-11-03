@@ -9,6 +9,7 @@ It'll be in building 4 of the City Campus, located on Harris St, Ultimo.  The ro
 Please aim to be a little early so you can find the room in time.
 
 The schedule for the day is as follows:
+
 * 9.30 - 10 intro, housekeeping
 * 10 - 11 session 1
 * 11 - 12 session 2
