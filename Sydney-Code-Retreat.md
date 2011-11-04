@@ -32,17 +32,6 @@ Signup below - hope to see you there!
 1. 
 1. 
 1. 
-1. 
-1. 
-1. 
-1. 
-1. 
-1. 
-1. 
-1. 
-1. 
-1. 
-
 
 ## Waiting list
 1. 
