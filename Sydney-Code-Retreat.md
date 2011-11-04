@@ -28,7 +28,7 @@ Signup below - hope to see you there!
 1. Daryl Manning [@awws](http://twitter.com/awws)
 1. Sam Cavenagh
 1. Gregory McIntyre [@gregmcintyre](http://twitter.com/gregmcintyre)
-1. 
+1. Chris Darroch [@chrisdarroch](http://twitter.com/chrisdarroch)
 1. 
 1. 
 1. 
