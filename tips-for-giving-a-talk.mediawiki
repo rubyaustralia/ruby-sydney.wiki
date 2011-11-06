@@ -25,3 +25,4 @@ Last but not least, don't forget to prepare your presentation.
 
 * [http://nubyonrails.com/articles/improve-your-technical-slides Geoffrey Grosenbach: Improve Your Technical Slides]
 * [http://www.presentationzen.com/ Presentation Zen]
+* [http://zachholman.com/posts/slide-design-for-developers/ Slide Design for Developers]
