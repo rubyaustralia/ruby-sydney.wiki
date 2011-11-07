@@ -2,9 +2,9 @@
 
 ## Presentations (15min)
 
-* Taking Parsing up a PEG, Rob Howard [@damncabbage](http://twitter.com/damncabbage) 
 * Declarative Cucumber, Mario Visic [@mariovisic](http://twitter.com/mariovisic)
 * More CoffeeScript, David Parry [@suranami](http://twitter.com/suranyami)
+* You?
 
 ## Lightning Talks (5min)
 
