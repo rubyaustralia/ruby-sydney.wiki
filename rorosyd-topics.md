@@ -4,11 +4,11 @@
 
 * Declarative Cucumber, Mario Visic [@mariovisic](http://twitter.com/mariovisic)
 * More CoffeeScript, David Parry [@suranami](http://twitter.com/suranyami)
-* You?
+* Mistakes? I've made a few, Andrew Grimm [@andrewjgrimm](http://twitter.com/andrewjgrimm)
 
 ## Lightning Talks (5min)
 
 * Quick Ruby Tips, Scott Harvey [@scottharveyco](http://twitter.com/scottharveyco)
-* Mistakes? I've had a few, Andrew Grimm [@andrewjgrimm](http://twitter.com/andrewjgrimm)
+* You?
 * You?
 
