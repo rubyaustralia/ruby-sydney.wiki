@@ -9,6 +9,6 @@
 ## Lightning Talks (5min)
 
 * Quick Ruby Tips, Scott Harvey [@scottharveyco](http://twitter.com/scottharveyco)
-* You?
+* Mistakes? I've had a few, Andrew Grimm [@andrewjgrimm](http://twitter.com/andrewjgrimm)
 * You?
 
