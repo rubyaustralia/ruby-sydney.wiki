@@ -30,7 +30,7 @@ Prizes, drinks & pizza sponsored by [Sensis API](http://developers.sensis.com.au
 07. Daniel Tsui ([@epochally](http://twitter.com/epochally))
 08. Andrew Grimm ([@andrewjgrimm](http://twitter.com/andrewjgrimm))
 09. Chris Darroch ([@chrisdarroch](http://twitter.com/chrisdarroch))
-10. 
+10. Shane Niu ([@anklos](http://twitter.com/anklos))
 11. 
 12. 
 13. 
