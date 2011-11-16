@@ -1,4 +1,4 @@
-## Hack Night @ Ninefold
+## Final Hack Night of 2011 @ Ninefold
 
 This is the final Hack Night for 2011, so we're doing something a bit special.
 
