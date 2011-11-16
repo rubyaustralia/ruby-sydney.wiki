@@ -17,28 +17,28 @@ call Lachlan on 0407 091 518 to be let in.
 RSVP below, there is room for 20 people, add yourself to the waiting list if it fills up.
 If you pull out please add the first name on the waiting list to the list and let them know.
 
-Prizes, drinks & pizza generously sponsored by [Sensis API](http://developers.sensis.com.au/).
+Prizes, drinks & pizza sponsored by [Sensis API](http://developers.sensis.com.au/). Once again [Ninefold](http://ninefold.com) is generously letting us use their office space for the evening.
 
 ### Names
 
 01. Lachlan Hardy ([@lachlanhardy](http://twitter.com/lachlanhardy))
 02. Josh Price ([@joshprice](http://twitter.com/joshprice))
-03.
-04.
-05.
-06.
-07.
-08.
-09.
-10.
-11.
-12.
-13.
-14. 
-15.
-16.
-17.
-18.
+03. 
+04. 
+05. 
+06. 
+07. 
+08. 
+09. 
+10. 
+11. 
+12. 
+13. 
+14.  
+15. 
+16. 
+17. 
+18. 
 19.  
 20.  
 
