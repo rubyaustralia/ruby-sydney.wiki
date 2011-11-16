@@ -1,3 +1,53 @@
+## Hack Night @ Ninefold
+
+This is the final Hack Night for 2011, so we're doing something a bit special.
+
+Sensis API is sponsoring prizes for the best app or mashup built using their API. They'll also be sponsoring food and drinks.
+
+[Register for your API key and browse the docs here](http://developers.sensis.com.au)
+
+*Monday 21st November* 2011, 6pm til 10ish
+
+*Ninefold*  
+_Level 15, Allianz Building_
+_2 Market St, Sydney 2000_
+
+call Lachlan on 0407 091 518 to be let in.
+
+RSVP below, there is room for 20 people, add yourself to the waiting list if it fills up.
+If you pull out please add the first name on the waiting list to the list and let them know.
+
+Prizes, drinks & pizza generously sponsored by [Sensis API](http://developers.sensis.com.au/).
+
+### Names
+
+01. Lachlan Hardy ([@lachlanhardy](http://twitter.com/lachlanhardy))
+02. Josh Price ([@joshprice](http://twitter.com/joshprice))
+03.
+04.
+05.
+06.
+07.
+08.
+09.
+10.
+11.
+12.
+13.
+14. 
+15.
+16.
+17.
+18.
+19.  
+20.  
+
+### Waiting List
+
+1. 
+2. 
+3. 
+
 ## Hack Night @ ThoughtWorks
 
 *Wednesday 26th October* 2011, 6pm til 10ish
