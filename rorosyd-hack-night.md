@@ -27,7 +27,7 @@ Prizes, drinks & pizza sponsored by [Sensis API](http://developers.sensis.com.au
 04. Tim McEwan ([@tjmcewan](http://twitter.com/tjmcewan))
 05. Nicholas Jefferson
 06. Rufus Post ([@rufuspost](http://twitter.com/rufuspost))
-07. 
+07. Daniel Tsui ([@epochally](http://twitter.com/epochally))
 08. 
 09. 
 10. 
