@@ -32,7 +32,7 @@ Prizes, drinks & pizza sponsored by [Sensis API](http://developers.sensis.com.au
 09. Chris Darroch ([@chrisdarroch](http://twitter.com/chrisdarroch))
 10. Shane Niu ([@anklos](http://twitter.com/anklos))
 11. David Parry ([@suranyami](http://twitter.com/suranyami))
-12. 
+12. Dave Peterson ([@dhpeterson](http://twitter.com/dhpeterson))
 13. 
 14.  
 15. 
