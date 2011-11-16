@@ -25,7 +25,7 @@ Prizes, drinks & pizza sponsored by [Sensis API](http://developers.sensis.com.au
 02. Josh Price ([@joshprice](http://twitter.com/joshprice))
 03. Scott Harvey ([@scottharveyco](http://twitter.com/scottharveyco))
 04. Tim McEwan ([@tjmcewan](http://twitter.com/tjmcewan))
-05. 
+05. Nicholas Jefferson
 06. 
 07. 
 08. 
