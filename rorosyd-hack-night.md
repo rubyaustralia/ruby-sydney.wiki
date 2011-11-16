@@ -23,8 +23,8 @@ Prizes, drinks & pizza sponsored by [Sensis API](http://developers.sensis.com.au
 
 01. Lachlan Hardy ([@lachlanhardy](http://twitter.com/lachlanhardy))
 02. Josh Price ([@joshprice](http://twitter.com/joshprice))
-03. 
-04. 
+03. Scott Harvey ([@scottharveyco](http://twitter.com/scottharveyco))
+04. Tim McEwan ([@tjmcewan](http://twitter.com/tjmcewan))
 05. 
 06. 
 07. 
