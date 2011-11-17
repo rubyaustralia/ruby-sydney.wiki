@@ -6,6 +6,8 @@ Sensis API is sponsoring prizes for the best app or mashup built using their API
 
 [Register for your API key and browse the docs here](http://developers.sensis.com.au)
 
+I (Ben/@wiseleyb) did a quick gem up to make using Sensis API super simple... haven't tested report and look_up_by_id much but search is working https://github.com/wiseleyb/Sensis 
+
 *Monday 21st November* 2011, 6pm til 10ish
 
 *Ninefold*  
@@ -34,7 +36,7 @@ Prizes, drinks & pizza sponsored by [Sensis API](http://developers.sensis.com.au
 11. David Parry ([@suranyami](http://twitter.com/suranyami))
 12. Dave Peterson ([@dhpeterson](http://twitter.com/dhpeterson))
 13. Mario Visic ([@mariovisic](http://twitter.com/mariovisic))
-14.  
+14. Ben Wiseley ([@wiseleyb](http://twitter.com/wiseleyb)) 
 15. 
 16. 
 17. 
