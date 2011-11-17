@@ -40,7 +40,7 @@ Prizes, drinks & pizza sponsored by [Sensis API](http://developers.sensis.com.au
 15. Trev Nowak ([@teeerevor](http://twitter.com/teeerevor))
 16. Leonard Garvey ([@lgarvey](http://twitter.com/lgarvey))
 17. Jules Parry ([@julesparry](http://twitter.com/julesparry))
-18. 
+18. Vaughan Allan ([@vornstar](http://twitter.com/vornstar))
 19.  
 20.  
 
