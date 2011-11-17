@@ -38,7 +38,7 @@ Prizes, drinks & pizza sponsored by [Sensis API](http://developers.sensis.com.au
 13. Mario Visic ([@mariovisic](http://twitter.com/mariovisic))
 14. Ben Wiseley ([@wiseleyb](http://twitter.com/wiseleyb)) 
 15. Trev Nowak ([@teeerevor](http://twitter.com/teeerevor))
-16. Jules Parry ([@julesparry])(htpp://twitter.com/julesparry)
+16. Leonard Garvey ([@lgarvey](http://twitter.com/lgarvey))
 17. 
 18. 
 19.  
