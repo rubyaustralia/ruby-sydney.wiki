@@ -42,7 +42,7 @@ Prizes, drinks & pizza sponsored by [Sensis API](http://developers.sensis.com.au
 17. Jules Parry ([@julesparry](http://twitter.com/julesparry))
 18. Vaughan Allan ([@vornstar](http://twitter.com/vornstar))
 19. Thomas Sinclair ([@anathematic](http://twitter.com/anathematic))
-20. Shaun Wilde ([@scubamunki](http://twitter.com/scubamunki)) 
+20. 
 
 ### Waiting List
 
