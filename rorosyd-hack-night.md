@@ -32,7 +32,7 @@ Prizes, drinks & pizza sponsored by [Sensis API](http://developers.sensis.com.au
 07. 
 08. Andrew Grimm ([@andrewjgrimm](http://twitter.com/andrewjgrimm))
 09. Chris Darroch ([@chrisdarroch](http://twitter.com/chrisdarroch))
-10. 
+10. Marius Kraemer
 11. David Parry ([@suranyami](http://twitter.com/suranyami))
 12. Dave Peterson ([@dhpeterson](http://twitter.com/dhpeterson))
 13. Mario Visic ([@mariovisic](http://twitter.com/mariovisic))
