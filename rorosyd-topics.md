@@ -2,7 +2,7 @@
 
 ## Presentations (15min)
 
-* Corey Haines' Sydney CodeRetreat - a retrospective
+* Corey Haines' Sydney CodeRetreat - a retrospective. Steve Ringo
 * You?
 * You?
 
