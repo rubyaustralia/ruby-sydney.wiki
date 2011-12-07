@@ -2,7 +2,7 @@
 
 ## Presentations (15min)
 
-* You?
+* Corey Haines' Sydney CodeRetreat - a retrospective
 * You?
 * You?
 
