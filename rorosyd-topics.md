@@ -8,7 +8,7 @@
 
 ## Lightning Talks (5min)
 
-* You?
+* Engine war stories [Ryan Bigg](http://twitter.com/ryanbigg)
 * You?
 * You?
 
