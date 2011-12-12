@@ -4,7 +4,7 @@
 
 * Corey Haines' Sydney CodeRetreat - a retrospective. Steve Ringo
 * You?
-* You?
+* All I want for Matz-mas - Andrew Grimm
 
 ## Lightning Talks (5min)
 
