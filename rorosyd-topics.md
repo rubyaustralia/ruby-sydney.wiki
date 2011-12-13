@@ -2,7 +2,7 @@
 
 ## Presentations (15min)
 
-* Corey Haines' Sydney CodeRetreat - a retrospective. Steve Ringo
+* Corey Haines' Sydney CodeRetreat - a retrospective. Steve Ringo (Tentative)
 * Unshredding Like A Boss - A retrospective on solving the Instagram Unshredder Challenge using CoffeeScript and Canvas by [Gabe Hollombe](http://twitter.com/gabehollombe) (http://instagram-engineering.tumblr.com/post/12651721845/instagram-engineering-challenge-the-unshredder)
 * All I want for Matz-mas - Andrew Grimm
 
