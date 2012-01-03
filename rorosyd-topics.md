@@ -3,7 +3,7 @@
 ## Presentations (15min)
 
 * Something something something CouchDB - Steve Ringo
-* You?
+* EventMachine + WebSockets - David Parry [@suranyami](http://twitter.com/suranyami)
 * You?
 
 ## Lightning Talks (5min)
