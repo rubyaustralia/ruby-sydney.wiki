@@ -2,7 +2,7 @@
 
 ## Presentations (15min)
 
-* You?
+* Something something something CouchDB - Steve Ringo
 * You?
 * You?
 
