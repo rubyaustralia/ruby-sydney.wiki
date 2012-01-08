@@ -4,7 +4,6 @@
 
 * Something something something CouchDB - Steve Ringo
 * EventMachine + WebSockets - David Parry [@suranyami](http://twitter.com/suranyami)
-* Omnidirectional styrofoam ball cutters - James Sadler [@freshtonic](http://twitter.com/freshtonic)
 
 ## Lightning Talks (5min)
 
@@ -12,3 +11,4 @@
 * You?
 * You?
 
+Note: @freshtonic cancelled due to unforeseen house flooding and having no time to prep... next month I promise!
