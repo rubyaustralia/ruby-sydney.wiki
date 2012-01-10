@@ -2,7 +2,6 @@
 
 ## Presentations (15min)
 
-* Something something something CouchDB - Steve Ringo
 * EventMachine + WebSockets - David Parry [@suranyami](http://twitter.com/suranyami)
 
 ## Lightning Talks (5min)
@@ -12,3 +11,5 @@
 * You?
 
 Note: @freshtonic cancelled due to unforeseen house flooding and having no time to prep... next month I promise!
+
+Note: Steven Ringo has also had to cancel
