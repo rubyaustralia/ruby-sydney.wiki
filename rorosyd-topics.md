@@ -6,7 +6,7 @@
 
 ## Lightning Talks (5min)
 
-* You?
+* Decorating your Rails models with Draper - Keith Pitty [@keithpitty](http://twitter.com/keithpitty)
 * You?
 * You?
 
