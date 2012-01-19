@@ -43,12 +43,8 @@ Atlassian will provide a (non pizza) dinner and beer.
 
 1. 
 2. 
-3.
+3. 
 4. 
-
-### Can't make it
-
-1. Andrew Grimm
 
 ## Final Hack Night of 2011 @ Ninefold
 
