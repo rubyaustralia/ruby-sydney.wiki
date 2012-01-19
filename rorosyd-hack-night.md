@@ -1,3 +1,65 @@
+## Hack Night @ Atlassian
+
+*Wednesday 25th January* 2012, 6pm til 10ish
+
+*Atlassian*  
+_the basement_
+_173-185 Sussex Street_
+_Sydney_
+
+On the corner of Sussex and Market, diagonally opposite to the Shelbourne Hotel. 
+
+Same venue and location as SydJS! Head down the stairs that creep around the back of the building, then up the stairs to the basement area.
+
+RSVP below. There is room for between 16-30 people, add yourself to the waiting list if it fills up.
+If you pull out please add the first name on the waiting list to the list and let them know.
+
+Please don't put your name down if you're not going to show up!
+
+We might take a stab at hacking things on top of the new JIRA 5 APIs, though other suggestions are welcome.
+
+Atlassian will provide dinner and beer.
+
+### Names
+
+01. Chris Darroch ([@chrisdarroch](http://twitter.com/chrisdarroch))
+02. Josh Price ([@joshprice](http://twitter.com/joshprice))
+03. 
+04. 
+05. 
+06. 
+07. 
+08. 
+09. 
+10. 
+11. 
+12. 
+13. 
+14. 
+15. 
+16. 
+17. 
+18. 
+19. 
+20. 
+21. 
+22. 
+23. 
+24. 
+25. 
+26. 
+27. 
+28. 
+29. 
+30. 
+
+### Waiting List
+
+1. 
+2. 
+3. 
+
+
 ## Final Hack Night of 2011 @ Ninefold
 
 This is the final Hack Night for 2011, so we're doing something a bit special.
