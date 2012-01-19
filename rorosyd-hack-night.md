@@ -18,7 +18,7 @@ Please don't put your name down if you're not going to show up!
 
 We might take a stab at hacking things on top of the new JIRA 5 APIs, though other suggestions are welcome.
 
-Atlassian will provide (a non pizza) dinner and beer.
+Atlassian will provide a (non pizza) dinner and beer.
 
 ### Names
 
@@ -45,6 +45,10 @@ Atlassian will provide (a non pizza) dinner and beer.
 2. 
 3.
 4. 
+
+### Can't make it
+
+1. Andrew Grimm
 
 ## Final Hack Night of 2011 @ Ninefold
 
