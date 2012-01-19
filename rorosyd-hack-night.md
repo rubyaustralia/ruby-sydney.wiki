@@ -25,7 +25,7 @@ Atlassian will provide a (non pizza) dinner and beer.
 01. Chris Darroch ([@chrisdarroch](http://twitter.com/chrisdarroch))
 02. Josh Price ([@joshprice](http://twitter.com/joshprice))
 03. Nick Sewell ([@nicsewell](http://twitter.com/nicsewell))
-04. Mario Visic ([@mariovisic])(http://twitter.com/mariovisic)
+04. Mario Visic ([@mariovisic](http://twitter.com/mariovisic))
 05. 
 06. 
 07. 
