@@ -11,14 +11,14 @@ On the corner of Sussex and Market, diagonally opposite to the Shelbourne Hotel.
 
 Same venue and location as SydJS! Head down the stairs that creep around the back of the building, then up the stairs to the basement area.
 
-RSVP below. There is room for between 16-30 people, add yourself to the waiting list if it fills up.
+RSVP below. There is room for 16 people (maybe more), add yourself to the waiting list if it fills up.
 If you pull out please add the first name on the waiting list to the list and let them know.
 
 Please don't put your name down if you're not going to show up!
 
 We might take a stab at hacking things on top of the new JIRA 5 APIs, though other suggestions are welcome.
 
-Atlassian will provide dinner and beer.
+Atlassian will provide (a non pizza) dinner and beer.
 
 ### Names
 
@@ -38,27 +38,13 @@ Atlassian will provide dinner and beer.
 14. 
 15. 
 16. 
-17. 
-18. 
-19. 
-20. 
-21. 
-22. 
-23. 
-24. 
-25. 
-26. 
-27. 
-28. 
-29. 
-30. 
 
 ### Waiting List
 
 1. 
 2. 
-3. 
-
+3.
+4. 
 
 ## Final Hack Night of 2011 @ Ninefold
 
