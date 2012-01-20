@@ -16,7 +16,7 @@ If you pull out please add the first name on the waiting list to the list and le
 
 Please don't put your name down if you're not going to show up!
 
-We might take a stab at hacking things on top of the new JIRA 5 APIs, though other suggestions are welcome.
+We might be keeping this hack night a little unstructured. I'm sure there'll be a few people who've got something from Railscamp they're keen to keep hacking on. I also know there's people keen to play with Backbone, NodeJS and other fun frameworks. If we're stapped for ideas, we might take a stab at hacking things on top of the new JIRA 5 APIs.
 
 Atlassian will provide a (non pizza) dinner and beer.
 
