@@ -30,7 +30,7 @@ Atlassian will provide a (non pizza) dinner and beer.
 06. Daryl Manning ([@awws](http://twitter.com/awws))
 07. David Parry ([@suranyami](http://twitter.com/suranyami))
 08. Tim Gleeson ([@timjgleeson](http://twitter.com/timjgleeson))
-09. 
+09. SengMing Tan ([@sengming](http://twitter.com/sengming))
 10. 
 11. 
 12. 
