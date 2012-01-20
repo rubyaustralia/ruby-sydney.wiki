@@ -28,7 +28,7 @@ Atlassian will provide a (non pizza) dinner and beer.
 04. Mario Visic ([@mariovisic](http://twitter.com/mariovisic))
 05. James Sadler ([@freshtonic](http:twitter.com/freshtonic))
 06. Daryl Manning ([@awws](http://twitter.com/awws))
-07. 
+07. David Parry ([@suranyami](http://twitter.com/suranyami))
 08. 
 09. 
 10. 
