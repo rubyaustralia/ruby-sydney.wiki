@@ -31,7 +31,7 @@ Atlassian will provide a (non pizza) dinner and beer.
 07. David Parry ([@suranyami](http://twitter.com/suranyami))
 08. Tim Gleeson ([@timjgleeson](http://twitter.com/timjgleeson))
 09. SengMing Tan ([@sengming](http://twitter.com/sengming))
-10. 
+10. Glenn Martin
 11. 
 12. 
 13. 
