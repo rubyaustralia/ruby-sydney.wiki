@@ -33,7 +33,7 @@ Atlassian will provide a (non pizza) dinner and beer.
 09. SengMing Tan ([@sengming](http://twitter.com/sengming))
 10. Glenn Martin
 11. Phil Oye ([@philoye](http://twitter.com/philoye))
-12. 
+12. Barry Teoh ([@nolim1t](http://twitter.com/nolim1t))
 13. 
 14. 
 15. 
