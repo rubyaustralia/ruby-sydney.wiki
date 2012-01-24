@@ -11,3 +11,5 @@
 * Heroku Q & A - Lincoln Stoll [@lstoll](http://twitter.com/lstoll)
 * You?
 * You?
+
+Note: It is just possible that James has dreamt up his title as a placeholder but he assures us that his topic will be different to the one he didn't present on last month.
