@@ -2,7 +2,7 @@
 
 ## Presentations (15min)
 
-* Learnings of awesome logfile munging for make benefit rorosyd - James Sadler [@freshtonic](http://twitter.com/freshtonic)
+* Learnings of awesome logfile munging for make great benefit rorosyd - James Sadler [@freshtonic](http://twitter.com/freshtonic)
 * You?
 * You?
 
