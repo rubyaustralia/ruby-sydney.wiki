@@ -30,7 +30,6 @@ Atlassian will provide a (non pizza) dinner and beer.
 06. Daryl Manning ([@awws](http://twitter.com/awws))
 07. David Parry ([@suranyami](http://twitter.com/suranyami))
 08. Tim Gleeson ([@timjgleeson](http://twitter.com/timjgleeson))
-09. SengMing Tan ([@sengming](http://twitter.com/sengming))
 10. Glenn Martin
 11. Phil Oye ([@philoye](http://twitter.com/philoye))
 
@@ -46,6 +45,9 @@ Atlassian will provide a (non pizza) dinner and beer.
 2. 
 3. 
 4. 
+
+### Bailed
+09. SengMing Tan ([@sengming](http://twitter.com/sengming)) - Sorry guys, can't make it because of the rain.
 
 ## Final Hack Night of 2011 @ Ninefold
 
