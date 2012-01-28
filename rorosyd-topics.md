@@ -3,7 +3,7 @@
 ## Presentations (15min)
 
 * Learnings of awesome logfile munging for make great benefit rorosyd - James Sadler [@freshtonic](http://twitter.com/freshtonic)
-* Writing APIs with Grape - Mario Visic [@mariovisic](http://twitter.com/mariovisic)
+* Creating neat APIs with Grape - Mario Visic [@mariovisic](http://twitter.com/mariovisic)
 * You?
 
 ## Lightning Talks (5min)
