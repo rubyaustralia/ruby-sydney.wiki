@@ -9,5 +9,5 @@
 ## Lightning Talks (5min)
 
 * Heroku Q & A - Lincoln Stoll [@lstoll](http://twitter.com/lstoll)
-* You?
+* Ruby Australia - Keith Pitty [@keithpitty](http://twitter.com/keithpitty)
 * You?
