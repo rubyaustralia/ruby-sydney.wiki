@@ -5,7 +5,7 @@
 * Learnings of awesome logfile munging for make great benefit rorosyd - James Sadler [@freshtonic](http://twitter.com/freshtonic)
 * Creating neat APIs with Grape - Mario Visic [@mariovisic](http://twitter.com/mariovisic)
 * Heteromorphic Fantasy: Obrie's state_machine - Rob Howard
-* CouchDB - Steven Ringo [@stevenringo](http://twitter.com/stevenringo)
+* Lessons learned building a Rails-iOS app with CouchDB - Steven Ringo [@stevenringo](http://twitter.com/stevenringo)
 
 ## Lightning Talks (5min)
 
