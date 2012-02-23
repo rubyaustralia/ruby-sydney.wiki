@@ -9,8 +9,6 @@ _Sydney_
 
 RSVP by entering your name below. There is room for 16 people, add yourself to the waiting list if it fills up. If you pull out please add the first name on the waiting list to the list and let them know.
 
-Please don't put your name down if you're not going to show up!
-
 Sensis and SAPI will be sponsoring beer and food for the evening, so if you need business listing data for your application you might want to check it out at http://developers.sensis.com.au
 
 ### Names
