@@ -1,3 +1,44 @@
+## Hack Night @ Pollenizer
+
+*Tuesday 28th February* 2012, 6pm til 10ish
+
+*Pollenizer*
+_180 Commonwealth St_
+_Surry Hills NSW 2010_
+_Sydney_
+
+RSVP by entering your name below. There is room for 16 people, add yourself to the waiting list if it fills up. If you pull out please add the first name on the waiting list to the list and let them know.
+
+Please don't put your name down if you're not going to show up!
+
+Sensis and SAPI will be sponsoring beer and food for the evening, so if you need business listing data for your application you might want to check it out at http://developers.sensis.com.au
+
+### Names
+
+01. Josh Price ([@joshprice](http://twitter.com/joshprice))
+02. 
+03. 
+04. 
+05. 
+06. 
+07. 
+08. 
+10. 
+11. 
+12.
+13. 
+14. 
+15. 
+16. 
+
+### Waiting List
+
+1. 
+2. 
+3. 
+4. 
+
+
 ## Hack Night @ Atlassian
 
 *Wednesday 25th January* 2012, 6pm til 10ish
