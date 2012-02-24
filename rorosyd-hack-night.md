@@ -19,7 +19,7 @@ Sensis and SAPI will be sponsoring beer and food for the evening, so if you need
 04. Barry Teoh ([@nolim1t](http://twitter.com/nolim1t))
 05. Daryl Manning ([awws](http://twitter.com/awws))
 06. Tim McEwan ([tjmcewan](http://twitter.com/tjmcewan))
-07. 
+07. Shane Niu ([@anklos](http://twitter.com/anklos))
 08. 
 10. 
 11. 
