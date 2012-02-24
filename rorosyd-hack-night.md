@@ -25,7 +25,7 @@ Sensis and SAPI will be sponsoring beer and food for the evening, so if you need
 10. Dane Schneider ([@danenenania](http://twitter.com/danenania))
 11. David Hong ([@hongymagic](http://twitter.com/hongymagic))
 12. Rob Howard ([@damncabbage](http://twitter.com/damncabbage))
-13. Vaughan Allan([@vornstar])(http://twitter.com/vornstar))
+13. Vaughan Allan ([@vornstar](http://twitter.com/vornstar))
 14. 
 15. 
 16. 
