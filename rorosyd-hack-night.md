@@ -23,7 +23,7 @@ Sensis and SAPI will be sponsoring beer and food for the evening, so if you need
 08. Nick Sinenko [@nsinenko](http://twitter.com/nsinenko)
 09. Nick Sewell ([@nicsewell](http://twitter.com/nicsewell))
 10. Dane Schneider ([@danenenania](http://twitter.com/danenania))
-11. 
+11. David Hong ([@hongymagic](http://twitter.com/hongymagic))
 12. 
 13. 
 14. 
