@@ -15,8 +15,8 @@ Sensis and SAPI will be sponsoring beer and food for the evening, so if you need
 
 01. Josh Price ([@joshprice](http://twitter.com/joshprice))
 02. Mark Wotton ([@mwotton](http://twitter.com/mwotton))
-03. Andrew Grimm (@andrewjgrimm)
-04. 
+03. Andrew Grimm ([@andrewjgrimm](http://twitter.com/andrewjgrimm))
+04. Barry Teoh ([@nolim1t](http://twitter.com/nolim1t))
 05. 
 06. 
 07. 
