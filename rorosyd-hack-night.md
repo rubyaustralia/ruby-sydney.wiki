@@ -21,6 +21,7 @@ Sensis and SAPI will be sponsoring beer and food for the evening, so if you need
 06. Tim McEwan ([tjmcewan](http://twitter.com/tjmcewan))
 07. Shane Niu ([@anklos](http://twitter.com/anklos))
 08. Nick Sinenko [@nsinenko](http://twitter.com/nsinenko)
+09. Nick Sewell ([@nicsewell](http://twitter.com/nicsewell))
 10. 
 11. 
 12. 
