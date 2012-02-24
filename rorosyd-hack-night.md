@@ -17,7 +17,7 @@ Sensis and SAPI will be sponsoring beer and food for the evening, so if you need
 02. Mark Wotton ([@mwotton](http://twitter.com/mwotton))
 03. Andrew Grimm ([@andrewjgrimm](http://twitter.com/andrewjgrimm))
 04. Barry Teoh ([@nolim1t](http://twitter.com/nolim1t))
-05. 
+05. Daryl Manning ([awws](http://twitter.com/awws))
 06. 
 07. 
 08. 
