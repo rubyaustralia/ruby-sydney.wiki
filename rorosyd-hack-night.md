@@ -28,7 +28,7 @@ Sensis and SAPI will be sponsoring beer and food for the evening, so if you need
 13. Vaughan Allan ([@vornstar](http://twitter.com/vornstar))
 14. Matt Stone ([@matthieu_stone](http://twitter.com/matthieu_stone))
 15. SengMing Tan ([@sengming](http://twitter.com/sengming))
-16. 
+16. Ben Wiseley ([@wiseleyb](http://twitter.com/wiseleyb))
 
 ### Waiting List
 
