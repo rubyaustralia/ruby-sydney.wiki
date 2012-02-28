@@ -24,11 +24,11 @@ Sensis and SAPI will be sponsoring beer and food for the evening, so if you need
 09. Nick Sewell ([@nicsewell](http://twitter.com/nicsewell))
 10. Dane Schneider ([@danenenania](http://twitter.com/danenania))
 11. David Hong ([@hongymagic](http://twitter.com/hongymagic))
-12. Rob Howard ([@damncabbage](http://twitter.com/damncabbage))
+12. Ben Wiseley ([@wiseleyb](http://twitter.com/wiseleyb))
 13. Vaughan Allan ([@vornstar](http://twitter.com/vornstar))
 14. Matt Stone ([@matthieu_stone](http://twitter.com/matthieu_stone))
 15. SengMing Tan ([@sengming](http://twitter.com/sengming))
-16. Ben Wiseley ([@wiseleyb](http://twitter.com/wiseleyb))
+16. 
 
 ### Waiting List
 
