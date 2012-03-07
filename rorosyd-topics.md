@@ -4,7 +4,7 @@
 
 * Your topic - you [@yourtwitter](http://twitter.com/yourtwitter)
 * Your topic - you [@yourtwitter](http://twitter.com/yourtwitter)
-* Your topic - you [@yourtwitter](http://twitter.com/yourtwitter)
+* Riak and Ripple, yet another NoSQL solution - Tim McGilchrist [@lambda_foo](http://twitter.com/lambda_foo)
 
 ## Lightning Talks (5min)
 
