@@ -9,5 +9,5 @@
 ## Lightning Talks (5min)
 
 * YAFTL (Yet Another Fucking TODO List) - Richard Heycock [@filterfish](http://twitter.com/filterfish)
-* Sapporo RubyKaigi: the RubyKaigi you have when you're not having a RubyKaigi - Andrew Grimm [@andrewjgrimm](http://twitter.com/andrewjgrimm)
+* Sapporo RubyKaigi 2012: the RubyKaigi you have when you're not having a RubyKaigi - Andrew Grimm [@andrewjgrimm](http://twitter.com/andrewjgrimm)
 * Your topic - you [@yourtwitter](http://twitter.com/yourtwitter)
