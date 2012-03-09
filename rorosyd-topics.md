@@ -2,9 +2,9 @@
 
 ## Presentations (15min)
 
-* Your topic - you [@yourtwitter](http://twitter.com/yourtwitter)
-* Your topic - you [@yourtwitter](http://twitter.com/yourtwitter)
+* Semantic Modelling - Clifford Heath [@cliffordheath](http://twitter.com/@cliffordheath)
 * Riak and Ripple, yet another NoSQL solution - Tim McGilchrist [@lambda_foo](http://twitter.com/lambda_foo)
+* Your topic - you [@yourtwitter](http://twitter.com/yourtwitter)
 
 ## Lightning Talks (5min)
 
