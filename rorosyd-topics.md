@@ -2,7 +2,7 @@
 
 ## Presentations (15min)
 
-* Semantic Modelling - Clifford Heath [@cliffordheath](http://twitter.com/@cliffordheath)
+* Semantic Modelling - Queries in the Constellation Query Language - Clifford Heath [@cliffordheath](http://twitter.com/@cliffordheath)
 * Riak and Ripple, yet another NoSQL solution - Tim McGilchrist [@lambda_foo](http://twitter.com/lambda_foo)
 * Your topic - you [@yourtwitter](http://twitter.com/yourtwitter)
 
