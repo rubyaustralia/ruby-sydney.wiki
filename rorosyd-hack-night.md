@@ -15,8 +15,8 @@ Call Tim on 0413 877 188 to be let in.
 ### Names
 
 01. Josh Price ([@joshprice](http://twitter.com/joshprice))
-02. Daryl Manning ([awws](http://twitter.com/awws))
-03. Tim McEwan ([tjmcewan](http://twitter.com/tjmcewan))
+02. Daryl Manning ([@awws](http://twitter.com/awws))
+03. Tim McEwan ([@tjmcewan](http://twitter.com/tjmcewan))
 04. Scott Harvey ([@scottharveyco](http://twitter.com/scottharveyco))
 05. Dave Tong ([@dave_tong](http://twitter.com/dave_tong))
 06. 
