@@ -2,7 +2,7 @@
 
 *Tuesday 27th March* 2012, 6pm til 10ish
 
-*Institute for Sustainable Futures, UTS*
+*Institute for Sustainable Futures, UTS*  
 [_11/235 Jones st_
 _Ultimo NSW 2007_](http://g.co/maps/vd8wp)
 
