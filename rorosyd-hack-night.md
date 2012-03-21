@@ -20,7 +20,7 @@ Call Tim on 0413 877 188 to be let in.
 04. Scott Harvey ([@scottharveyco](http://twitter.com/scottharveyco))
 05. Dave Tong ([@dave_tong](http://twitter.com/dave_tong))
 06. Ben Wiseley ([@wiseleyb](http://twitter.com/wiseleyb))
-07. 
+07. Rob Howard ([@damncabbage](http://twitter.com/damncabbage))
 08. 
 09. 
 10. 
