@@ -10,7 +10,7 @@ RSVP by entering your name below. There is room for 16 people, add yourself to t
 
 ISF will be sponsoring beer and food for the evening, so if you need any sustainability research done, please check out our [ISF](http://isf.uts.edu.au).
 
-Call Tim on 0413 877 188 to be let in.
+Call Tim on 0413 877 188 to be let in to the building.
 
 ### Names
 
@@ -26,7 +26,7 @@ Call Tim on 0413 877 188 to be let in.
 10. Nick Sewell ([@nicsewell](http://twitter.com/nicsewell))
 11. Rufus Post ([@rufuspost](http://twitter.com/rufuspost))
 12. Tim Gleeson ([@timjgleeson](http://twitter.com/timjgleeson))
-13. 
+13. Drazen
 14. 
 15. 
 16. 
