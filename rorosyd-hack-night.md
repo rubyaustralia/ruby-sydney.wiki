@@ -18,15 +18,15 @@ Call Tim on 0413 877 188 to be let in to the building.
 02. Daryl Manning ([@awws](http://twitter.com/awws))
 03. Tim McEwan ([@tjmcewan](http://twitter.com/tjmcewan))
 04. Scott Harvey ([@scottharveyco](http://twitter.com/scottharveyco))
-05. Dave Tong ([@dave_tong](http://twitter.com/dave_tong))
-06. 
-07. Rob Howard ([@damncabbage](http://twitter.com/damncabbage))
-08. Leonard Garvey ([@lgarvey](http://twitter.com/lgarvey))
-09. Andrew Grimm ([@andrewjgrimm](http://twitter.com/andrewjgrimm))
-10. Nick Sewell ([@nicsewell](http://twitter.com/nicsewell))
-11. Rufus Post ([@rufuspost](http://twitter.com/rufuspost))
-12. Tim Gleeson ([@timjgleeson](http://twitter.com/timjgleeson))
-13. Drazen
+05. Rob Howard ([@damncabbage](http://twitter.com/damncabbage))
+06. Leonard Garvey ([@lgarvey](http://twitter.com/lgarvey))
+07. Andrew Grimm ([@andrewjgrimm](http://twitter.com/andrewjgrimm))
+08. Nick Sewell ([@nicsewell](http://twitter.com/nicsewell))
+09. Rufus Post ([@rufuspost](http://twitter.com/rufuspost))
+10. Tim Gleeson ([@timjgleeson](http://twitter.com/timjgleeson))
+11. Drazen
+12. 
+13. 
 14. 
 15. 
 16. 
