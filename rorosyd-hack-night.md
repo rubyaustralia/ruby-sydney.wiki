@@ -25,8 +25,8 @@ Call Tim on 0413 877 188 to be let in to the building.
 09. Rufus Post ([@rufuspost](http://twitter.com/rufuspost))
 10. Tim Gleeson ([@timjgleeson](http://twitter.com/timjgleeson))
 11. Drazen
-12. 
-13. 
+12. Irina Belsky ([@irinabelsky](http://twitter.com/irinabelsky))
+13. Chris Lord
 14. 
 15. 
 16. 
