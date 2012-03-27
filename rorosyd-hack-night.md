@@ -22,12 +22,12 @@ Call Tim on 0413 877 188 to be let in to the building.
 06. Leonard Garvey ([@lgarvey](http://twitter.com/lgarvey))
 07. Andrew Grimm ([@andrewjgrimm](http://twitter.com/andrewjgrimm))
 08. Nick Sewell ([@nicsewell](http://twitter.com/nicsewell))
-09. Rufus Post ([@rufuspost](http://twitter.com/rufuspost))
-10. Tim Gleeson ([@timjgleeson](http://twitter.com/timjgleeson))
-11. Drazen
-12. Irina Belsky ([@irinabelsky](http://twitter.com/irinabelsky))
-13. Chris Lord
-14. Vorn ([@vornstar](http://twitter.com/vornstar), [@bicycli_st](http://twitter.com/bicycli_st)) :)
+09. Tim Gleeson ([@timjgleeson](http://twitter.com/timjgleeson))
+10. Drazen
+11. Irina Belsky ([@irinabelsky](http://twitter.com/irinabelsky))
+12. Chris Lord
+13. Vorn ([@vornstar](http://twitter.com/vornstar), [@bicycli_st](http://twitter.com/bicycli_st)) :)
+14. 
 15. 
 16. 
 
