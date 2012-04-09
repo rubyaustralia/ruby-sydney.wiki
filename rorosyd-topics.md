@@ -8,6 +8,6 @@
 
 ## Lightning Talks (5min)
 
-* Startups and You, a Founder Institute redux - Matt Allen [@mattallen](http://twitter.com/mattallen) http://fi.co(http://fi.co)
+* Startups and You, a Founder Institute redux - Matt Allen [@mattallen](http://twitter.com/mattallen) [http://fi.co](http://fi.co)
 * Your topic - you [@yourtwitter](http://twitter.com/yourtwitter)
 * Your topic - you [@yourtwitter](http://twitter.com/yourtwitter)
