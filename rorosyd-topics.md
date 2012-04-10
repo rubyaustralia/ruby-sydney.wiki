@@ -2,7 +2,7 @@
 
 ## Presentations (15min)
 
-* MongoDB on Rails? - Leonard [@lgarvey](http://twitter.com/lgarvey)
+* MongoDB on Rails? - Leonard Garvey [@lgarvey](http://twitter.com/lgarvey)
 * Your topic - you [@yourtwitter](http://twitter.com/yourtwitter)
 * Your topic - you [@yourtwitter](http://twitter.com/yourtwitter)
 
