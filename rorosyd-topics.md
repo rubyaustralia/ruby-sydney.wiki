@@ -2,7 +2,7 @@
 
 ## Presentations (15min)
 
-* Your topic - you [@yourtwitter](http://twitter.com/yourtwitter)
+* MongoDB on Rails? - Leonard [@lgarvey](http://twitter.com/lgarvey)
 * Your topic - you [@yourtwitter](http://twitter.com/yourtwitter)
 * Your topic - you [@yourtwitter](http://twitter.com/yourtwitter)
 
