@@ -6,12 +6,21 @@
 [_Suite 305, 50 Holt Street_
 _Surry Hills NSW 2010_](http://g.co/maps/6wnyj)
 
-
 RSVP by entering your name below. There is room for 16 people, add yourself to the waiting list if it fills up. If you pull out please add the first name on the waiting list to the list and let them know.
 
 We are looking for a beer and/or food sponsor for the evening. If that's you, then get in touch [David Parry](mailto:david.parry@suranyami.com)
 
 Call David on 0413 191 438 to be let in to the building.
+
+
+We're going to be working on building stuff using DCPU-16 assembly. Check the following links for details:
+
+* [0x10c homepage](http://0x10c.com)
+* [DCPU-16 spec](http://0x10c.com/doc/dcpu-16.txt)
+* [Github announcement](https://github.com/blog/1098-take-over-the-galaxy-with-github)
+
+Don't worry if you haven't programmed in assembler before, it's more fun and less hard than you might think!
+ 
 
 ### Names
 
