@@ -26,7 +26,7 @@ Don't worry if you haven't programmed in assembler before, it's more fun and les
 
 01. David Parry ([@suranyami](http://twitter.com/suranyami))
 02. Josh Price ([@joshprice](http://twitter.com/joshprice))
-03. 
+03. Steve Ringo ([@stevenringo](http://twitter.com/stevenringo))
 04. 
 05. 
 06. 
