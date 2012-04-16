@@ -2,13 +2,14 @@
 
 *Tuesday 24th April* 2012, 6pm til 10ish
 
-*The Project Factory*  
+[*The Project Factory*](http://theprojectfactory.com) 
 [_Suite 305, 50 Holt Street_
 _Surry Hills NSW 2010_](http://g.co/maps/6wnyj)
 
+
 RSVP by entering your name below. There is room for 16 people, add yourself to the waiting list if it fills up. If you pull out please add the first name on the waiting list to the list and let them know.
 
-TPF will be sponsoring beer and food for the evening: [The Project Factory](http://theprojectfactory.com).
+We are looking for a beer and/or food sponsor for the evening. If that's you, then get in touch [David Parry](mailto:david.parry@suranyami.com)
 
 Call David on 0413 191 438 to be let in to the building.
 
