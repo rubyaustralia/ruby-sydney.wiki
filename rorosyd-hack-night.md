@@ -18,6 +18,9 @@ We're going to be working on building stuff using DCPU-16 assembly. Check the fo
 * [0x10c homepage](http://0x10c.com)
 * [DCPU-16 spec](http://0x10c.com/doc/dcpu-16.txt)
 * [Github announcement](https://github.com/blog/1098-take-over-the-galaxy-with-github)
+* [Ready-to-use, browser-based console with debugger to hack on](http://0x10co.de/)
+* [Minesweeper, implemented in DCPU-16](http://0x10co.de/lqnit)
+* [More resources and implementations than you can shake a stick at](http://0x10cwiki.com/wiki/Developer_Tools)
 
 Don't worry if you haven't programmed in assembler before, it's more fun and less hard than you might think!
  
