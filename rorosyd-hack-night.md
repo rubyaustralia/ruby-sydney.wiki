@@ -32,7 +32,7 @@ Don't worry if you haven't programmed in assembler before, it's more fun and les
 03. Steve Ringo ([@stevenringo](http://twitter.com/stevenringo))
 04. James Sadler ([@freshtonic](http://twitter.com/freshtonic))
 05. Jo Cranford ([@jocranford](http://twitter.com/jocranford))
-06. 
+06. Lecky Lao ([@leckylao](http://twitter.com/leckylao))
 07. 
 08. 
 09. 
