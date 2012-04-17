@@ -36,7 +36,7 @@ Don't worry if you haven't programmed in assembler before, it's more fun and les
 07. Rob Howard ([@damncabbage](http://twitter.com/damncabbage))
 08. Matt Stone ([@matthieu_stone](http://twitter.com/matthieu_stone))
 09. Andrew Snow ([@andy_snow](http://twitter.com/andy_snow))
-10. 
+10. Jules Parry ([@julesparry](http://twitter.com/julesparry))
 11. 
 12. 
 13. 
