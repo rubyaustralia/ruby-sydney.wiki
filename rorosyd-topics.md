@@ -2,7 +2,7 @@
 
 ## Presentations (15min)
 
-* Your topic - you [@yourtwitter](http://twitter.com/yourtwitter)
+* Why I love CoffeeScript - Jo Cranford [@jocranford](http://twitter.com/jocranford)
 * Your topic - you [@yourtwitter](http://twitter.com/yourtwitter)
 * Your topic - you [@yourtwitter](http://twitter.com/yourtwitter)
 
