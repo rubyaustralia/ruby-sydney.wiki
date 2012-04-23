@@ -38,8 +38,8 @@ Don't worry if you haven't programmed in assembler before, it's more fun and les
 09. Andrew Snow ([@andy_snow](http://twitter.com/andy_snow))
 10. Jules Parry ([@julesparry](http://twitter.com/julesparry))
 11. Vorn ([@vornstar](http://twitter.com/vornstar))
-12. Tim Mc
-13. Arvind Kunday ([@kunday](http://twitter.com/kunday))
+12. Arvind Kunday ([@kunday](http://twitter.com/kunday))
+13. 
 14. 
 15. 
 16. 
