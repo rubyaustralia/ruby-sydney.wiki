@@ -34,11 +34,10 @@ Don't worry if you haven't programmed in assembler before, it's more fun and les
 05. Jo Cranford ([@jocranford](http://twitter.com/jocranford))
 06. Lecky Lao ([@leckylao](http://twitter.com/leckylao))
 07. Rob Howard ([@damncabbage](http://twitter.com/damncabbage))
-08. Matt Stone ([@matthieu_stone](http://twitter.com/matthieu_stone))
-09. Andrew Snow ([@andy_snow](http://twitter.com/andy_snow))
-10. Jules Parry ([@julesparry](http://twitter.com/julesparry))
-11. Vorn ([@vornstar](http://twitter.com/vornstar))
-12. Arvind Kunday ([@kunday](http://twitter.com/kunday))
+08. Andrew Snow ([@andy_snow](http://twitter.com/andy_snow))
+09. Jules Parry ([@julesparry](http://twitter.com/julesparry))
+10. Vorn ([@vornstar](http://twitter.com/vornstar))
+11. Arvind Kunday ([@kunday](http://twitter.com/kunday))
 13. 
 14. 
 15. 
