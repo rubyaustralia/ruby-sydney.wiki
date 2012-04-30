@@ -3,7 +3,7 @@
 ## Presentations (15min)
 
 * Why I love CoffeeScript - Jo Cranford [@jocranford](http://twitter.com/jocranford)
-* Your topic - you [@yourtwitter](http://twitter.com/yourtwitter)
+* Rails i18n tricks - Steve Ringo [@stevenringo](http://twitter.com/stevenringo)
 * Your topic - you [@yourtwitter](http://twitter.com/yourtwitter)
 
 ## Lightning Talks (5min)
