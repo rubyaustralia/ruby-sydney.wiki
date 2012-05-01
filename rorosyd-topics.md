@@ -8,6 +8,6 @@
 
 ## Lightning Talks (5min)
 
-* Your topic - you [@yourtwitter](http://twitter.com/yourtwitter)
+* Customising your ssh session - you [@filterfish](http://twitter.com/filterfish)
 * Your topic - you [@yourtwitter](http://twitter.com/yourtwitter)
 * Your topic - you [@yourtwitter](http://twitter.com/yourtwitter)
