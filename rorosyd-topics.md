@@ -9,5 +9,5 @@
 ## Lightning Talks (5min)
 
 * Customising your ssh session - you [@filterfish](http://twitter.com/filterfish)
-* Your topic - you [@yourtwitter](http://twitter.com/yourtwitter)
+* Coding under PCI's death grip - Matthew Savage [@amasses](http://twitter.com/amasses)
 * Your topic - you [@yourtwitter](http://twitter.com/yourtwitter)
