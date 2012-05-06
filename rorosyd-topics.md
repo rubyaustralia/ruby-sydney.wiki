@@ -3,7 +3,7 @@
 ## Presentations (15min)
 
 * Why I love CoffeeScript - Jo Cranford [@jocranford](http://twitter.com/jocranford)
-* RubyMotion - Steve Ringo [@stevenringo](http://twitter.com/stevenringo)
+* RubyMotion - Steve Ringo [@stevenringo](http://twitter.com/stevenringo) & David Parry? [@suranyami](http://twitter.com/suranyami)
 * Rails Conf Retrospective - Mikel Lindsaar [@lindsaar](http://twitter.com/lindsaar)
 
 ## Lightning Talks (5min)
