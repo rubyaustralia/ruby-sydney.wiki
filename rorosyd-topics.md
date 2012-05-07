@@ -10,4 +10,4 @@
 
 * Customising your ssh session - you [@filterfish](http://twitter.com/filterfish)
 * Coding under PCI's death grip - Matthew Savage [@amasses](http://twitter.com/amasses)
-* Your topic - you [@yourtwitter](http://twitter.com/yourtwitter)
+* Erlang - Dive right in - Vorn [@vornstar](http://twitter.com/vornstar)
