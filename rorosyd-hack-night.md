@@ -1,3 +1,37 @@
+## Hack Night @ JN Solutions
+
+*Tuesday 29th May* 2012, 6pm til 10ish
+
+[*JN Solutions*](http://www.jnsolutions.com.au/) 
+[_225 George St_
+_Sydney NSW 2010_](http://g.co/maps/w7mcu)
+
+RSVP by entering your name below. There is room for 12 people, add yourself to the waiting list if it fills up. If you pull out please add the first name on the waiting list to the list and let them know.
+
+Call Andy on 04xxxxxxx to be let in to the building.
+
+### Names
+
+01. Andrew Snow ([@andy_snow](http://twitter.com/andy_snow))
+02. Josh Price ([@joshprice](http://twitter.com/joshprice))
+03. 
+04.
+05. 
+06. 
+07. 
+08. 
+09. 
+10. 
+11. 
+12.
+
+### Waiting List
+
+1. 
+2. 
+3. 
+
+
 ## Hack Night @ The Project Factory
 
 *Tuesday 24th April* 2012, 6pm til 10ish
