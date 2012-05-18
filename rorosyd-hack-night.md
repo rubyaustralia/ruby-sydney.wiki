@@ -16,7 +16,7 @@ Call Andy on 0417-128256 to be let in to the building.
 01. Andrew Snow ([@andy_snow](http://twitter.com/andy_snow))
 02. Josh Price ([@joshprice](http://twitter.com/joshprice))
 03. Lecky Lao ([@leckylao](http://twitter.com/leckylao))
-04. 
+04. Taylor Luk ([@taylor_luk](http://twitter.com/taylor_luk))
 05. 
 06. 
 07. 
