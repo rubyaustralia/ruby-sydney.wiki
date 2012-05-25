@@ -23,5 +23,6 @@ If you're open to being a mentor, add your name below. Just to make it a bit mor
 |-
 | [http://www.abreckner.com Anthony Breckner] || Yes || Yes || Yes || Ruby, Rails, Javascript, CSS || &nbsp; || Via [http://twitter.com/skuunk twitter] or email (abreckner at my domain)
 |- 
-| [http://taylorluk.com Taylor Luk] || Yes || Yes || &nbsp; || Ruby, Javascript, HTML, UI/UX, Architecture, Startup || &nbsp; || Via [http://twitter.com/taylor_luk twitter] or email (me at taylorluk.com]
-|}
+| [http://taylorluk.com Taylor Luk] || Yes || Yes || &nbsp; || Ruby, Javascript, HTML, UI/UX, Architecture, Startup || &nbsp; || Via [http://twitter.com/taylor_luk twitter] or email (me at taylorluk.com)
+|-
+| [http://vertis.github.com Luke Chadwick] || Yes || Yes || &nbsp; || Ruby, Rails, MongoDB, Git, Architecture, BDD and TDD, Agile || &nbsp; || Via [http://twitter.com/vertis twitter] or email (luke.a.chadwick at gmail.com) ||}
