@@ -1,6 +1,8 @@
 ## Hack Night @ JN Solutions
 
-*Tuesday 29th May* 2012, 6pm til 10ish
+*NOTE: The date has changed! We have moved to the 5th June*
+
+*Tuesday 5th June* 2012, 6pm til 10ish
 
 [*JN Solutions*](http://www.jnsolutions.com.au/) 
 [_Level 22_
