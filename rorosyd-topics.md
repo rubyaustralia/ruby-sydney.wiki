@@ -2,7 +2,7 @@
 
 ## Presentations (15min)
 
-* Your topic - You [@yourtwitter](http://twitter.com/yourtwitter)
+* overlay_me, a js tool to help your web design integration - Joseph Boiteau [@jobwat](http://twitter.com/jobwat)
 * Your topic - You [@yourtwitter](http://twitter.com/yourtwitter)
 * Your topic - You [@yourtwitter](http://twitter.com/yourtwitter)
 
