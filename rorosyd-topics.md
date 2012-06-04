@@ -2,7 +2,7 @@
 
 ## Presentations (15min)
 
-* overlay_me, a js tool to help your web design integration - Joseph Boiteau [@jobwat](http://twitter.com/jobwat)
+* [overlay_me](http://github.com/frontfoot/overlay_me), a js tool to help your web design integration - Joseph Boiteau [@jobwat](http://twitter.com/jobwat)
 * Your topic - You [@yourtwitter](http://twitter.com/yourtwitter)
 
 ## Lightning Talks (5min)
