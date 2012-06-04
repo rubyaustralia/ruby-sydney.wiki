@@ -1,17 +1,6 @@
-## Hack Night @ JN Solutions
+## Hack Night @ JN Solutions [CANCELLED]
 
-*NOTE: The date has changed! We have moved to the 5th June*
-
-*Tuesday 5th June* 2012, 6pm til 10ish
-
-[*JN Solutions*](http://www.jnsolutions.com.au/) 
-[_Level 22_
-_225 George St_
-_Sydney NSW 2000_](http://g.co/maps/w7mcu)
-
-RSVP by entering your name below. There is room for 12 people, add yourself to the waiting list if it fills up. If you pull out please add the first name on the waiting list to the list and let them know.
-
-Call Andy on 0417-128256 to be let in to the building.
+*NOTE: Andy is still sick so we're going to cancel this month's event. Sorry about that!*
 
 ### Names
 00. Oleg Ivanov ([@morhekil](http://twitter.com/morhekil))
