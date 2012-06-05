@@ -3,7 +3,7 @@
 ## Presentations (15min)
 
 * [overlay_me](http://github.com/frontfoot/overlay_me), a js tool to help your web design integration - Joseph Boiteau [@jobwat](http://twitter.com/jobwat)
-* Your topic - You [@yourtwitter](http://twitter.com/yourtwitter)
+* Minitest - Elle Meredith [@aemeredith](http://twitter.com/aemeredith) and Ben Askins [@genlevel](http://twitter.com/genlevel)
 
 ## Lightning Talks (5min)
 
