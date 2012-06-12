@@ -1,9 +1,30 @@
+## Hack Night @ The Trinity Bar
+
+This month we'll be trying something a bit different. We'll be meeting upstairs at the Trinity Bar for a more informal session of hacking.
+
+Put your name so we have an idea of numbers, but otherwise just rock up with your laptop and bring a project or be willing to work with someone else on their project.
+
+*Tuesday 26th June* 2012, 6pm til 10ish
+
+### Names
+01. 
+02. 
+03. 
+04. 
+05. 
+06. 
+07. 
+08. 
+09. 
+10. 
+11. 
+12. 
+
 ## Hack Night @ JN Solutions [CANCELLED]
 
 *NOTE: Andy is still sick so we're going to cancel this month's event. Sorry about that!*
 
 ### Names
-00. Oleg Ivanov ([@morhekil](http://twitter.com/morhekil))
 01. Andrew Snow ([@andy_snow](http://twitter.com/andy_snow))
 02. Josh Price ([@joshprice](http://twitter.com/joshprice))
 03. Lecky Lao ([@leckylao](http://twitter.com/leckylao))
