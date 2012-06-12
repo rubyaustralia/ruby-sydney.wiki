@@ -2,12 +2,14 @@
 
 This month we'll be trying something a bit different. We'll be meeting upstairs at the Trinity Bar for a more informal session of hacking.
 
-Put your name so we have an idea of numbers, but otherwise just rock up with your laptop and bring a project or be willing to work with someone else on their project.
+Put your name on the list so we have an idea of numbers, but basically just rock up with your laptop and bring a project or be willing to work with someone else on their project.
 
 *Tuesday 26th June* 2012, 6pm til 10ish
 
+Hope to see you there!
+
 ### Names
-01. 
+01. Tim McEwan ([@tjmcewan](http://twitter.com/tjmcewan))
 02. 
 03. 
 04. 
@@ -17,8 +19,7 @@ Put your name so we have an idea of numbers, but otherwise just rock up with you
 08. 
 09. 
 10. 
-11. 
-12. 
+
 
 ## Hack Night @ JN Solutions [CANCELLED]
 
@@ -32,11 +33,6 @@ Put your name so we have an idea of numbers, but otherwise just rock up with you
 05. Mario Visic ([@mariovisic](http://twitter.com/mariovisic))
 06. Leonard Garvey ([@lgarvey](http://twitter.com/lgarvey))
 07. Tim Gleeson ([@timjgleeson](http://twitter.com/timjgleeson))
-08. 
-09. 
-10. 
-11. 
-12. 
 
 ### Waiting List
 
