@@ -27,11 +27,11 @@ Hope to see you there!
 08. Will Raxworthy ([@willrax](http://twitter.com/willrax)) 
 09. Mark Wotton ([@mwotton](http://twitter.com/mwotton))
 10. Piotr Plewa ([@pp1ewa](http://twitter.com/pp1ewa))
-11. 
+11. Andrew Grimm ([@andrewjgrimm](http://twitter.com/andrewjgrimm))
 12. 
 
 ### Waiting List
-1. 
+1.
 2. 
 3. 
 4. 
