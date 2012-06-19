@@ -27,7 +27,7 @@ Hope to see you there!
 08. Mark Wotton ([@mwotton](http://twitter.com/mwotton))
 09. Piotr Plewa ([@pp1ewa](http://twitter.com/pp1ewa))
 10. Andrew Grimm ([@andrewjgrimm](http://twitter.com/andrewjgrimm))
-11. 
+11. Nick Sewell ([@nicsewell](http://twitter.com/nicsewell))
 12. 
 
 ### Waiting List
