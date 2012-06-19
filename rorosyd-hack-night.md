@@ -26,7 +26,7 @@ Hope to see you there!
 07. Alex Cooper ([@kuperov](http://twitter.com/kuperov))
 08. Will Raxworthy ([@willrax](http://twitter.com/willrax)) 
 09. Mark Wotton ([@mwotton](http://twitter.com/mwotton))
-10. 
+10. Piotr Plewa ([@pp1ewa](http://twitter.com/pp1ewa))
 11. 
 12. 
 
