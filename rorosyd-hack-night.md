@@ -19,7 +19,7 @@ Hope to see you there!
 ### Names
 01. Tim McEwan ([@tjmcewan](http://twitter.com/tjmcewan))
 02. Ben Taylor ([@taybenlor](http://twitter.com/taybenlor))
-03. 
+03. Tim Gleeson ([@timjgleeson](http://twitter.com/timjgleeson))
 04. 
 05. 
 06. 
