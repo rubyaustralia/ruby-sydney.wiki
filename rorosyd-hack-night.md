@@ -24,7 +24,7 @@ Hope to see you there!
 05. Nathanael Mowbray ([@diffidentDude](http://twitter.com/diffidentDude))
 06. Rob Howard ([@damncabbage](http://twitter.com/damncabbage))
 07. Alex Cooper ([@kuperov](http://twitter.com/kuperov))
-08. 
+08. Will Raxworthy ([@willrax](http://twitter.com/willrax)) 
 09. 
 10. 
 11. 
