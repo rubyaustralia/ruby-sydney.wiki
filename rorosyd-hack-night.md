@@ -21,7 +21,7 @@ Hope to see you there!
 02. Ben Taylor ([@taybenlor](http://twitter.com/taybenlor))
 03. Tim Gleeson ([@timjgleeson](http://twitter.com/timjgleeson))
 04. Elle Meredith([@aemeredith](http://twitter.com/aemeredith))
-05. 
+05. Nathanael Mowbray ([@diffidentDude](http://twitter.com/diffidentDude))
 06. 
 07. 
 08. 
