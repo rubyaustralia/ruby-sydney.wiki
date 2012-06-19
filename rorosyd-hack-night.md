@@ -1,6 +1,6 @@
-## Hack Night @ The Trinity Bar
+## Hack Night @ ~~The Trinity Bar~~
 
-This month we'll be trying something a bit different. We'll be meeting upstairs at the Trinity Bar for a more informal session of hacking.
+This month we'll be trying something a bit different. We'll be meeting ~~upstairs at the Trinity Bar~~ for a more informal session of hacking.
 
 Put your name on the list so we have an idea of numbers, but basically just rock up with your laptop and bring a project or be willing to work with someone else on their project.
 
