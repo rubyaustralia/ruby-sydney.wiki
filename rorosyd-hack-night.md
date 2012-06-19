@@ -23,7 +23,7 @@ Hope to see you there!
 04. Elle Meredith([@aemeredith](http://twitter.com/aemeredith))
 05. Nathanael Mowbray ([@diffidentDude](http://twitter.com/diffidentDude))
 06. Rob Howard ([@damncabbage](http://twitter.com/damncabbage))
-07. Alex Cooper ([@kuperov](http://twitter.com/kuperov)]
+07. Alex Cooper ([@kuperov](http://twitter.com/kuperov))
 08. 
 09. 
 10. 
