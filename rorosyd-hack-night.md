@@ -1,10 +1,18 @@
-## Hack Night @ ~~The Trinity Bar~~
+## Hack Night @ ~~The Trinity Bar~~ ISF to the rescue!
 
-This month we'll be trying something a bit different. We'll be meeting ~~upstairs at the Trinity Bar~~ for a more informal session of hacking.
+This month we'll be ~~trying something a bit different~~ doing the same thing we do every month, Pinky! We'll be meeting ~~upstairs at the Trinity Bar~~ at the Institute for Sustainable Futures, UTS for a more informal session of hacking.  Trinity is undergoing a renovation on that night.  It's better this way anyway, your drinks & dinner will be free!*
 
-Put your name on the list so we have an idea of numbers, but basically just rock up with your laptop and bring a project or be willing to work with someone else on their project.
+Put your name on the list ~~so we have an idea of numbers~~ because there's only 12 slots available, but basically just rock up with your laptop and bring a project or be willing to work with someone else on their project. If you pull out please add the first name on the waiting list to the list and let them know.
 
 *Tuesday 26th June* 2012, 6pm til 10ish
+
+*Institute for Sustainable Futures, UTS*  
+[_11/235 Jones st_
+_Ultimo NSW 2007_](http://g.co/maps/vd8wp)
+
+(Call Tim on 0413 877 188 to be let in to the building.)
+
+ISF will be sponsoring drinks and food for the evening, so if you need any sustainability research done or are looking for a medium term Rails contract, please check us out at [ISF](http://isf.uts.edu.au) and get in touch.
 
 Hope to see you there!
 
@@ -19,7 +27,16 @@ Hope to see you there!
 08. 
 09. 
 10. 
+11. 
+12. 
 
+### Waiting List
+1. 
+2. 
+3. 
+4. 
+
+*If you don't consider it a 'cost' listening to me or @awws plead with you to come work for us. ;)
 
 ## Hack Night @ JN Solutions [CANCELLED]
 
