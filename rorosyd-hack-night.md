@@ -22,7 +22,7 @@ Hope to see you there!
 03. Tim Gleeson ([@timjgleeson](http://twitter.com/timjgleeson))
 04. Elle Meredith([@aemeredith](http://twitter.com/aemeredith))
 05. Nathanael Mowbray ([@diffidentDude](http://twitter.com/diffidentDude))
-06. 
+06. Rob Howard ([@damncabbage](http://twitter.com/damncabbage))
 07. 
 08. 
 09. 
