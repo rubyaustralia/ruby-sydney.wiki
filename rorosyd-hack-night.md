@@ -31,7 +31,7 @@ Hope to see you there!
 12. 
 
 ### Waiting List
-1.
+1. 
 2. 
 3. 
 4. 
