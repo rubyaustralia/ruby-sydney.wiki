@@ -20,14 +20,14 @@ Hope to see you there!
 01. Tim McEwan ([@tjmcewan](http://twitter.com/tjmcewan))
 02. Ben Taylor ([@taybenlor](http://twitter.com/taybenlor))
 03. Tim Gleeson ([@timjgleeson](http://twitter.com/timjgleeson))
-04. Elle Meredith([@aemeredith](http://twitter.com/aemeredith))
-05. Nathanael Mowbray ([@diffidentDude](http://twitter.com/diffidentDude))
-06. Rob Howard ([@damncabbage](http://twitter.com/damncabbage))
-07. Alex Cooper ([@kuperov](http://twitter.com/kuperov))
-08. Will Raxworthy ([@willrax](http://twitter.com/willrax)) 
-09. Mark Wotton ([@mwotton](http://twitter.com/mwotton))
-10. Piotr Plewa ([@pp1ewa](http://twitter.com/pp1ewa))
-11. Andrew Grimm ([@andrewjgrimm](http://twitter.com/andrewjgrimm))
+04. Nathanael Mowbray ([@diffidentDude](http://twitter.com/diffidentDude))
+05. Rob Howard ([@damncabbage](http://twitter.com/damncabbage))
+06. Alex Cooper ([@kuperov](http://twitter.com/kuperov))
+07. Will Raxworthy ([@willrax](http://twitter.com/willrax)) 
+08. Mark Wotton ([@mwotton](http://twitter.com/mwotton))
+09. Piotr Plewa ([@pp1ewa](http://twitter.com/pp1ewa))
+10. Andrew Grimm ([@andrewjgrimm](http://twitter.com/andrewjgrimm))
+11. 
 12. 
 
 ### Waiting List
