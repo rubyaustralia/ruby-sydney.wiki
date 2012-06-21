@@ -29,7 +29,7 @@ Hope to see you there!
 10. Andrew Grimm ([@andrewjgrimm](http://twitter.com/andrewjgrimm))
 11. Nick Sewell ([@nicsewell](http://twitter.com/nicsewell))
 12. Behrang Javaherian ([@behrangj] (http://twitter.com/behrangj]))
-13. John D'Agostino ([@johndagostino] (http://twitter.com/johndagostino]))
+13. John D'Agostino ([@johndagostino](http://twitter.com/johndagostino))
 
 ### Waiting List
 1. 
