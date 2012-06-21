@@ -32,7 +32,7 @@ Hope to see you there!
 13. John D'Agostino ([@johndagostino](http://twitter.com/johndagostino))
 
 ### Waiting List
-1. 
+1. James Ferguson ([@jafergus](http://twitter.com/jafergus))
 2. 
 3. 
 4. 
