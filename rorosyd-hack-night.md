@@ -34,7 +34,7 @@ Hope to see you there!
 ### Waiting List
 1. James Ferguson ([@jafergus](http://twitter.com/jafergus))
 2. Mario Visic ([@mariovisic](http://twitter.com/mariovisic))
-3. 
+3. Steven Ringo ([@stevenringo](http://twitter.com/stevenringo))
 4. 
 
 *If you don't consider it a 'cost' listening to me or @awws plead with you to come work for us. ;)
