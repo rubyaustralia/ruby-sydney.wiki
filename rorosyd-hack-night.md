@@ -33,7 +33,7 @@ Hope to see you there!
 
 ### Waiting List
 1. James Ferguson ([@jafergus](http://twitter.com/jafergus))
-2. 
+2. Mario Visic ([@mariovisic](http://twitter.com/mariovisic))
 3. 
 4. 
 
