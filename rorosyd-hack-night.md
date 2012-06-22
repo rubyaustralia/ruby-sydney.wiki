@@ -18,7 +18,7 @@ Hope to see you there!
 
 ### Names
 01. Tim McEwan ([@tjmcewan](http://twitter.com/tjmcewan))
-02. Ben Taylor ([@taybenlor](http://twitter.com/taybenlor))
+02. James Ferguson ([@jafergus](http://twitter.com/jafergus))
 03. Tim Gleeson ([@timjgleeson](http://twitter.com/timjgleeson))
 04. Nathanael Mowbray ([@diffidentDude](http://twitter.com/diffidentDude))
 05. Rob Howard ([@damncabbage](http://twitter.com/damncabbage))
@@ -32,9 +32,9 @@ Hope to see you there!
 13. John D'Agostino ([@johndagostino](http://twitter.com/johndagostino))
 
 ### Waiting List
-1. James Ferguson ([@jafergus](http://twitter.com/jafergus))
-2. Mario Visic ([@mariovisic](http://twitter.com/mariovisic))
-3. Steven Ringo ([@stevenringo](http://twitter.com/stevenringo))
+1. Mario Visic ([@mariovisic](http://twitter.com/mariovisic))
+2. Steven Ringo ([@stevenringo](http://twitter.com/stevenringo))
+3. 
 4. 
 
 *If you don't consider it a 'cost' listening to me or @awws plead with you to come work for us. ;)
