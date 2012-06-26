@@ -34,7 +34,7 @@ Hope to see you there!
 ### Waiting List
 1. Mario Visic ([@mariovisic](http://twitter.com/mariovisic))
 2. Steven Ringo ([@stevenringo](http://twitter.com/stevenringo))
-3. 
+3. Leonard Garvey ([@lgarvey](http://twitter.com/lgarvey))
 4. 
 
 *If you don't consider it a 'cost' listening to me or @awws plead with you to come work for us. ;)
