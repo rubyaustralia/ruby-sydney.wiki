@@ -2,7 +2,7 @@
 
 ## Presentations (15min)
 
-* Your topic - You [@yourtwitter](http://twitter.com/yourtwitter)
+* Introducing Tres - Julio Cesar Ody [@julio_ody](http://twitter.com/julio_ody)
 * Your topic - You [@yourtwitter](http://twitter.com/yourtwitter)
 
 ## Lightning Talks (5min)
