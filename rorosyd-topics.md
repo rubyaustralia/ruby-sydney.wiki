@@ -3,7 +3,7 @@
 ## Presentations (15min)
 
 * Introducing Tres - Julio Cesar Ody [@julio_ody](http://twitter.com/julio_ody)
-* rack-mini-profiler - You [@samsaffron](http://twitter.com/samsaffron)
+* rack-mini-profiler - Sam Saffron [@samsaffron](http://twitter.com/samsaffron)
 
 ## Lightning Talks (5min)
 
