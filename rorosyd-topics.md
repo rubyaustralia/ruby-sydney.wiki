@@ -8,4 +8,4 @@
 ## Lightning Talks (5min)
 
 * Filling PDF form with XFDF - Trung Lê [@joneslee85](http://twitter.com/joneslee85)
-* Bundler Tricks - Steven Ringo [@stevenringo](http://twitter.com/stevenringo)
+* Bundler - Steven Ringo [@stevenringo](http://twitter.com/stevenringo)
