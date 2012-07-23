@@ -16,7 +16,7 @@ Hope to see you there!
 01. Tim McEwan ([@tjmcewan](http://twitter.com/tjmcewan))
 02. Rob Howard ([@damncabbage](http://twitter.com/damncabbage))
 03. Andrew Grimm ([@andrewjgrimm](http://twitter.com/andrewjgrimm))
-04. 
+04. Will Raxworthy ([@willrax](https://twitter.com/willrax))
 05. 
 06. 
 07. 
