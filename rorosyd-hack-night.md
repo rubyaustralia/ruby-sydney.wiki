@@ -18,7 +18,7 @@ Hope to see you there!
 03. Andrew Grimm ([@andrewjgrimm](http://twitter.com/andrewjgrimm))
 04. Will Raxworthy ([@willrax](https://twitter.com/willrax))
 05. Andrew Snow ([@andy_snow](https://twitter.com/andy_snow))
-06. 
+06. Geoffrey Roberts ([@retrovertigo](https://twitter.com/retrovertigo))
 07. 
 08. 
 09. 
