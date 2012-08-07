@@ -2,10 +2,10 @@
 
 ## Presentations (15min)
 
-* Your talk - You [@julio_ody](http://twitter.com/your_twitter)
-* Your talk - You [@julio_ody](http://twitter.com/your_twitter)
+* Your talk - You [@your_twitter](http://twitter.com/your_twitter)
+* Your talk - You [@your_twitter](http://twitter.com/your_twitter)
 
 ## Lightning Talks (5min)
 
-* Your talk - You [@julio_ody](http://twitter.com/your_twitter)
-* Your talk - You [@julio_ody](http://twitter.com/your_twitter)
+* Your talk - You [@your_twitter](http://twitter.com/your_twitter)
+* Your talk - You [@your_twitter](http://twitter.com/your_twitter)
