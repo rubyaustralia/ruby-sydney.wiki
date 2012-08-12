@@ -28,4 +28,6 @@ If you're open to being a mentor, add your name below. Just to make it a bit mor
 | [http://vertis.github.com Luke Chadwick] || Yes || Yes || &nbsp; || Ruby, Rails, MongoDB, Git, Architecture, BDD and TDD, Agile || &nbsp; || Via [http://twitter.com/vertis twitter] or email (luke.a.chadwick at gmail.com)
 |-
 | [http://fredwu.me Fred Wu] || Yes || Yes || &nbsp; || Ruby, Rails, PHP, CSS, HTML, JavaScript, UX, UI, IA || &nbsp; || Via [http://twitter.com/fredwu twitter] or email (ifredwu at gmail.com)
+|-
+| [http://stuliston.herokuapp.com Stuart Liston] || Yes || Yes || &nbsp; || Ruby, Rails, Bakbone.js, HTML, JavaScript, mySQL, MSSQL, C# || &nbsp; || Via [http://twitter.com/stuliston twitter] or email (stuart.liston at gmail.com)
 |}
