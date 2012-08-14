@@ -30,4 +30,6 @@ If you're open to being a mentor, add your name below. Just to make it a bit mor
 | [http://fredwu.me Fred Wu] || Yes || Yes || &nbsp; || Ruby, Rails, PHP, CSS, HTML, JavaScript, UX, UI, IA || &nbsp; || Via [http://twitter.com/fredwu twitter] or email (ifredwu at gmail.com)
 |-
 | [http://stuliston.herokuapp.com Stuart Liston] || Yes || Yes || &nbsp; || Ruby, Rails, Bakbone.js, HTML, JavaScript, mySQL, MSSQL, C# || &nbsp; || Via [http://twitter.com/stuliston twitter] or email (stuart.liston at gmail.com)
+|-
+| [http://ruby-journal.com Trung Lê] || Yes || Yes || &nbsp; || Ruby, Rails, Spree, HTML, JavaScript, UI/UX, CSS || &nbsp; || Via [http://twitter.com/joneslee85 twitter] or email (joneslee85 at gmail.com)
 |}
