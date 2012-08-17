@@ -17,7 +17,7 @@ Hope to see you there!
 
 ### Names
 01. David Parry ([@suranyami](http://twitter.com/suranyami))
-02. 
+02. Josh Price ([@joshprice](http://twitter.com/joshprice))
 03. 
 04. 
 05. 
