@@ -16,7 +16,7 @@ Hope to see you there!
 ### Names
 01. David Parry ([@suranyami](http://twitter.com/suranyami))
 02. Josh Price ([@joshprice](http://twitter.com/joshprice))
-03. 
+03. Jonathan Maddison ([@jmaddi](http://twitter.com/jmaddi))
 04. 
 05. 
 06. 
