@@ -7,9 +7,7 @@ The theme for this month is code-retreat in DCPU-16.
 *Tuesday 28th August* 2012, 6pm til 10ish
 
 *The Workbench*  
-[_Level 2_
-_645 Harris Street_
-_Ultimo NSW_](http://goo.gl/maps/psD8F)
+[_Level 2, 645 Harris Street, Ultimo_](http://goo.gl/maps/psD8F)
 
 Contact: David Parry, 0413 191 438
 
