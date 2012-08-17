@@ -1,3 +1,37 @@
+## Hack Night @ theworkben.ch
+
+This month we'll be at The Workbench, a groovy new co-working space in Ultimo run by Lachlan Hardy, Simon Wright and Scott Crawford.
+
+The theme for this month is code-retreat in DCPU-16.
+
+*Tuesday 28th August* 2012, 6pm til 10ish
+
+*The Workbench*  
+[_Level 2_
+_645 Harris Street_
+Ultimo NSW_](http://goo.gl/maps/psD8F)
+
+Contact: David Parry, 0413 191 438
+
+Hope to see you there!
+
+### Names
+01. David Parry ([@suranyami](http://twitter.com/suranyami))
+02. 
+03. 
+04. 
+05. 
+06. 
+07. 
+08. 
+09. 
+10. 
+11. 
+12. 
+13. 
+14. 
+
+
 ## Hack Night @ The Trinity Bar
 
 This month we'll be trying something a bit different! We'll be meeting upstairs at the Trinity Bar for a more informal session of hacking.
