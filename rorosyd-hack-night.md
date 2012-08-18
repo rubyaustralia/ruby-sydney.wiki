@@ -19,7 +19,7 @@ Hope to see you there!
 03. Jonathan Maddison ([@jmaddi](http://twitter.com/jmaddi))
 04. Rob Howard ([@damncabbage](http://twitter.com/damncabbage))
 05. Ben Wiseley ([@wiseleyb](http://twitter.com/wiseleyb))
-06. 
+06. Will Raxworthy ([@willrax](https://twitter.com/willrax))
 07. 
 08. 
 09. 
