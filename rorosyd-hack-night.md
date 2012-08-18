@@ -20,7 +20,7 @@ Hope to see you there!
 04. Rob Howard ([@damncabbage](http://twitter.com/damncabbage))
 05. Ben Wiseley ([@wiseleyb](http://twitter.com/wiseleyb))
 06. Will Raxworthy ([@willrax](https://twitter.com/willrax))
-07. 
+07. Andrew Grimm ([@andrewjgrimm](https://twitter.com/andrewjgrimm))
 08. 
 09. 
 10. 
