@@ -17,10 +17,10 @@ Hope to see you there!
 01. David Parry ([@suranyami](http://twitter.com/suranyami))
 02. Josh Price ([@joshprice](http://twitter.com/joshprice))
 03. Jonathan Maddison ([@jmaddi](http://twitter.com/jmaddi))
-04. Rob Howard ([@damncabbage](http://twitter.com/damncabbage))
-05. Ben Wiseley ([@wiseleyb](http://twitter.com/wiseleyb))
-06. Will Raxworthy ([@willrax](https://twitter.com/willrax))
-07. Andrew Grimm ([@andrewjgrimm](https://twitter.com/andrewjgrimm))
+04. Ben Wiseley ([@wiseleyb](http://twitter.com/wiseleyb))
+05. Will Raxworthy ([@willrax](https://twitter.com/willrax))
+06. Andrew Grimm ([@andrewjgrimm](https://twitter.com/andrewjgrimm))
+07. 
 08. 
 09. 
 10. 
