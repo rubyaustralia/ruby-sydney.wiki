@@ -20,7 +20,7 @@ Hope to see you there!
 04. Ben Wiseley ([@wiseleyb](http://twitter.com/wiseleyb))
 05. Will Raxworthy ([@willrax](https://twitter.com/willrax))
 06. Andrew Grimm ([@andrewjgrimm](https://twitter.com/andrewjgrimm))
-07. 
+07. Nick Sewell ([@nicsewell](http://twitter.com/nicsewell))
 08. 
 09. 
 10. 
