@@ -21,8 +21,8 @@ Hope to see you there!
 05. Will Raxworthy ([@willrax](https://twitter.com/willrax))
 06. Andrew Grimm ([@andrewjgrimm](https://twitter.com/andrewjgrimm))
 07. Nick Sewell ([@nicsewell](http://twitter.com/nicsewell))
-08. 
-09. 
+08. Robert White ([@tallguyrob](https://twitter.com/TallGuyRob))
+09. Dominic Wroblewski ([@domness](https://twitter.com/domness))
 10. 
 11. 
 12. 
