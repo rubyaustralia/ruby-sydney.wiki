@@ -24,7 +24,7 @@ Hope to see you there!
 08. Robert White ([@tallguyrob](https://twitter.com/TallGuyRob))
 09. Dominic Wroblewski ([@domness](https://twitter.com/domness))
 10. Iz El-Bahnasy ([@elbahnasy](https://twitter.com/elbahnasy))
-11. 
+11. Lecky Lao ([@leckylao](https://twitter.com/leckylao))
 12. 
 13. 
 14. 
