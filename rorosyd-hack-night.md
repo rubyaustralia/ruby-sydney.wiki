@@ -17,7 +17,7 @@ Hope to see you there!
 01. David Parry ([@suranyami](http://twitter.com/suranyami))
 02. Josh Price ([@joshprice](http://twitter.com/joshprice))
 03. Jonathan Maddison ([@jmaddi](http://twitter.com/jmaddi))
-04. Ben Wiseley ([@wiseleyb](http://twitter.com/wiseleyb))
+04. 
 05. Will Raxworthy ([@willrax](https://twitter.com/willrax))
 06. Andrew Grimm ([@andrewjgrimm](https://twitter.com/andrewjgrimm))
 07. Nick Sewell ([@nicsewell](http://twitter.com/nicsewell))
