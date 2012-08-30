@@ -3,7 +3,7 @@ If you're open to being a mentor, add your name below. Just to make it a bit mor
 {| 
 ! Name !! Location !! Availability !! Free !! Paid !! Swap !! Have !! Want !! Contact
 |- 
-| [http://freelancing-gods.com Pat Allan] || Melbourne || &nbsp; || Yes || Yes || &nbsp; || Ruby, Rails, Sphinx || &nbsp; || Via [http://twitter.com/pat twitter] or email (pat at my domain dot com).
+| [http://freelancing-gods.com Pat Allan] || Melbourne || &nbsp; || Yes || Yes || &nbsp; || Ruby, Rails, Testing, Sphinx || &nbsp; || Via [http://twitter.com/pat twitter] or email (pat at my domain dot com).
 |- 
 | [http://justinfrench.com Justin French] || Melbourne || &nbsp; || Yes || Yes || &nbsp; || Product Design, UX, UI, IA, CSS, HTML, Formtastic, Rails || &nbsp; || Via [http://twitter.com/justinfrench twitter] or email (justin at indent com au).
 |- 
