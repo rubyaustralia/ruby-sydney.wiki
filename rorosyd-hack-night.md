@@ -1,5 +1,38 @@
 ## Hack Night @ theworkben.ch
 
+We'll be at The Workbench again. A new co-working space in Ultimo run by Lachlan Hardy, Simon Wright and Scott Crawford.
+
+http://theworkben.ch/
+
+*Tuesday 25th September* 2012, 6pm til 10ish
+
+*The Workbench*  
+[_Level 2, 645 Harris Street, Ultimo_](http://goo.gl/maps/psD8F)
+
+Contact: David Parry, 0413 191 438
+
+See you there!
+
+### Names
+01. David Parry ([@suranyami](http://twitter.com/suranyami))
+02. Josh Price ([@joshprice](http://twitter.com/joshprice))
+03.
+04. 
+05.
+06.
+07.
+08.
+09.
+10. 
+11.
+12. 
+13. 
+14.
+15.
+16.
+
+## Hack Night @ theworkben.ch
+
 This month we'll be at The Workbench, a groovy new co-working space in Ultimo run by Lachlan Hardy, Simon Wright and Scott Crawford.
 
 The theme for this month is code-retreat in DCPU-16.
