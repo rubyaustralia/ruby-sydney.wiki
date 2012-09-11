@@ -11,6 +11,8 @@ http://theworkben.ch/
 
 Contact: David Parry, 0413 191 438
 
+Put your name on the list so we have an idea of numbers, but basically just rock up with your laptop and bring a project or be willing to work with someone else on their project. 
+
 See you there!
 
 ### Names
