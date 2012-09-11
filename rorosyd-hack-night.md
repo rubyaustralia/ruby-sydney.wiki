@@ -1,6 +1,6 @@
 ## Hack Night @ theworkben.ch
 
-We'll be at The Workbench again. A new co-working space in Ultimo run by Lachlan Hardy, Simon Wright and Scott Crawford.
+We'll be at The Workbench again. A new co-working space in Ultimo run by Lachlan Hardy, Simon Wright and Scott Crawford. It's awesome. If you need a desk, come and check out the space:
 
 http://theworkben.ch/
 
