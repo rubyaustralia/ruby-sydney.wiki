@@ -2,7 +2,7 @@
 
 ## Presentations (15min)
 
-* Your talk - You [@your_twitter](http://twitter.com/your_twitter)
+* Front-End Heavy: Testing with minimal Ruby / maximal JS - Rob Howard [@damncabbage](http://twitter.com/damncabbage)
 * Your talk - You [@your_twitter](http://twitter.com/your_twitter)
 
 ## Lightning Talks (5min)
