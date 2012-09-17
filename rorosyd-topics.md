@@ -3,7 +3,7 @@
 ## Presentations (15min)
 
 * Front-End Heavy: Testing with minimal Ruby / maximal JS - Rob Howard [@damncabbage](http://twitter.com/damncabbage)
-* Your talk - You [@your_twitter](http://twitter.com/your_twitter)
+* AngularJS - James Sadler [@freshtonic](http://twitter.com/freshtonic)
 
 ## Lightning Talks (5min)
 
