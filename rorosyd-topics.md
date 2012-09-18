@@ -4,8 +4,8 @@
 
 * Front-End Heavy: Testing with minimal Ruby / maximal JS - Rob Howard [@damncabbage](http://twitter.com/damncabbage)
 * AngularJS - James Sadler [@freshtonic](http://twitter.com/freshtonic)
+* Phil the security talk in here
 
 ## Lightning Talks (5min)
 
-* Your talk - You [@your_twitter](http://twitter.com/your_twitter)
 * Your talk - You [@your_twitter](http://twitter.com/your_twitter)
