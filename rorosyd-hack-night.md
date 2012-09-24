@@ -18,7 +18,7 @@ See you there!
 ### Names
 01. David Parry ([@suranyami](http://twitter.com/suranyami))
 02. Josh Price ([@joshprice](http://twitter.com/joshprice))
-03. 
+03. Ivan Vanderbyl (maybe) ([@ivanvanderbyl](http://twitter.com/ivanvanderbyl))
 04. 
 05. 
 06. 
