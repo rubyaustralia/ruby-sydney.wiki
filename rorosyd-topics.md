@@ -5,4 +5,4 @@
 * Front-End Heavy: Testing with minimal Ruby / maximal JS - Rob Howard [@damncabbage](http://twitter.com/damncabbage)
 * AngularJS - James Sadler [@freshtonic](http://twitter.com/freshtonic)
 * Phil the security talk in here
-* Michael Cindrić's talk on experiences with RubyMotion
+* Michael Cindrić's talk on experiences with RubyMotion [@michaelcindric](http://twitter.com/michaelcindric)
