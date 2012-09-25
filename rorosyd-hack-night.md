@@ -19,7 +19,7 @@ See you there!
 01. David Parry ([@suranyami](http://twitter.com/suranyami))
 02. Josh Price ([@joshprice](http://twitter.com/joshprice))
 03. Ivan Vanderbyl (maybe) ([@ivanvanderbyl](http://twitter.com/ivanvanderbyl))
-04. 
+04. Rob Howard ([@damncabbage](http://twitter.com/damncabbage))
 05. 
 06. 
 07. 
