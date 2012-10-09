@@ -9,4 +9,4 @@
 
 ## Lightening Talks
 
-* Simple Rails AJAX CRUD and experience sharing on gh-pages and git submodule - Lecky Lao [@leckylao](http://twitter.com/leckylao)
+* [Simple Rails AJAX CRUD](http://lecky.github.com/Simple-Rails-AJAX-CRUD/) and experience sharing on gh-pages and git submodule - Lecky Lao [@leckylao](http://twitter.com/leckylao)
