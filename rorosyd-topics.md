@@ -6,3 +6,7 @@
 * AngularJS - James Sadler [@freshtonic](http://twitter.com/freshtonic)
 * XSS for fun and profit - Philip Muir [@philip2156](http://twitter.com/philip2156) 
 * Michael Cindrić's talk on experiences with RubyMotion [@michaelcindric](http://twitter.com/michaelcindric)
+
+## Lightening Talks
+
+* Simple Rails AJAX CRUD and experience sharing on gh-pages and git submodule - Lecky Lao [@leckylao](http://twitter.com/leckylao)
