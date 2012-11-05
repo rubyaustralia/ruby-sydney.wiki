@@ -2,7 +2,7 @@
 
 ## Presentations
 
-* What I did on my <s>holidays</s> Sapporo RubyKaigi trip - Andrew Grimm [@andrewjgrimm](http://twitter.com/andrewjgrimm)
+* Memoirs of a programmer - Andrew Grimm [@andrewjgrimm](http://twitter.com/andrewjgrimm)
 * Your talk - You [@handle](http://twitter.com/handle)
 * Your talk - You [@handle](http://twitter.com/handle)
 
