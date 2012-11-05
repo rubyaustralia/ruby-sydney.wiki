@@ -2,7 +2,7 @@
 
 ## Presentations
 
-* Your talk - You [@handle](http://twitter.com/handle)
+* To be decided - Julio Cesar Ody [@julio_ody](http://twitter.com/julio_ody)
 * Your talk - You [@handle](http://twitter.com/handle)
 * Your talk - You [@handle](http://twitter.com/handle)
 
