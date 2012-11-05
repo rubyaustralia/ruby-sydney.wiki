@@ -8,6 +8,6 @@
 
 ## Lightning Talks
 
-* Your talk - You [@handle](http://twitter.com/handle)
+* Experiences at The Starter League, Chicago - Harry Curotta [@HiHarryHere](http://twitter.com/hiharryhere)
 * Your talk - You [@handle](http://twitter.com/handle)
 * Your talk - You [@handle](http://twitter.com/handle)
