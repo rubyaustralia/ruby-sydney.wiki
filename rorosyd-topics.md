@@ -2,7 +2,7 @@
 
 ## Presentations
 
-* To be decided - Julio Cesar Ody [@julio_ody](http://twitter.com/julio_ody)
+* Build Smart: judicious use of JS - Julio Cesar Ody [@julio_ody](http://twitter.com/julio_ody)
 * To be decided (Possibly: "Ansible is a thing I don't hate yet") - Toby Hede [@tobyhede](http://twitter.com/tobyhede)
 * Your talk - You [@handle](http://twitter.com/handle)
 
