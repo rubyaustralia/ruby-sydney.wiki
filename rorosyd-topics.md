@@ -4,7 +4,7 @@
 
 * Build Smart: judicious use of JS - Julio Cesar Ody [@julio_ody](http://twitter.com/julio_ody)
 * To be decided (Possibly: "Ansible is a thing I don't hate yet") - Toby Hede [@tobyhede](http://twitter.com/tobyhede)
-* Your talk - You [@handle](http://twitter.com/handle)
+* DCI: Data, Context, Interaction - David Parry [@suranyami](http://twitter.com/suranyami)
 
 ## Lightning Talks
 
