@@ -10,4 +10,5 @@
 
 * Experiences at The Starter League, Chicago - Harry Curotta [@HiHarryHere](http://twitter.com/hiharryhere)
 * A TDD, Lean, Agile, UX, BDD and Science Mashup - Iz El-Bahnasy [@elbahnasy](http://twitter.com/elbahnasy)
-* Your talk - You [@handle](http://twitter.com/handle)
+
+We have a full house! Happy to start taking submissions for December :-)
