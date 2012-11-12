@@ -9,5 +9,5 @@
 ## Lightning Talks
 
 * Experiences at The Starter League, Chicago - Harry Curotta [@HiHarryHere](http://twitter.com/hiharryhere)
-* Your talk - You [@handle](http://twitter.com/handle)
+* A TDD, Lean, Agile, UX, BDD and Science Mashup - You [@elbahnasy](http://twitter.com/elbahnasy)
 * Your talk - You [@handle](http://twitter.com/handle)
