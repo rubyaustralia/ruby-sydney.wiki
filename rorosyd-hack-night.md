@@ -20,7 +20,7 @@ See you there!
 02. Josh Price ([@joshprice](http://twitter.com/joshprice))
 03. Ivan Vanderbyl (maybe) ([@ivanvanderbyl](http://twitter.com/ivanvanderbyl))
 04. Rob Howard ([@damncabbage](http://twitter.com/damncabbage))
-05. Tim Gleeson ([@timjgleeson](http://twitter.com/timjgleeson)) 
+05. 
 06. 
 07. 
 08. 
