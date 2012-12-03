@@ -2,13 +2,12 @@
 
 ## Presentations
 
-* Build Smart: judicious use of JS - Julio Cesar Ody [@julio_ody](http://twitter.com/julio_ody)
-* Ansible is a thing I don't hate yet - Toby Hede [@tobyhede](http://twitter.com/tobyhede)
-* DCI: Data, Context, Interaction - David Parry [@suranyami](http://twitter.com/suranyami)
+* Your talk - You [@handle](http://twitter.com/handle)
+* Your talk - You [@handle](http://twitter.com/handle)
+* Your talk - You [@handle](http://twitter.com/handle)
 
 ## Lightning Talks
 
-* Experiences at The Starter League, Chicago - Harry Curotta [@HiHarryHere](http://twitter.com/hiharryhere)
-* A TDD, Lean, Agile, UX, BDD and Science Mashup - Iz El-Bahnasy [@elbahnasy](http://twitter.com/elbahnasy)
-
-We have a full house! Happy to start taking submissions for December :-)
+* Your talk - You [@handle](http://twitter.com/handle)
+* Your talk - You [@handle](http://twitter.com/handle)
+* Your talk - You [@handle](http://twitter.com/handle)
