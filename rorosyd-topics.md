@@ -2,7 +2,7 @@
 
 ## Presentations
 
-* Your talk - You [@handle](http://twitter.com/handle)
+* Memoirs of a programmer (Sapporo RubyKaigi 2012) - Andrew Grimm [@andrewjgrimm](http://twitter.com/handle/andrewjgrimm) [Slideshare version of talk](http://www.slideshare.net/agrimm/memoirs-of-a-programmer-internet-version-15110810)
 * Your talk - You [@handle](http://twitter.com/handle)
 * Your talk - You [@handle](http://twitter.com/handle)
 
