@@ -3,7 +3,7 @@
 ## Presentations
 
 * Memoirs of a programmer (Sapporo RubyKaigi 2012) - Andrew Grimm [@andrewjgrimm](http://twitter.com/handle/andrewjgrimm) [Slideshare version of talk](http://www.slideshare.net/agrimm/memoirs-of-a-programmer-internet-version-15110810)
-* Your talk - You [@handle](http://twitter.com/handle)
+* Build smart - judicious use of JavaScript - Julio Cesar Ody [@julio_ody](http://twitter.com/julio_ody)
 * Your talk - You [@handle](http://twitter.com/handle)
 
 ## Lightning Talks
