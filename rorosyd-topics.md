@@ -1,4 +1,4 @@
-## Tuesday November 13 from 6:30 (for 7pm) @ [Trinity Bar](http://maps.google.com.au/maps/place?cid=12629933912907935072)
+## Tuesday December 11 from 6:30 (for 7pm) @ [Trinity Bar](http://maps.google.com.au/maps/place?cid=12629933912907935072)
 
 ## Presentations
 
