@@ -8,6 +8,6 @@
 
 ## Lightning Talks
 
-* Your talk - You [@handle](http://twitter.com/handle)
+* Saying no to college - Danila Davidson [@DanilaDavidson](http://twitter.com/handle)
 * Your talk - You [@handle](http://twitter.com/handle)
 * Your talk - You [@handle](http://twitter.com/handle)
