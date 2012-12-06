@@ -8,6 +8,6 @@
 
 ## Lightning Talks
 
-* Saying no to college - Danila Davidson [@DanilaDavidson](http://twitter.com/handle)
+* The changing Edu landscape: saying no to college- Danila Davidson [@DanilaDavidson](http://twitter.com/handle)
 * Your talk - You [@handle](http://twitter.com/handle)
 * Your talk - You [@handle](http://twitter.com/handle)
