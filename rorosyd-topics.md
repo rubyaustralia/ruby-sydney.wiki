@@ -8,6 +8,6 @@
 
 ## Lightning Talks
 
-* The changing Edu landscape: saying no to college- Danila Davidson [@DanilaDavidson](http://twitter.com/handle)
-* Your talk - You [@handle](http://twitter.com/handle)
+* The changing Edu landscape: saying no to college- Danila Davidson [@DanilaDavidson](http://twitter.com/DanilaDavidson)
+* Testing web service clients with Quaff - Rob Howard [@damncabbage](http://twitter.com/damncabbage)
 * Your talk - You [@handle](http://twitter.com/handle)
