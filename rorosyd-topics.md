@@ -8,6 +8,5 @@
 
 ## Lightning Talks
 
-* Your talk- You [@handle](http://twitter.com/handle)
 * Testing web service clients with Quaff - Rob Howard [@damncabbage](http://twitter.com/damncabbage)
 * Your talk - You [@handle](http://twitter.com/handle)
