@@ -1,8 +1,10 @@
-## Tuesday, 8 January 2013 from 6:30 (for 7pm) @ [Trinity Bar](http://maps.google.com.au/maps/place?cid=12629933912907935072)
+## Tuesday, 15 January 2013 from 6:30 (for 7pm) @ [Trinity Bar](http://maps.google.com.au/maps/place?cid=12629933912907935072)
+
+## (Note meeting changed from the regular second-tuesday-of-the-month (8th) to the 15th). Blame the weather.
 
 ## Presentations
 
-* Your talk - You [@handle](http://twitter.com/handle)
+* Being the Middleman - Steve Ringo [@stevenringo](http://twitter.com/stevenringo)
 * Your talk - You [@handle](http://twitter.com/handle)
 * Your talk - You [@handle](http://twitter.com/handle)
 
