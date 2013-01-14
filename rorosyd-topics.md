@@ -5,7 +5,6 @@
 * Being the Middleman - Steve Ringo [@stevenringo](http://twitter.com/stevenringo)
 * Commentary on Organizing the JabberScripts (Short talk) - Myles Byrne [@quackingduck](http://twitter.com/quackingduck)
 * Your talk - You [@handle](http://twitter.com/handle)
-* Your talk - You [@handle](http://twitter.com/handle)
 
 ## Lightning Talks
 
