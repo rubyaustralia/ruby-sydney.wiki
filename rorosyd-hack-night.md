@@ -33,10 +33,10 @@ Drinks & pizza generously sponsored by [Ninefold](http://ninefold.com). Thanks g
 14. 
 15. 
 16. 
-17.
-18.
-19.
-20.
+17.  
+18.  
+19.  
+20.  
 
 ### Waiting List
 
