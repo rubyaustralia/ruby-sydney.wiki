@@ -23,7 +23,7 @@ Drinks & pizza generously sponsored by [Ninefold](http://ninefold.com). Thanks g
 04. Joel Courtney ([@jufemaiz](http://twitter.com/jufemaiz)) 
 05. Toby Hede ([@tobyhede](http://twitter.com/tobyhede)) 
 06. James Martin ([@jmrtn](http://twitter.com/jmrtn))
-07. 
+07. Brad Bollenbach ([@bradb](https://github.com/bradb))
 08. 
 09. 
 10. 
