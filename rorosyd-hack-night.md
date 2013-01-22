@@ -8,7 +8,7 @@ We're back with more hack night goodness. This time we're going to get serious w
 _Level 15, Allianz Building_
 _2 Market St, Sydney 2000_
 
-call Andrew on 04________ to be let in.
+call Andrew on 0423 729 698 to be let in.
 
 RSVP below, there is room for 16 people, add yourself to the waiting list if it fills up.
 If you pull out please add the first name on the waiting list to the list and let them know.
