@@ -21,7 +21,7 @@ Drinks & pizza generously sponsored by [Ninefold](http://ninefold.com). Thanks g
 02. Josh Price ([@joshprice](http://twitter.com/joshprice))
 03. Steven Ringo ([@stevenringo](http://twitter.com/stevenringo)) 
 04. Joel Courtney ([@jufemaiz](http://twitter.com/jufemaiz)) 
-05. 
+05. Toby Hede ([@tobyhede](http://twitter.com/tobyhede)) 
 06. 
 07. 
 08. 
