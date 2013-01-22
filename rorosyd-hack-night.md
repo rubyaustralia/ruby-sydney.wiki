@@ -20,7 +20,7 @@ Drinks & pizza generously sponsored by [Ninefold](http://ninefold.com). Thanks g
 01. Andrew Harvey ([@mootpointer](http://twitter.com/mootpointer))
 02. Josh Price ([@joshprice](http://twitter.com/joshprice))
 03. Steven Ringo ([@stevenringo](http://twitter.com/stevenringo)) 
-04. 
+04. Joel Courtney ([@jufemaiz](http://twitter.com/jufemaiz)) 
 05. 
 06. 
 07. 
