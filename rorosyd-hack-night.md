@@ -1,3 +1,46 @@
+## First Hack Night of 2013 @ Ninefold
+
+We're back with more hack night goodness. This time we're going to get serious with AngularJS.
+
+*Tuesday 29th January* 2013, 6pm til 10ish
+
+*Ninefold*  
+_Level 15, Allianz Building_
+_2 Market St, Sydney 2000_
+
+call Andrew on 04________ to be let in.
+
+RSVP below, there is room for 16 people, add yourself to the waiting list if it fills up.
+If you pull out please add the first name on the waiting list to the list and let them know.
+
+Drinks & pizza generously sponsored by [Ninefold](http://ninefold.com). Thanks guys!
+
+### Names
+
+01. Andrew Harvey ([@mootpointer](http://twitter.com/mootpointer))
+02. Josh Price ([@joshprice](http://twitter.com/joshprice))
+03. 
+04. 
+05. 
+06. 
+07. 
+08. 
+09. 
+10. 
+11. 
+12. 
+13. 
+14. 
+15. 
+16. 
+
+### Waiting List
+
+1. 
+2. 
+3. 
+
+
 ## Hack Night @ theworkben.ch
 
 We'll be at The Workbench again. A new co-working space in Ultimo run by Lachlan Hardy, Simon Wright and Scott Crawford. It's awesome. If you need a desk, come and check out the space:
