@@ -33,7 +33,7 @@ Drinks & pizza generously sponsored by [Ninefold](http://ninefold.com). Thanks g
 14. Frederic Lemay
 15. Trung Lê ([@joneslee85](https://twitter.com/joneslee85))
 16. David Parry ([@suranyami](https://twitter.com/suranyami))
-17.  
+17. Rob Howard ([@damncabbage](https://twitter.com/damncabbage)) 
 18.  
 19.  
 20.  
