@@ -28,8 +28,8 @@ Drinks & pizza generously sponsored by [Ninefold](http://ninefold.com). Thanks g
 09. Alan Heywood ([@ahey](https://github.com/ahey))
 10. Julio Cesar Ody ([@julio_ody](https://twitter.com/julio_ody))
 11. Jon Rowe ([@jonrowe](https://twitter.com/jonrowe))
-12. 
-13. 
+12. Maxim Filimonov ([@TPAKTOP](https://twitter.com/tpaktop))
+13. Svetlana Filimonova
 14. 
 15. 
 16. 
