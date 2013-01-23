@@ -30,7 +30,7 @@ Drinks & pizza generously sponsored by [Ninefold](http://ninefold.com). Thanks g
 11. Jon Rowe ([@jonrowe](https://twitter.com/jonrowe))
 12. Maxim Filimonov ([@TPAKTOP](https://twitter.com/tpaktop))
 13. Svetlana Filimonova
-14. 
+14. Frederic Lemay
 15. 
 16. 
 17.  
