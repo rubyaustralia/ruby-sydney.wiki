@@ -27,7 +27,7 @@ Drinks & pizza generously sponsored by [Ninefold](http://ninefold.com). Thanks g
 08. James Sadler ([@freshtonic](https://github.com/freshtonic))
 09. Alan Heywood ([@ahey](https://github.com/ahey))
 10. Julio Cesar Ody ([@julio_ody](https://twitter.com/julio_ody))
-11. 
+11. Jon Rowe ([@jonrowe](https://twitter.com/jonrowe))
 12. 
 13. 
 14. 
