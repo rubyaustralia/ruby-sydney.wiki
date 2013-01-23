@@ -25,7 +25,7 @@ Drinks & pizza generously sponsored by [Ninefold](http://ninefold.com). Thanks g
 06. James Martin ([@jmrtn](http://twitter.com/jmrtn))
 07. Brad Bollenbach ([@bradb](https://github.com/bradb))
 08. James Sadler ([@freshtonic](https://github.com/freshtonic))
-09. 
+09. Alan Heywood ([@ahey](https://github.com/ahey))
 10. 
 11. 
 12. 
