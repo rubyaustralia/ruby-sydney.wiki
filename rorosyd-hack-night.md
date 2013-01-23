@@ -24,7 +24,7 @@ Drinks & pizza generously sponsored by [Ninefold](http://ninefold.com). Thanks g
 05. Toby Hede ([@tobyhede](http://twitter.com/tobyhede)) 
 06. James Martin ([@jmrtn](http://twitter.com/jmrtn))
 07. Brad Bollenbach ([@bradb](https://github.com/bradb))
-08. 
+08. James Sadler ([@freshtonic](https://github.com/freshtonic))
 09. 
 10. 
 11. 
