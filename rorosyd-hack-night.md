@@ -26,7 +26,7 @@ Drinks & pizza generously sponsored by [Ninefold](http://ninefold.com). Thanks g
 07. Brad Bollenbach ([@bradb](https://github.com/bradb))
 08. James Sadler ([@freshtonic](https://github.com/freshtonic))
 09. Alan Heywood ([@ahey](https://github.com/ahey))
-10. Julio Cesar Ody ([@julio_ody](https://twitter.com/julio_ody))
+10. Julio Cesar Ody + 299 solders to fight the Persians ([@julio_ody](https://twitter.com/julio_ody))
 11. Jon Rowe ([@jonrowe](https://twitter.com/jonrowe))
 12. Maxim Filimonov ([@TPAKTOP](https://twitter.com/tpaktop))
 13. Svetlana Filimonova
