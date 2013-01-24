@@ -36,7 +36,7 @@ Drinks & pizza generously sponsored by [Ninefold](http://ninefold.com). Thanks g
 17. Rob Howard ([@damncabbage](https://twitter.com/damncabbage)) 
 18. Andrew Snow ([@andy_snow](https://twitter.com/andy_snow))
 19. Seb Weston ([@seblet](https://twitter.com/seblet)) 
-20.  
+20. Elle Meredith ([@aemeredith](https://twitter.com/aemeredith))
 
 ### Waiting List
 
