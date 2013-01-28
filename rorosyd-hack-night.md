@@ -30,13 +30,13 @@ Drinks & pizza generously sponsored by [Ninefold](http://ninefold.com). Thanks g
 11. Jon Rowe ([@jonrowe](https://twitter.com/jonrowe))
 12. Maxim Filimonov ([@TPAKTOP](https://twitter.com/tpaktop))
 13. Svetlana Filimonova
-14. Frederic Lemay
-15. Trung Lê ([@joneslee85](https://twitter.com/joneslee85))
-16. David Parry ([@suranyami](https://twitter.com/suranyami))
-17. Rob Howard ([@damncabbage](https://twitter.com/damncabbage)) 
-18. Andrew Snow ([@andy_snow](https://twitter.com/andy_snow))
-19. Seb Weston ([@seblet](https://twitter.com/seblet)) 
-20. Elle Meredith ([@aemeredith](https://twitter.com/aemeredith))
+14. Trung Lê ([@joneslee85](https://twitter.com/joneslee85))
+15. David Parry ([@suranyami](https://twitter.com/suranyami))
+16. Rob Howard ([@damncabbage](https://twitter.com/damncabbage)) 
+17. Andrew Snow ([@andy_snow](https://twitter.com/andy_snow))
+18. Seb Weston ([@seblet](https://twitter.com/seblet)) 
+19. Elle Meredith ([@aemeredith](https://twitter.com/aemeredith))
+20.
 
 ### Waiting List
 
