@@ -26,16 +26,16 @@ Drinks & pizza generously sponsored by [Ninefold](http://ninefold.com). Thanks g
 07. Brad Bollenbach ([@bradb](https://github.com/bradb))
 08. James Sadler ([@freshtonic](https://github.com/freshtonic))
 09. Alan Heywood ([@ahey](https://github.com/ahey))
-10. < your name here >
-11. Jon Rowe ([@jonrowe](https://twitter.com/jonrowe))
-12. Maxim Filimonov ([@TPAKTOP](https://twitter.com/tpaktop))
-13. Svetlana Filimonova
-14. Trung Lê ([@joneslee85](https://twitter.com/joneslee85))
-15. David Parry ([@suranyami](https://twitter.com/suranyami))
-16. Andrew Grimm ([@andrewjgrimm](https://twitter.com/andrewjgrimm))
-17. Andrew Snow ([@andy_snow](https://twitter.com/andy_snow))
-18. Elle Meredith ([@aemeredith](https://twitter.com/aemeredith))
-19. 
+10. Maxim Filimonov ([@TPAKTOP](https://twitter.com/tpaktop))
+11. Svetlana Filimonova
+12. Trung Lê ([@joneslee85](https://twitter.com/joneslee85))
+13. David Parry ([@suranyami](https://twitter.com/suranyami))
+14. Andrew Grimm ([@andrewjgrimm](https://twitter.com/andrewjgrimm))
+15. Andrew Snow ([@andy_snow](https://twitter.com/andy_snow))
+16. Elle Meredith ([@aemeredith](https://twitter.com/aemeredith))
+17. 
+18.
+19.
 20. 
 
 ### Waiting List
