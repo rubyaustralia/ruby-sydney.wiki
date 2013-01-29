@@ -34,8 +34,8 @@ Drinks & pizza generously sponsored by [Ninefold](http://ninefold.com). Thanks g
 15. Andrew Snow ([@andy_snow](https://twitter.com/andy_snow))
 16. Elle Meredith ([@aemeredith](https://twitter.com/aemeredith))
 17. 
-18.
-19.
+18. 
+19. 
 20. 
 
 ### Waiting List
