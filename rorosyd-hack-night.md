@@ -32,10 +32,10 @@ Drinks & pizza generously sponsored by [Ninefold](http://ninefold.com). Thanks g
 13. Svetlana Filimonova
 14. Trung Lê ([@joneslee85](https://twitter.com/joneslee85))
 15. David Parry ([@suranyami](https://twitter.com/suranyami))
-16. Rob Howard ([@damncabbage](https://twitter.com/damncabbage)) 
+16. Andrew Grimm ([@andrewjgrimm](https://twitter.com/andrewjgrimm))
 17. Andrew Snow ([@andy_snow](https://twitter.com/andy_snow))
 18. Elle Meredith ([@aemeredith](https://twitter.com/aemeredith))
-19. Andrew Grimm ([@andrewjgrimm](https://twitter.com/andrewjgrimm))
+19. 
 20. 
 
 ### Waiting List
