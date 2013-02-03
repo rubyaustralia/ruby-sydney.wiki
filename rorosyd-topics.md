@@ -2,7 +2,7 @@
 
 ## Lightning Talks Month
 
-* Your talk - You [@handle](http://twitter.com/handle)
+* SaveYourDosh: Heroku dynos autoscaling gem - Nikolay Nemshilov [@nemshilov](http://twitter.com/nemshilov)
 * Your talk - You [@handle](http://twitter.com/handle)
 * Your talk - You [@handle](http://twitter.com/handle)
 * Your talk - You [@handle](http://twitter.com/handle)
