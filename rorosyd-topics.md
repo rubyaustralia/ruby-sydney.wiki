@@ -5,6 +5,6 @@
 * SaveYourDosh: Heroku dynos autoscaling gem - Nikolay Nemshilov [@nemshilov](http://twitter.com/nemshilov)
 * Rails' Key under the Mat - Rob Howard [@damncabbage](http://twitter.com/damncabbage)
 * Storm - John D'Agostino [@johndagostino](http://twitter.com/johndagostino)
-* Your talk - You [@handle](http://twitter.com/handle)
+* Pimping Sublime Text - Steve Ringo [@stevenringo](http://twitter.com/stevenringo)
 * Your talk - You [@handle](http://twitter.com/handle)
 * Your talk - You [@handle](http://twitter.com/handle)
