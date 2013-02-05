@@ -6,5 +6,5 @@
 * Rails' Key under the Mat - Rob Howard [@damncabbage](http://twitter.com/damncabbage)
 * Storm - John D'Agostino [@johndagostino](http://twitter.com/johndagostino)
 * Pimping Sublime Text - Steve Ringo [@stevenringo](http://twitter.com/stevenringo)
-* Your talk - You [@handle](http://twitter.com/handle)
+* Something something something Darth Vader - Toby Hede [@tobyhede](http://twitter.com/tobyhede)
 * Your talk - You [@handle](http://twitter.com/handle)
