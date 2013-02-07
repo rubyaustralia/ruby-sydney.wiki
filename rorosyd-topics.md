@@ -8,3 +8,5 @@
 * Pimping Sublime Text - Steve Ringo [@stevenringo](http://twitter.com/stevenringo)
 * Something something something Darth Vader - Toby Hede [@tobyhede](http://twitter.com/tobyhede)
 * Your talk - You [@handle](http://twitter.com/handle)
+* Your talk - You [@handle](http://twitter.com/handle)
+* Your talk - You [@handle](http://twitter.com/handle)
