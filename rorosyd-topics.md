@@ -8,6 +8,6 @@
 * Pimping Sublime Text - Steve Ringo [@stevenringo](http://twitter.com/stevenringo)
 * Something something something Darth Vader - Toby Hede [@tobyhede](http://twitter.com/tobyhede)
 * Hopla. Shaved, oily chest oriented development - Julio Ody [@julio_ody](https://twitter.com/julio_ody)
-* Your talk - You [@handle](http://twitter.com/handle)
+* Rails, Angular.js and the Asset Pipeline - James Sadler [@freshtonic](http://twitter.com/freshtonic)
 * Your talk - You [@handle](http://twitter.com/handle)
 * Your talk - You [@handle](http://twitter.com/handle)
