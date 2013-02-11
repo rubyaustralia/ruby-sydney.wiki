@@ -8,6 +8,6 @@
 * Pimping Sublime Text - Steve Ringo [@stevenringo](http://twitter.com/stevenringo)
 * Something something something Darth Vader - Toby Hede [@tobyhede](http://twitter.com/tobyhede)
 * Hopla. Shaved, oily chest oriented development - Julio Ody [@julio_ody](https://twitter.com/julio_ody)
-* Rails, Angular.js and the Asset Pipeline - James Sadler [@freshtonic](http://twitter.com/freshtonic)
+* Rails, Angular.js Modules and the Asset Pipeline - James Sadler [@freshtonic](http://twitter.com/freshtonic)
 * Three cheers for Thomas Fuchs on client-side processing - Mark Ratjens [@MarkRatjens](http://twitter.com/MarkRatjens)
 * What is Rails? How do I learn it? How do I teach it? - Leonard Garvey [@lgarvey](http://twitter.com/lgarvey)
