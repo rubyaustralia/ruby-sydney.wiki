@@ -11,4 +11,4 @@
 * Rails, Angular.js and the Asset Pipeline - James Sadler [@freshtonic](http://twitter.com/freshtonic)
 * Three cheers for Thomas Fuchs on client-side processing - Mark Ratjens [@MarkRatjens](http://twitter.com/MarkRatjens)
 * Black / White, Vulnerability / Feature [@JonRowe](http://twitter.com/JonRowe)
-* What is this Rails thing anyway? [@lgarvey](http://twitter.com/lgarvey)
+* What is Rails? How do I learn it? How do I teach it? - Leonard Garvey [@lgarvey](http://twitter.com/lgarvey)
