@@ -1,3 +1,50 @@
+## Hacking on Data with Hadoop @ Ninefold
+
+This time we'll we playing with some (big) data with Hadoop and Wukong.
+
+*Tuesday 26th February* 2013, 6pm til 10ish
+
+**Ninefold**  
+_Level 15, Allianz Building_   
+_2 Market St, Sydney 2000_   
+**(Entry on Kent St)**
+
+call Andrew on 0423 729 698 to be let in.
+
+RSVP below, there is room for 20 people, add yourself to the waiting list if it fills up.
+If you pull out please add the first name on the waiting list to the list and let them know.
+
+Drinks & pizza generously sponsored by [Ninefold](http://ninefold.com). Thanks guys!
+
+### Names
+
+01. Andrew Harvey ([@mootpointer](http://twitter.com/mootpointer))
+02. Josh Price ([@joshprice](http://twitter.com/joshprice))
+03.  
+04.  
+05.  
+06. 
+07. 
+08. 
+09. 
+10. 
+11. 
+12. 
+13. 
+14. 
+15. 
+16. 
+17. 
+18. 
+19. 
+20. 
+
+### Waiting List
+
+1. 
+2. 
+3. 
+
 ## First Hack Night of 2013 @ Ninefold
 
 We're back with more hack night goodness. This time we're going to get serious with AngularJS.
