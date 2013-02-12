@@ -10,4 +10,4 @@
 * Rails, Angular.js Modules and the Asset Pipeline - James Sadler [@freshtonic](http://twitter.com/freshtonic)
 * Three cheers for Thomas Fuchs on client-side processing - Mark Ratjens [@MarkRatjens](http://twitter.com/MarkRatjens)
 * What is Rails? How do I learn it? How do I teach it? - Leonard Garvey [@lgarvey](http://twitter.com/lgarvey)
-* Space for one more talk :-)
+* OMGThreeJavaScriptTricksYoullLove - Gabe Hollombe [@gabehollombe](http://twitter.com/gabehollombe)
