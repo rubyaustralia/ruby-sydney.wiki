@@ -8,7 +8,7 @@
 * Hopla. Shaved, oily chest oriented development - Julio Ody [@julio_ody](https://twitter.com/julio_ody)
 * Rails, Angular.js Modules and the Asset Pipeline - James Sadler [@freshtonic](http://twitter.com/freshtonic)
 * Three cheers for Thomas Fuchs on client-side processing - Mark Ratjens [@MarkRatjens](http://twitter.com/MarkRatjens)
-* What is Rails? How do I learn it? How do I teach it? - Leonard Garvey [@lgarvey](http://twitter.com/lgarvey)
+* This Rails thing is hard - Leonard Garvey [@lgarvey](http://twitter.com/lgarvey)
 * Some JS Things I <3 -- Browserify & Source Maps - Gabe Hollombe [@gabehollombe](http://twitter.com/gabehollombe)
 * Black/White - Jon Rowe [@JonRowe](http://twitter.com/JonRowe)
 * Pimping Sublime Text - Steve Ringo [@stevenringo](http://twitter.com/stevenringo) (If there's time)
