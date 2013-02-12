@@ -23,7 +23,7 @@ Drinks & pizza generously sponsored by [Ninefold](http://ninefold.com). Thanks g
 03. Leo Liang
 04. Jon Rowe ([@jonrowe](http://twitter.com/JonRowe))
 05. Bayan Khalili ([@bayankhalili](http://twitter.com/bayankhalili))
-06. 
+06. Rob Howard ([@damncabbage](https://twitter.com/damncabbage))
 07. 
 08. 
 09. 
