@@ -3,7 +3,7 @@
 ## Lightning Talks Month
 
 * SaveYourDosh: Heroku dynos autoscaling gem - Nikolay Nemshilov [@nemshilov](http://twitter.com/nemshilov)
-* Rails' Key under the Mat - Rob Howard [@damncabbage](http://twitter.com/damncabbage)
+* In-Band Signalling will Kick Your Arse - Rob Howard [@damncabbage](http://twitter.com/damncabbage)
 * Storm - John D'Agostino [@johndagostino](http://twitter.com/johndagostino)
 * Pimping Sublime Text - Steve Ringo [@stevenringo](http://twitter.com/stevenringo)
 * Hopla. Shaved, oily chest oriented development - Julio Ody [@julio_ody](https://twitter.com/julio_ody)
