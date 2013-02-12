@@ -21,7 +21,7 @@ Drinks & pizza generously sponsored by [Ninefold](http://ninefold.com). Thanks g
 01. Andrew Harvey ([@mootpointer](http://twitter.com/mootpointer))
 02. Josh Price ([@joshprice](http://twitter.com/joshprice))
 03. Leo Liang
-04.  
+04. Jon Rowe ([@jonrowe](http://twitter.com/JonRowe))
 05.  
 06. 
 07. 
