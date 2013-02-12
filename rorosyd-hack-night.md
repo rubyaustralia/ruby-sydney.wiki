@@ -24,8 +24,8 @@ Drinks & pizza generously sponsored by [Ninefold](http://ninefold.com). Thanks g
 04. Jon Rowe ([@jonrowe](http://twitter.com/JonRowe))
 05. Bayan Khalili ([@bayankhalili](http://twitter.com/bayankhalili))
 06. Rob Howard ([@damncabbage](https://twitter.com/damncabbage))
-07. 
-08. 
+07. Gabe Hollombe ([@gabehollombe](http://twitter.com/gabehollombe))
+08. Ganesh Shankar ([@ganesh_shankar](http://twitter.com/ganesh_shankar))
 09. 
 10. 
 11. 
