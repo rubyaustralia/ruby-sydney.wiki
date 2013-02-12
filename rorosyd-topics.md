@@ -11,3 +11,4 @@
 * Three cheers for Thomas Fuchs on client-side processing - Mark Ratjens [@MarkRatjens](http://twitter.com/MarkRatjens)
 * What is Rails? How do I learn it? How do I teach it? - Leonard Garvey [@lgarvey](http://twitter.com/lgarvey)
 * OMGThreeJavaScriptTricksYoullLove - Gabe Hollombe [@gabehollombe](http://twitter.com/gabehollombe)
+* Black/White - Jon Rowe [@JonRowe](http://twitter.com/JonRowe) (If there's time)
