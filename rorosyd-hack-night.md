@@ -27,7 +27,7 @@ Drinks & pizza generously sponsored by [Ninefold](http://ninefold.com). Thanks g
 07. Gabe Hollombe ([@gabehollombe](http://twitter.com/gabehollombe))
 08. Ganesh Shankar ([@ganesh_shankar](http://twitter.com/ganesh_shankar))
 09. Alex Shkolnikov
-10. 
+10. Daryl Manning ([@awws](http://twitter.com/awws))
 11. 
 12. 
 13. 
