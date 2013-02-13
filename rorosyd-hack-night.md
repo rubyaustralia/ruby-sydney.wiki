@@ -26,7 +26,7 @@ Drinks & pizza generously sponsored by [Ninefold](http://ninefold.com). Thanks g
 06. Rob Howard ([@damncabbage](https://twitter.com/damncabbage))
 07. Gabe Hollombe ([@gabehollombe](http://twitter.com/gabehollombe))
 08. Ganesh Shankar ([@ganesh_shankar](http://twitter.com/ganesh_shankar))
-09. 
+09. Alex Shkolnikov
 10. 
 11. 
 12. 
