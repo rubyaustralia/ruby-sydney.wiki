@@ -34,7 +34,7 @@ Drinks & pizza generously sponsored by [Ninefold](http://ninefold.com). Thanks g
 14. Jonathan Maddison
 15. Justin McRae
 16. Rich Buggy ([@richbuggy](http://twitter.com/richbuggy))
-17. 
+17. Jules Parry ([@julesparry])
 18. 
 19. 
 20. 
