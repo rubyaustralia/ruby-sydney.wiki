@@ -30,11 +30,10 @@ Drinks & pizza generously sponsored by [Ninefold](http://ninefold.com). Thanks g
 10. Daryl Manning ([@awws](http://twitter.com/awws))
 11. Christian Hempel
 12. Tim McEwan ([@tjmcewan](http://twitter.com/tjmcewan))
-13. James Sadler ([@freshtonic](http://twitter.com/freshtonic))
-14. Jonathan Maddison
-15. Justin McRae
-16. Rich Buggy ([@richbuggy](http://twitter.com/richbuggy))
-17. Jules Parry ([@julesparry](http://twitter.com/julesparry))
+13. Jonathan Maddison
+14. Justin McRae
+15. Rich Buggy ([@richbuggy](http://twitter.com/richbuggy))
+16. Jules Parry ([@julesparry](http://twitter.com/julesparry))
 18. 
 19. 
 20. 
