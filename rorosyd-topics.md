@@ -7,7 +7,7 @@
 
 ## Lightning Talks
 
-* Your talk - You [@handle](http://twitter.com/handle)
+* Buoys Buoys Buoys - Dylan Fogarty-MacDonald [@dylanfm](http://twitter.com/dylanfm)
 * Your talk - You [@handle](http://twitter.com/handle)
 
 ## Discussion
