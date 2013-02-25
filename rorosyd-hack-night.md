@@ -36,7 +36,7 @@ Drinks & pizza generously sponsored by [Ninefold](http://ninefold.com). Thanks g
 16. Jules Parry ([@julesparry](http://twitter.com/julesparry))
 18. Reza Monavari
 19. Sadin Nurkic
-20. 
+20. Greg McIntyre ([@gregmcintyre](http://twitter.com/gregmcintyre))
 
 ### Waiting List
 
