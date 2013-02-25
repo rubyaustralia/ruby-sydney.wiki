@@ -2,7 +2,7 @@
 
 ## Presentations
 
-* What I learned at Rubyconf - Steve Ringo [@stevenringo](http://twitter.com/stevenringo)
+* What I learned at rubyconf_au - Steve Ringo [@stevenringo](http://twitter.com/stevenringo)
 * Your talk - You [@handle](http://twitter.com/handle)
 
 ## Lightning Talks
