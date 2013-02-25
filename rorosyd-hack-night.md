@@ -31,11 +31,11 @@ Drinks & pizza generously sponsored by [Ninefold](http://ninefold.com). Thanks g
 11. Christian Hempel
 12. Jonathan Maddison
 13. Justin McRae
-14. Rich Buggy ([@richbuggy](http://twitter.com/richbuggy))
-15. Jules Parry ([@julesparry](http://twitter.com/julesparry))
-16. Reza Monavari
-17. Sadin Nurkic
-18. Greg McIntyre ([@gregmcintyre](http://twitter.com/gregmcintyre))
+14. Jules Parry ([@julesparry](http://twitter.com/julesparry))
+15. Reza Monavari
+16. Sadin Nurkic
+17. Greg McIntyre ([@gregmcintyre](http://twitter.com/gregmcintyre))
+18. 
 19. 
 
 ### Waiting List
