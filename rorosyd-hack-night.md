@@ -20,22 +20,22 @@ Drinks & pizza generously sponsored by [Ninefold](http://ninefold.com). Thanks g
 
 01. Andrew Harvey ([@mootpointer](http://twitter.com/mootpointer))
 02. Josh Price ([@joshprice](http://twitter.com/joshprice))
-03. Leo Liang
-04. Jon Rowe ([@jonrowe](http://twitter.com/JonRowe))
-05. Bayan Khalili ([@bayankhalili](http://twitter.com/bayankhalili))
-06. Rob Howard ([@damncabbage](https://twitter.com/damncabbage))
-07. Gabe Hollombe ([@gabehollombe](http://twitter.com/gabehollombe))
-08. Ganesh Shankar ([@ganesh_shankar](http://twitter.com/ganesh_shankar))
-09. Alex Shkolnikov
-10. Daryl Manning ([@awws](http://twitter.com/awws))
-11. Christian Hempel
-12. Jonathan Maddison
-13. Justin McRae
-14. Jules Parry ([@julesparry](http://twitter.com/julesparry))
-15. Reza Monavari
-16. Sadin Nurkic
-17. Greg McIntyre ([@gregmcintyre](http://twitter.com/gregmcintyre))
-18. 
+03. Jon Rowe ([@jonrowe](http://twitter.com/JonRowe))
+04. Bayan Khalili ([@bayankhalili](http://twitter.com/bayankhalili))
+05. Rob Howard ([@damncabbage](https://twitter.com/damncabbage))
+06. Gabe Hollombe ([@gabehollombe](http://twitter.com/gabehollombe))
+07. Ganesh Shankar ([@ganesh_shankar](http://twitter.com/ganesh_shankar))
+08. Alex Shkolnikov
+09. Daryl Manning ([@awws](http://twitter.com/awws))
+10. Christian Hempel
+11. Jonathan Maddison
+12. Justin McRae
+13. Jules Parry ([@julesparry](http://twitter.com/julesparry))
+14. Reza Monavari
+15. Sadin Nurkic
+16. Greg McIntyre ([@gregmcintyre](http://twitter.com/gregmcintyre))
+17. 
+18.
 19. 
 
 ### Waiting List
