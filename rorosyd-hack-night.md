@@ -28,7 +28,7 @@ Drinks & pizza generously sponsored by [Ninefold](http://ninefold.com). Thanks g
 08. Alex Shkolnikov
 09. Daryl Manning ([@awws](http://twitter.com/awws))
 10. Christian Hempel
-11. Jonathan Maddison
+11. 
 12. Justin McRae
 13. Jules Parry ([@julesparry](http://twitter.com/julesparry))
 14. Reza Monavari
