@@ -22,7 +22,7 @@ Drinks & pizza generously sponsored by [Ninefold](http://ninefold.com). Thanks g
 02. Josh Price ([@joshprice](http://twitter.com/joshprice))
 03. Jon Rowe ([@jonrowe](http://twitter.com/JonRowe))
 04. Bayan Khalili ([@bayankhalili](http://twitter.com/bayankhalili))
-05. Rob Howard ([@damncabbage](https://twitter.com/damncabbage))
+05. Sadin Nurkic
 06. Gabe Hollombe ([@gabehollombe](http://twitter.com/gabehollombe))
 07. Ganesh Shankar ([@ganesh_shankar](http://twitter.com/ganesh_shankar))
 08. Alex Shkolnikov
@@ -30,7 +30,7 @@ Drinks & pizza generously sponsored by [Ninefold](http://ninefold.com). Thanks g
 10. Justin McRae
 11. Jules Parry ([@julesparry](http://twitter.com/julesparry))
 12. Reza Monavari
-13. Sadin Nurkic
+13. 
 14. 
 15. 
 16. 
