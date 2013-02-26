@@ -27,7 +27,7 @@ Drinks & pizza generously sponsored by [Ninefold](http://ninefold.com). Thanks g
 07. Ganesh Shankar ([@ganesh_shankar](http://twitter.com/ganesh_shankar))
 08. Alex Shkolnikov
 09. Daryl Manning ([@awws](http://twitter.com/awws))
-10. Christian Hempel
+10. 
 11. 
 12. Justin McRae
 13. Jules Parry ([@julesparry](http://twitter.com/julesparry))
