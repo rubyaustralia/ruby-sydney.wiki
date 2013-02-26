@@ -3,7 +3,7 @@
 ## Presentations
 
 * What I learned at rubyconf_au - Steve Ringo [@stevenringo](http://twitter.com/stevenringo)
-* Tips for organising rubyconf_au - Keith Pitty [@keithpitty](http://twitter.com/keithpitty)
+* Tips for organising RubyConfAU 2014 - Keith Pitty [@keithpitty](http://twitter.com/keithpitty)
 
 ## Lightning Talks
 
