@@ -4,6 +4,7 @@
 
 * What I learned at rubyconf_au - Steve Ringo [@stevenringo](http://twitter.com/stevenringo)
 * Tips for organising RubyConfAU 2014 - Keith Pitty [@keithpitty](http://twitter.com/keithpitty)
+* SuperResources: the Super-DRY love-child of Inherited Resources - Mark Ratjens [@MarkRatjens](http://twitter.com/MarkRatjens)
 
 ## Lightning Talks
 
