@@ -9,8 +9,6 @@
 ## Lightning Talks
 
 * Buoys Buoys Buoys - Dylan Fogarty-MacDonald [@dylanfm](http://twitter.com/dylanfm)
-* Your talk - You [@handle](http://twitter.com/handle)
-
 * def tdd_ios( hint: RubyMotion ) - [@JonRowe](http://twitter.com/JonRowe) (Willing to be last/skipped)
 
 ## Discussion
