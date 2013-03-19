@@ -6,7 +6,7 @@
 
 ## Lightning Talks - 5 minutes
 
-* Your Talk - Your Name [@yourtwitter](http://twitter.com/yourtwitter)
+* Rails InstallFest - Mikel Lindsaar [@lindsaar](http://twitter.com/lindsaar)
 
 ## Discussion
 
