@@ -2,7 +2,8 @@
 
 ## Presentations - 15 minutes
 
-* Your Talk - Your Name [@yourtwitter](http://twitter.com/yourtwitter)
+* Machine Learning with Ruby - Weiming Chen [@MingStar](https://twitter.com/mingstar)
+
 
 ## Lightning Talks - 5 minutes
 
