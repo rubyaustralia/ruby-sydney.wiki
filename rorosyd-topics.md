@@ -8,6 +8,7 @@
 ## Lightning Talks - 5 minutes
 
 * Rails InstallFest - Mikel Lindsaar [@lindsaar](http://twitter.com/lindsaar)
+* 1-line methods - Mark Ratjens [@MarkRatjens](http://twitter.com/@MarkRatjens)
 
 ## Discussion
 
