@@ -29,7 +29,7 @@ Drinks & pizza generously sponsored by [Ninefold](http://ninefold.com). Thanks g
 09. Andrew Grimm ([@andrewjgrimm](https://twitter.com/andrewjgrimm))
 10. Alex Shkolnikov ([@skipfish](https://twitter.com/skipfish))
 11. Ryan Townsend ([@ryantownsend](http://twitter.com/ryantownsend))
-12. 
+12. Jonathan Clarke ([@beilabs](http://twitter.com/beilabs))
 13. 
 14. 
 15. 
