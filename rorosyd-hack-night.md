@@ -27,7 +27,7 @@ Drinks & pizza generously sponsored by [Ninefold](http://ninefold.com). Thanks g
 07. Jon Rowe ([@jonrowe](https://twitter.com/JonRowe))
 08. Rob Howard ([@damncabbage](https://twitter.com/damncabbage))
 09. Andrew Grimm ([@andrewjgrimm](https://twitter.com/andrewjgrimm))
-10. 
+10. Alex Shkolnikov ([@skipfish](https://twitter.com/skipfish))
 11. 
 12. 
 13. 
