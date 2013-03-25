@@ -26,7 +26,7 @@ Drinks & pizza generously sponsored by [Ninefold](http://ninefold.com). Thanks g
 06. Leonard Garvey ([@lgarvey](https://twitter.com/lgarvey))
 07. Jon Rowe ([@jonrowe](https://twitter.com/JonRowe))
 08. Chelsea Robb ([@chelsearobb](https://twitter.com/chelsearobb)) 
-09. 
+09. Rob Howard ([@damncabbage](https://twitter.com/damncabbage))
 10. 
 11. 
 12. 
