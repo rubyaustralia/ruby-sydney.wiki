@@ -26,7 +26,7 @@ Drinks & pizza generously sponsored by [Ninefold](http://ninefold.com). Thanks g
 06. Leonard Garvey ([@lgarvey](https://twitter.com/lgarvey))
 07. Jon Rowe ([@jonrowe](https://twitter.com/JonRowe))
 08. Rob Howard ([@damncabbage](https://twitter.com/damncabbage))
-09.
+09. 
 10. 
 11. 
 12. 
@@ -37,6 +37,7 @@ Drinks & pizza generously sponsored by [Ninefold](http://ninefold.com). Thanks g
 17. 
 18. 
 19. 
+20. 
 
 ### Waiting List
 
