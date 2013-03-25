@@ -22,7 +22,7 @@ Drinks & pizza generously sponsored by [Ninefold](http://ninefold.com). Thanks g
 02. Josh Price ([@joshprice](http://twitter.com/joshprice))
 03. Dee Scarano ([@dhyanascarano](http://twitter.com/dhyanascarano))
 04. Chris Darroch ([@chrisdarroch](http://twitter.com/chrisdarroch))
-05. 
+05. Daryl Manning ([@awws](http://twitter.com/awws))
 06. 
 07. 
 08. 
