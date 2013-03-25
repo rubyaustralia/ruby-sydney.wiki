@@ -24,8 +24,8 @@ Drinks & pizza generously sponsored by [Ninefold](http://ninefold.com). Thanks g
 04. Chris Darroch ([@chrisdarroch](http://twitter.com/chrisdarroch))
 05. Daryl Manning ([@awws](http://twitter.com/awws))
 06. Leonard Garvey ([@lgarvey](https://twitter.com/lgarvey))
-07. 
-08. 
+07. Jon Rowe ([@jonrowe](https://twitter.com/JonRowe))
+08. Chelsea Robb ([@chelsearobb](https://twitter.com/chelsearobb)) 
 09. 
 10. 
 11. 
