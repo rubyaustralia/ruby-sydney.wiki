@@ -21,7 +21,7 @@ Drinks & pizza generously sponsored by [Ninefold](http://ninefold.com). Thanks g
 01. Andrew Harvey ([@mootpointer](http://twitter.com/mootpointer))
 02. Josh Price ([@joshprice](http://twitter.com/joshprice))
 03. Dee Scarano ([@dhyanascarano](http://twitter.com/dhyanascarano))
-04. 
+04. Chris Darroch ([@chrisdarroch](http://twitter.com/chrisdarroch))
 05. 
 06. 
 07. 
