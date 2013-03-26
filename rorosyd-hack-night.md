@@ -28,7 +28,7 @@ Drinks & pizza generously sponsored by [Ninefold](http://ninefold.com). Thanks g
 08. Rob Howard ([@damncabbage](https://twitter.com/damncabbage))
 09. Andrew Grimm ([@andrewjgrimm](https://twitter.com/andrewjgrimm))
 10. Ryan Townsend ([@ryantownsend](http://twitter.com/ryantownsend))
-11. Jonathan Clarke ([@beilabs](http://twitter.com/beilabs))
+11. 
 12. 
 13. 
 14. 
