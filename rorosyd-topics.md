@@ -3,7 +3,7 @@
 ## Presentations - 15 minutes
 
 * Machine Learning with Ruby - Weiming Chen [@MingStar](https://twitter.com/mingstar)
-* lovely.io, the brainwashing session - Nikolay Nemshilov [@nemshilov](https://twitter/nemshilov)
+* [lovely.io](http://lovely.io), the brainwashing session - Nikolay Nemshilov [@nemshilov](https://twitter/nemshilov)
 
 ## Lightning Talks - 5 minutes
 
