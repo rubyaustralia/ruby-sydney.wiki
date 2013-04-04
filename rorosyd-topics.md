@@ -3,8 +3,6 @@
 ## Presentations - 15 minutes
 
 * Machine Learning with Ruby - Weiming Chen [@MingStar](https://twitter.com/mingstar)
-* Being a Master (with) Chef - Warren Bain [@thoughtcroft](https://twitter.com/thoughtcroft)
-
 
 ## Lightning Talks - 5 minutes
 
