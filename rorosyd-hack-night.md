@@ -22,7 +22,7 @@ Drinks & pizza generously sponsored by the [Institute for Sustainable Futures](h
 
 01. Daryl Manning ([@awws](http://twitter.com/awws))
 02. Tim McEwan ([@tjmcewan](http://twitter.com/tjmcewan))
-03. 
+03. Jon Rowe ([@jonrowe](https://twitter.com/JonRowe))
 04. 
 05. 
 06. 
