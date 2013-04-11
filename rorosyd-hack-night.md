@@ -4,10 +4,11 @@ Bring along a project from, or for, a charity. Failing that, just bring somethin
 
 *Tuesday 23th April* 2013, 6pm til 10.30ish
 
-**Institute for Sustainable Futures, University of Technology, Sydney**
-_Building 10, Level 11_
-_235 Jones St, Sydney 2007_
-**(Entry on Jones St, just off Broadway - not the big tower, the building next to it)**
+**Institute for Sustainable Futures**   
+University of Technology, Sydney   
+_Building 10, Level 11_   
+_235 Jones St, Sydney 2007_   
+**(Entry on Jones St, just off Broadway - not the big tower, the building next to it)**   
 [Map](http://goo.gl/maps/nZ4AX)
 
 Call Daryl on 0479 167 052 or Tim on 0413 877 188 to be let in - alternatively, yell really, really loudly from the street.
