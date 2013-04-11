@@ -25,7 +25,7 @@ Drinks & pizza generously sponsored by the [Institute for Sustainable Futures](h
 03. Jon Rowe ([@jonrowe](https://twitter.com/JonRowe))
 04. Andrew Grimm ([@andrewjgrimm](https://twitter/andrewjgrimm))
 05. Rob Howard ([@damncabbage](https://twitter/damncabbage))
-06. 
+06. Jonathan Maddison
 07. 
 08. 
 09. 
