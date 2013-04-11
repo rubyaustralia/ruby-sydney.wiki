@@ -6,9 +6,8 @@ Bring along a project from, or for, a charity. Failing that, just bring somethin
 
 **Institute for Sustainable Futures**
 University of Technology, Sydney (UTS)
-_Building 10_  
-_Level 11_   
-_235 Jones St, Sydney 2007_   
+_Building 10, Level 11_
+_235 Jones St, Sydney 2007_
 **(Entry on Jones St, just off Broadway - not the big tower, the building next to it)**
 [Map](http://goo.gl/maps/nZ4AX)
 
