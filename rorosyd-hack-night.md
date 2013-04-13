@@ -27,7 +27,7 @@ Drinks & pizza generously sponsored by the [Institute for Sustainable Futures](h
 05. Rob Howard ([@damncabbage](https://twitter/damncabbage))
 06. Jonathan Maddison
 07. Jonathan Clarke ([@beilabs](https://twitter.com/beilabs))
-08. 
+08. Stuart Coyle ([@stuart_coyle](https://twitter.com/stuart_coyle))
 09. 
 10. 
 11. 
