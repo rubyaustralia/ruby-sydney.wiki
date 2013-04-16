@@ -1,6 +1,6 @@
 ## Do-Gooder and Freestyle Hacknight @ The Institute for Sustainable Futures
 
-Bring along a project from, or for, a charity. Failing that, just bring something you're excited to hack on or come willing to help someone with *their* project.
+Bring along a project from, or for, a charity or work on an open source project. Failing that, just bring something you're excited to hack on or come willing to help someone with *their* project.
 
 *Tuesday 23th April* 2013, 6pm til 10.30ish
 
