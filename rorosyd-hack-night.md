@@ -30,7 +30,7 @@ Drinks & pizza generously sponsored by the [Institute for Sustainable Futures](h
 08. Stuart Coyle ([@stuart_coyle](https://twitter.com/stuart_coyle))
 09. Scott Harvey ([@scottharveyco](https://twitter.com/scottharveyco))
 10. Barry Teoh ([@nolim1t](https://twitter.com/nolim1t))
-11. 
+11. Tim Gleeson ([@timjgleeson](https://twitter.com/timjgleeson))
 12. 
 13. 
 14. 
