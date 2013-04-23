@@ -3,7 +3,7 @@
 ## Presentations - 15 minutes
 
 * Eliminating trivial inconveniences building Discourse - Sam Saffron [@samsaffron](https://twitter.com/samsaffron)
-* Your talk [@your_name](http://twitter.com/your_name)
+* expect(RSpec::3).to eq "**Coming Soon**" [@JonRowe](http://twitter.com/JonRowe)
 
 ## Lightning Talks - 5 minutes
 
