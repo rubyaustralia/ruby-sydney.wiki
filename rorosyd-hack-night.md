@@ -32,7 +32,7 @@ Drinks & pizza generously sponsored by the [Institute for Sustainable Futures](h
 10. Barry Teoh ([@nolim1t](https://twitter.com/nolim1t))
 11. Julio Cesar Ody ([@julio_ody](https://twitter.com/julio_ody))
 12. Fai Wong ([@faido](http://twitter.com/faido))
-13. 
+13. Josh Price ([@joshprice](http://twitter.com/joshprice))
 14. 
 15. 
 16. 
