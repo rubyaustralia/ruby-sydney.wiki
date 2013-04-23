@@ -24,7 +24,7 @@ Drinks & pizza generously sponsored by the [Institute for Sustainable Futures](h
 02. Tim McEwan ([@tjmcewan](http://twitter.com/tjmcewan))
 03. Jon Rowe ([@jonrowe](https://twitter.com/JonRowe))
 04. Andrew Grimm ([@andrewjgrimm](https://twitter/andrewjgrimm))
-05. Rob Howard ([@damncabbage](https://twitter/damncabbage))
+05. Josh Price ([@joshprice](http://twitter.com/joshprice))
 06. Jonathan Maddison
 07. Jonathan Clarke ([@beilabs](https://twitter.com/beilabs))
 08. Stuart Coyle ([@stuart_coyle](https://twitter.com/stuart_coyle))
@@ -32,7 +32,7 @@ Drinks & pizza generously sponsored by the [Institute for Sustainable Futures](h
 10. Barry Teoh ([@nolim1t](https://twitter.com/nolim1t))
 11. Julio Cesar Ody ([@julio_ody](https://twitter.com/julio_ody))
 12. Fai Wong ([@faido](http://twitter.com/faido))
-13. Josh Price ([@joshprice](http://twitter.com/joshprice))
+13. 
 14. 
 15. 
 16. 
