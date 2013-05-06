@@ -8,6 +8,4 @@
 
 ## Lightning Talks - 5 minutes
 
-* Your talk [@your_name](http://twitter.com/your_name)
-* Your talk [@your_name](http://twitter.com/your_name)
-* Your talk [@your_name](http://twitter.com/your_name)
+* Space for just one this week... [@your_name](http://twitter.com/your_name)
