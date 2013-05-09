@@ -9,3 +9,4 @@
 ## Lightning Talks - 5 minutes
 
 * [API Canon](https://github.com/cwalsh/api_canon) - Because API documentation should show you, not tell you [@c_walsh](https://twitter.com/c_walsh)
+* InstallFest Review, 17 new Rails Developers introduced in Sydney [@lindsaar](https://twitter.com/lindsaar)
