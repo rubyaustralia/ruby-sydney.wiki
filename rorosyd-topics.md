@@ -3,7 +3,7 @@
 ## Presentations - 15 minutes
 
 * Eliminating trivial inconveniences building Discourse - Sam Saffron [@samsaffron](https://twitter.com/samsaffron)
-* expect(RSpec::3).to eq "**Coming Soon**" [@JonRowe](http://twitter.com/JonRowe)
+* expect(RSpec::3).to be_coming_soon [@JonRowe](http://twitter.com/JonRowe)
 * Dear Backbone, letters from a Rails dev [@lgarvey](https://twitter.com/lgarvey)
 
 ## Lightning Talks - 5 minutes
