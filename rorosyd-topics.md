@@ -3,7 +3,7 @@
 ## Presentations - 15 minutes
 
 * Making Better Recommendations with Ruby - Weiming Chen [@MingStar](https://twitter.com/MingStar)
-* Your topic here - Your name here [@twitterhandle](https://twitter.com/twitterhandle)
+* Rails Data Recovery (The Violent Way) - Trung Lê [@joneslee85](https://twitter.com/joneslee85)
 * Your topic here - Your name here [@twitterhandle](https://twitter.com/twitterhandle)
 
 ## Lightning Talks - 5 minutes
