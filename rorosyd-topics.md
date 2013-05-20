@@ -2,7 +2,7 @@
 
 ## Presentations - 15 minutes
 
-* Your topic here - Your name here [@twitterhandle](https://twitter.com/twitterhandle)
+* Making Better Recommendations with Ruby - Weiming Chen [@MingStar](https://twitter.com/MingStar)
 * Your topic here - Your name here [@twitterhandle](https://twitter.com/twitterhandle)
 * Your topic here - Your name here [@twitterhandle](https://twitter.com/twitterhandle)
 
