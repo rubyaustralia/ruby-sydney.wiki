@@ -1,3 +1,50 @@
+## Ruby Dojo Hacknight @ Ninefold
+
+We're heading back to the dojo and we're going to work on our mad skillz. Bring yourself, bring a laptop with ruby installed an we're going to hack through some coding kata. Beginners through to advanced are welcome, we're planning on pairing for great ruby justice.
+
+*Tuesday 28th May 2013, 6pm til 10:30ish*
+
+**Ninefold**
+_Level 15, Allianz Building_   
+_2 Market St, Sydney 2000_   
+**(Entry on Kent St)**
+[Map](http://goo.gl/maps/500TE)
+
+Call Andrew on 0423 729 698 to be let in.
+
+RSVP below, there is room for 20 people, add yourself to the waiting list if it fills up.
+If you pull out please add the first name on the waiting list to the list and let them know.
+
+Drinks & pizza generously sponsored by [Ninefold](http://ninefold.com). Thanks guys!
+
+###Names
+
+1. Andrew Harvey ([@mootpointer](http://twitter.com/mootpointer))
+2. 
+3. 
+4. 
+5. 
+6. 
+7. 
+8. 
+9. 
+10. 
+11. 
+12. 
+13. 
+14. 
+15. 
+16. 
+17. 
+18. 
+19. 
+20. 
+
+###Wait List
+1. 
+2. 
+3. 
+
 ## Do-Gooder and Freestyle Hacknight @ The Institute for Sustainable Futures
 
 Bring along a project from, or for, a charity or work on an open source project. Failing that, just bring something you're excited to hack on or come willing to help someone with *their* project.
