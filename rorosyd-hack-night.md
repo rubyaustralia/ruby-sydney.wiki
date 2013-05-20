@@ -22,7 +22,7 @@ Drinks & pizza generously sponsored by [Ninefold](http://ninefold.com). Thanks g
 1. Andrew Harvey ([@mootpointer](http://twitter.com/mootpointer))
 2. Jon Rowe ([@JonRowe](http://twitter.com/JonRowe))
 3. Rob Howard ([@damncabbage](http://twitter.com/damncabbage))
-4. 
+4. Trung Lê ([@joneslee85](http://twitter.com/joneslee85))
 5. 
 6. 
 7. 
