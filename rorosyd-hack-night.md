@@ -24,7 +24,7 @@ Drinks & pizza generously sponsored by [Ninefold](http://ninefold.com). Thanks g
 3. Rob Howard ([@damncabbage](http://twitter.com/damncabbage))
 4. Trung Lê ([@joneslee85](http://twitter.com/joneslee85))
 5. James Sadler ([@freshtonic](http://twitter.com/freshtonic))
-6. 
+6. Nikolay Nemshilov ([@nemshilov](http://twitter.com/nemshilov))
 7. 
 8. 
 9. 
