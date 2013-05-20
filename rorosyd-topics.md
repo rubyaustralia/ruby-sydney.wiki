@@ -4,7 +4,7 @@
 
 * Making Better Recommendations with Ruby - Weiming Chen [@MingStar](https://twitter.com/MingStar)
 * Rails Data Recovery (The Violent Way) - Trung Lê [@joneslee85](https://twitter.com/joneslee85)
-* Your topic here - Your name here [@twitterhandle](https://twitter.com/twitterhandle)
+* Ajax tables, the easy way - Nikolay Nemshilov [@nemshilov](https://twitter.com/nemshilov)
 
 ## Lightning Talks - 5 minutes
 
