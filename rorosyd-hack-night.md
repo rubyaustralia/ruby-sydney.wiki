@@ -26,7 +26,7 @@ Drinks & pizza generously sponsored by [Ninefold](http://ninefold.com). Thanks g
 5. James Sadler ([@freshtonic](http://twitter.com/freshtonic))
 6. Nikolay Nemshilov ([@nemshilov](http://twitter.com/nemshilov))
 7. Alex Tsirel ([@noma4i](http://twitter.com/noma4i))
-8. 
+8. Krzysztof Kotlarek ([@krzkot](http://twitter.com/krzkot))
 9. 
 10. 
 11. 
