@@ -2,7 +2,7 @@
 
 ## Presentations - 15 minutes
 
-* Making Better Recommendations with Ruby - Weiming Chen [@MingStar](https://twitter.com/MingStar)
+* Making better recommendations with Ruby - Weiming Chen [@MingStar](https://twitter.com/MingStar)
 * Rails Data Recovery (The Violent Way) - Trung Lê [@joneslee85](https://twitter.com/joneslee85)
 * Ajax tables in Rails, the osom way - Nikolay Nemshilov [@nemshilov](https://twitter.com/nemshilov)
 
