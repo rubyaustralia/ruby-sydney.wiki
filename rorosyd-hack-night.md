@@ -30,8 +30,8 @@ Drinks & pizza generously sponsored by [Ninefold](http://ninefold.com). Thanks g
 9. Daryl Manning ([@awws](http://twitter.com/awws))
 10. Keith Broughton ([@keithbro](http://twitter.com/keithbro))
 11. Mark Ratjens ([@MarkRatjens](http://twitter.com/MarkRatjens))
-12. Will Raxworthy ([@willrax](https://twitter.com/willrax))
-13. Christopher Chow ([@Soliah](https://twitter.com/Soliah))
+12. Christopher Chow ([@Soliah](https://twitter.com/Soliah))
+13. 
 14. 
 15. 
 16. 
