@@ -12,7 +12,7 @@ _2 Market St, Sydney 2000_
 
 Call Andrew on 0423 729 698 to be let in.
 
-RSVP below, there is room for 20 people, add yourself to the waiting list if it fills up.
+To register, [edit this page](https://github.com/rails-oceania/roro/wiki/rorosyd-hack-night/_edit) and add yourself to the RSVP list below, there is room for 20 people, add yourself to the waiting list if it fills up.
 If you pull out please add the first name on the waiting list to the list and let them know.
 
 Drinks & pizza generously sponsored by [Ninefold](http://ninefold.com). Thanks guys!
