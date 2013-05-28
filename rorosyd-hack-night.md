@@ -24,7 +24,7 @@ Drinks & pizza generously sponsored by [Ninefold](http://ninefold.com). Thanks g
 3. Trung Lê ([@joneslee85](http://twitter.com/joneslee85))
 4. James Sadler ([@freshtonic](http://twitter.com/freshtonic))
 5. Nikolay Nemshilov ([@nemshilov](http://twitter.com/nemshilov))
-6. Alex Tsirel ([@noma4i](http://twitter.com/noma4i))
+6. 
 7. Krzysztof Kotlarek ([@krzkot](http://twitter.com/krzkot))
 8. Daryl Manning ([@awws](http://twitter.com/awws))
 9. Keith Broughton ([@keithbro](http://twitter.com/keithbro))
