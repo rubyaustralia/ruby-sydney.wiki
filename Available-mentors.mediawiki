@@ -42,4 +42,6 @@ If you're open to being a mentor, add your name below. Just to make it a bit mor
 | [http://github.com/chelsea Chelsea Robb] || Sydney || Evenings, weekends || Yes || &nbsp; || &nbsp; || Ruby, Rails, JavaScript || &nbsp; || Via [https://twitter.com/chelsearobb twitter] or at chelsea.robb@gmail.com
 |-
 | [http://www.mariovisic.com Mario Visic] || Melbourne || Evenings || Yes || &nbsp; || &nbsp; || Ruby, Rails, JavaScript, HTML, CSS || &nbsp; || Via [https://twitter.com/mariovisic twitter] or at mario@mariovisic.com
+|-
+| [http://keithpitty.com Keith Pitty] || NSW Central Coast (remote is fine) || Evenings || Yes || Yes || &nbsp; || Ruby, Rails, Sinatra, SQL, Git, Agile, Testing || &nbsp; || Via [https://twitter.com/keithpitty twitter] or at keith@keithpitty.com
 |}
