@@ -10,8 +10,8 @@ If you'd like to give a lightning talk, please volunteer your name beside the su
 * Blocks, Procs, Lambdas - practical examples for newbies
 * Setting up a test environment Rspec/Guard/Spork etc...
 * Tools used when developing, like pow, pry, better-errors etc...
-* Mocking and Stubbing in RSpec
+* Mocking and Stubbing in RSpec - @pat
 * Debugging with Pry, or other tools
-* Rbenv vs RVM vs chruby vs whatevere
+* Rbenv vs RVM vs chruby vs whatever
 * Single page app rails with emberjs
 * Multi-part forms, least painful way
