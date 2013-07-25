@@ -1,5 +1,3 @@
-## Melbourne Ruby Hack Nights @ Inspire9
-
 Ruby hack nights are held from 6:30 pm on the second Tuesday of each month at [Inspire9](http://inspire9.com/).
 
 Level 1  
