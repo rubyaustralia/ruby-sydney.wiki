@@ -6,6 +6,11 @@ Please add to the list of talks below with talks you'd like to hear
 If you'd like to give a lightning talk, please volunteer your name beside the subject or hit up Jeremy on twitter [@j10io](http://twitter.com/j10io)
 
 ## Lightning talks
-* New Rails 4 features: Strong Params, Turbolinks, etc...
-* Setting up a test environment Rspec/Guard/Spork etc...
 * I've written the 15-minute blog, what next?
+* Blocks, Procs, Lambdas - practical examples for newbies
+* Setting up a test environment Rspec/Guard/Spork etc...
+* Mocking and Stubbing in RSpec
+* Debugging with Pry, or other tools
+* Rbenv vs RVM vs chruby vs whatevere
+* Single page app rails with emberjs
+* Multi-part forms, least painful way
