@@ -1,6 +1,7 @@
 * **[[confirmed topics for rorosyd|rorosyd topics]]**
 * **[[rorosyd Hack Night info|rorosyd hack night]]**
 * **[[Melbourne-Ruby-Hack-Nights]]**
+* **[[Melbourne-Ruby-for-Newbies-night]]**
 * **[[Melbourne-Games-Night]]**
 * [[Rails buglist|bug list]]
 * [[Get a Mentor / Be a Mentor|mentoring]] ([[Available Mentors]])
