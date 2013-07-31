@@ -24,8 +24,8 @@ Drinks & pizza generously sponsored by [Ninefold](http://ninefold.com). Thanks g
 1. Andrew Harvey ([@mootpointer](http://twitter.com/mootpointer))
 2. Nikolay Nemshilov ([@nemshilov](http://twitter.com/nemshilov))
 3. Trung Lê ([@joneslee85](http://twitter.com/joneslee85))
-4. 
-5. 
+4. Brenton Fletcher ([@bloopletech](http://twitter.com/bloopletech))
+5. Shamim Jahandideh ([@shamim_j](http://twitter.com/shamim_j))
 6. 
 7. 
 8. 
