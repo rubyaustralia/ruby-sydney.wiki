@@ -30,7 +30,7 @@ Drinks & pizza generously sponsored by [Ninefold](http://ninefold.com). Thanks g
 7. Rob Howard ([@damncabbage](https://twitter.com/damncabbage))
 8. Jon Rowe ([@JonRowe](https://twitter.com/JonRowe))
 9. Tim McEwan ([@tjmcewan](http://twitter.com/tjmcewan))
-10. 
+10. Lucy Bain ([@lucykbain](http://twitter.com/lucykbain))
 11. 
 12. 
 13. 
