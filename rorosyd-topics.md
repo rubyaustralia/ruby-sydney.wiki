@@ -1,12 +1,11 @@
-## Tuesday, 9 July 2013 from 6:30 (for 7pm) at the Shelbourne Hotel (Altitude bar)
+## Tuesday, 13 August 2013 from 6:30 (for 7pm) @ [Trinity Bar](http://maps.google.com.au/maps/place?cid=12629933912907935072)
 
-200 Sussex St
-Sydney, NSW 2000
+## Presentations - 15 minutes
 
-Because we're expecting a much larger audience than usual, please [please register](http://rorosydjuly13.eventbrite.com) if you'll be attending.
+* Your topic here - Your name here [@twitterhandle](https://twitter.com/twitterhandle)
+* Your topic here - Your name here [@twitterhandle](https://twitter.com/twitterhandle)
 
-## Presentations
+## Lightning Talks - 5 minutes
 
-* Yehuda Katz (@wycats)
-* Through the Looking-Glass, and What Toby Found There — The Adventures of a Ruby Developer in Opsland — Toby Hede [@tobyhede](https://twitter.com/tobyhede)
-* Rails 4.0 — the new shiny things — Steve Ringo [@stevenringo](https://twitter.com/stevenringo)
+* Your topic here - Your name here [@twitterhandle](https://twitter.com/twitterhandle)
+* Your topic here - Your name here [@twitterhandle](https://twitter.com/twitterhandle)
