@@ -26,7 +26,7 @@ Drinks & pizza generously sponsored by [Ninefold](http://ninefold.com). Thanks g
 3. Trung Lê ([@joneslee85](http://twitter.com/joneslee85))
 4. Brenton Fletcher ([@bloopletech](http://twitter.com/bloopletech))
 5. Shamim Jahandideh ([@shamim_j](http://twitter.com/shamim_j))
-6. 
+6. Lachlan Sylvester ([@lrsylvester](http://twitter.com/lrsylvester))
 7. 
 8. 
 9. 
