@@ -5,7 +5,7 @@ Please add to the list of talks below with talks you'd like to hear
 ### Seasoned Professionals
 If you'd like to give a lightning talk, please volunteer your name beside the subject or hit up Jeremy on twitter [@j10io](http://twitter.com/j10io)
 
-## Lightning talks
+## Lightning talks (5 minutes)
 * Better Errors - @charliesome
 * Mocking and Stubbing in RSpec - @pat
 * I've written the 15-minute blog, what next? - @lgarvey (flying in from Sydney)
