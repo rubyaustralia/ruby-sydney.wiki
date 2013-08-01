@@ -8,4 +8,4 @@
 ## Lightning Talks - 5 minutes
 
 * 100+ New Railers - Mikel Lindsaar [@lindsaar](https://twitter.com/lindsaar)
-* Your topic here - Your name here [@twitterhandle](https://twitter.com/twitterhandle)
+* Ruby 2.0 All The Things - Sasha Gerrand [@sgerrand](https://twitter.com/sgerrand)
