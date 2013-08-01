@@ -7,5 +7,5 @@
 
 ## Lightning Talks - 5 minutes
 
-* Your topic here - Your name here [@twitterhandle](https://twitter.com/twitterhandle)
+* 100+ New Railers - Mikel Lindsaar [@lindsaar](https://twitter.com/lindsaar)
 * Your topic here - Your name here [@twitterhandle](https://twitter.com/twitterhandle)
