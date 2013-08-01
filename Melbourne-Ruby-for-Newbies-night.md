@@ -17,3 +17,5 @@ If you'd like to give a lightning talk, please volunteer your name beside the su
 * Rbenv vs RVM vs chruby vs whatever
 * Single page app rails with emberjs
 * Multi-part forms, least painful way
+* Complex querying with aggregations (sum, count, min, max, etc)
+* Layout for newbies
