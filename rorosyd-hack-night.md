@@ -32,7 +32,7 @@ Drinks & pizza generously sponsored by [Ninefold](http://ninefold.com). Thanks g
 9. Tim McEwan ([@tjmcewan](http://twitter.com/tjmcewan))
 10. Lucy Bain ([@lucykbain](http://twitter.com/lucykbain))
 11. David Parry ([@suranyami](http://twitter.com/suranyami))
-12. 
+12. Gregory McIntyre ([@gregmcintyre](http://twitter.com/gregmcintyre))
 13. 
 14. 
 15. 
