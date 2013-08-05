@@ -2,7 +2,7 @@
 
 ## Presentations - 15 minutes
 
-* Your topic here - Your name here [@twitterhandle](https://twitter.com/twitterhandle)
+* The Three Little Piggies Refactoring - Nikolay Nemshilov [@nemshilov](https://twitter.com/nemshilov)
 * Your topic here - Your name here [@twitterhandle](https://twitter.com/twitterhandle)
 
 ## Lightning Talks - 5 minutes
