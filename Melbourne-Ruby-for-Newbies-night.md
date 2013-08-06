@@ -11,7 +11,7 @@ If you'd like to give a lightning talk, please volunteer your name beside the su
 * I've written the 15-minute blog, what next? - @lgarvey (flying in from Sydney)
 * Security 101 - @quamen
 * developer productivity - @chendo
-* querying with active record - Daniel Heath 
+* querying with active record - @danielrheath 
 * Blocks, Procs, Lambdas - practical examples for newbies
 * Setting up a test environment Rspec/Guard/Spork etc...
 * Tools used when developing, like pow, pry, better-errors etc...
