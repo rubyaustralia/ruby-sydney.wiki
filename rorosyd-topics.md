@@ -9,4 +9,4 @@
 
 * 100+ New Railers - Mikel Lindsaar [@lindsaar](https://twitter.com/lindsaar)
 * Ruby 2.0 All The Things - Sasha Gerrand [@sgerrand](https://twitter.com/sgerrand)
-* Newbies, lend us your ears (how to land that first Rails gig) - Matt Allen [@mattallen](https://twitter.com/mattallen)
+* Newbies, lend us your ears (how to land your first Rails gig) - Matt Allen [@mattallen](https://twitter.com/mattallen)
