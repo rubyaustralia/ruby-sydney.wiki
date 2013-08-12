@@ -1,4 +1,53 @@
-## Open Source @ Ninefold
+## Hack Night @ Ninefold
+
+This event is open to both experienced and newer developers.
+
+*Thursday 22nd August 2013, 6pm til 10:30ish*
+
+**Ninefold**
+_Level 15, Allianz Building_   
+_2 Market St, Sydney 2000_   
+**(Entry on Kent St)**
+[Map](http://goo.gl/maps/500TE)
+
+Call Andrew on 0423 729 698 to be let in.
+
+To register, [edit this page](https://github.com/rails-oceania/roro/wiki/rorosyd-hack-night/_edit) and add yourself to the RSVP list below, there is room for 20 people, add yourself to the waiting list if it fills up.
+If you pull out please add the first name on the waiting list to the list and let them know.
+
+Drinks & pizza generously sponsored by [Ninefold](http://ninefold.com). Thanks guys!
+
+###Names
+
+1. Andrew Harvey ([@mootpointer](http://twitter.com/mootpointer))
+2. 
+3. 
+4. 
+5. 
+6. 
+7. 
+8. 
+9. 
+10. 
+11. 
+12. 
+13. 
+14. 
+15. 
+16. 
+17. 
+18. 
+19. 
+20. 
+
+###Wait List
+1. 
+2. 
+3. 
+
+
+
+## Open Source Hack Night @ Ninefold
 
 We're going to be hacking open source this month. The idea is that we'll work from issues from [Code Triage](http://codetriage.com/) or specific projects that you'd like to work on. This is a great chance to make your first open source commit, or to get back into committing to open source.
 
