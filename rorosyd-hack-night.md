@@ -22,7 +22,7 @@ Drinks & pizza generously sponsored by [Ninefold](http://ninefold.com). Thanks g
 1. Andrew Harvey ([@mootpointer](http://twitter.com/mootpointer))
 2. Lei Yang ([@leiyangyou](http://twitter.com/leiyangyou))
 3. Trung Lê ([@joneslee85](http://twitter.com/joneslee85))
-4. 
+4. Daryl Manning ([@awws](http://twitter.com/awws))
 5. 
 6. 
 7. 
