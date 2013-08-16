@@ -24,7 +24,7 @@ Drinks & pizza generously sponsored by [Ninefold](http://ninefold.com). Thanks g
 3. Trung Lê ([@joneslee85](http://twitter.com/joneslee85))
 4. Daryl Manning ([@awws](http://twitter.com/awws))
 5. Rob Howard ([@damncabbage](https://twitter.com/damncabbage))
-6. 
+6. Alex Tsirel ([@noma4i](https://twitter.com/noma4i))
 7. 
 8. 
 9. 
