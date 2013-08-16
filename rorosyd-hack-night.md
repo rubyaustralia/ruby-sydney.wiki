@@ -26,7 +26,7 @@ Drinks & pizza generously sponsored by [Ninefold](http://ninefold.com). Thanks g
 5. Rob Howard ([@damncabbage](https://twitter.com/damncabbage))
 6. Alex Tsirel ([@noma4i](https://twitter.com/noma4i))
 7. Krzysztof Kotlarek([@krzkot](https://twitter.com/krzkot))
-8. 
+8. Wei Zeng ([@gzzengwei](https://twitter.com/gzzengwei))
 9. 
 10. 
 11. 
