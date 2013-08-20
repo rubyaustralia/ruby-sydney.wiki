@@ -13,7 +13,7 @@ _2 Market St, Sydney 2000_
 Call Andrew on 0423 729 698 to be let in.
 
 To register, [edit this page](https://github.com/rails-oceania/roro/wiki/rorosyd-hack-night/_edit) and add yourself to the RSVP list below, there is room for 20 people, add yourself to the waiting list if it fills up.
-If you pull out please add the first name on the waiting list to the list and let them know.
+If you pull out please add the first name on the waiting list to the list and let them know. There's also [a list at meetup.com](http://www.meetup.com/Ruby-On-Rails-Oceania-Sydney/events/134664772/), but so long as you're on one of these lists, you're fine :)
 
 Drinks & pizza generously sponsored by [Ninefold](http://ninefold.com). Thanks guys!
 
