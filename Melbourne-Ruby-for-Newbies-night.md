@@ -17,7 +17,7 @@ If you'd like to give a lightning talk, please volunteer your name beside the su
 * Tools used when developing, like pow, pry, better-errors etc...
 * Debugging with Pry, or other tools
 * Rbenv vs RVM vs chruby vs whatever
-* Single page app rails with emberjs
+* Single page app rails with emberjs - @mattdelves
 * Multi-part forms, least painful way
 * Complex querying with aggregations (sum, count, min, max, etc)
 * Layout for newbies
