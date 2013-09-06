@@ -2,7 +2,7 @@
 
 ## Presentations - 15 minutes.
 
-* Your Name [@tweets_as](https://twitter.com/twittername)
+* Reform - Form Objects For Rails, Finally. Nick Sutterer [@apotonick](https://twitter.com/apotonick)
 * Your Name [@tweets_as](https://twitter.com/twittername)
 
 ## Lightning Talks - 5 minutes.
