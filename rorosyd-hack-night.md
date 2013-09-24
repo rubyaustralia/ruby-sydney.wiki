@@ -2,7 +2,7 @@
 
 This event is open to both experienced and newer developers.
 
-*Thursday 22nd August 2013, 6pm til 10:30ish*
+*Thursday 26nd Sep 2013, 6pm til 10:30ish*
 
 **Ninefold**
 _Level 15, Allianz Building_   
