@@ -12,6 +12,24 @@ _2 Market St, Sydney 2000_
 
 Call Andrew on 0423 729 698 to be let in.
 
+To register, sign up at [meetup.com](http://www.meetup.com/Ruby-On-Rails-Oceania-Sydney/events/134664772/).
+
+Drinks & pizza generously sponsored by [Ninefold](http://ninefold.com). Thanks guys!
+
+## Hack Night @ Ninefold
+
+This event is open to both experienced and newer developers.
+
+*Thursday 26th September 2013, 6:30pm til 10:30ish*
+
+**Ninefold**
+_Level 15, Allianz Building_   
+_2 Market St, Sydney 2000_   
+**(Entry on Kent St)**
+[Map](http://goo.gl/maps/500TE)
+
+Call Andrew on 0423 729 698 to be let in.
+
 To register, [edit this page](https://github.com/rails-oceania/roro/wiki/rorosyd-hack-night/_edit) and add yourself to the RSVP list below, there is room for 20 people, add yourself to the waiting list if it fills up.
 If you pull out please add the first name on the waiting list to the list and let them know. There's also [a list at meetup.com](http://www.meetup.com/Ruby-On-Rails-Oceania-Sydney/events/134664772/), but so long as you're on one of these lists, you're fine :)
 
