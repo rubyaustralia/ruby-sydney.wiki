@@ -12,7 +12,7 @@ _2 Market St, Sydney 2000_
 
 Call Andrew on 0423 729 698 to be let in.
 
-To register, sign up at [meetup.com](http://www.meetup.com/Ruby-On-Rails-Oceania-Sydney/events/134664772/).
+To register, sign up at [meetup.com](http://www.meetup.com/Ruby-On-Rails-Oceania-Sydney/events/141861472/).
 
 Drinks & pizza generously sponsored by [Ninefold](http://ninefold.com). Thanks guys!
 
