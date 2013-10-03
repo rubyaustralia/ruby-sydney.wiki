@@ -2,7 +2,7 @@
 
 ## Presentations - 15 minutes.
 
-* Your Name [@tweets_as](https://twitter.com/twittername)
+* Carl Woodward [@cjwoodward](https://twitter.com/cjwoodward) - Stop! Ember Time!
 
 ## Lightning Talks - 5 minutes.
 
