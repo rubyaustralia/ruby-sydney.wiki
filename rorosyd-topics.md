@@ -3,7 +3,7 @@
 ## Presentations - 15 minutes.
 
 * Carl Woodward [@cjwoodward](https://twitter.com/cjwoodward) - Stop! Ember Time!
-* Nikolay Nemshilov [@nemshilov](https://twitter.com/nemshilov) - UnderOS: 15 minutes of pure awesomeness and an attempt to the world domination.
+* Nikolay Nemshilov [@nemshilov](https://twitter.com/nemshilov) - UnderOS: the new way to make mobile apps with ruby.
 
 ## Lightning Talks - 5 minutes.
 
