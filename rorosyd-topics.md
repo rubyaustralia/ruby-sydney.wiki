@@ -8,3 +8,4 @@
 ## Lightning Talks - 5 minutes.
 
 * You should totally boxen - Andrew Harvey [@mootpointer](https://twitter.com/mootpointer)
+* RSpec... You're doing it wrong - Jon Rowe [@jonrowe](https://twitter.com/JonRowe)
