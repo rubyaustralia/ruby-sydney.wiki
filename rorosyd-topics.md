@@ -4,6 +4,7 @@
 
 * Carl Woodward [@cjwoodward](https://twitter.com/cjwoodward) - Stop! Ember Time!
 * Nikolay Nemshilov [@nemshilov](https://twitter.com/nemshilov) - UnderOS: the new way to make mobile apps with ruby.
+* Andrew Grimm [@andrewjgrimm](https://twitter.com/andrewjgrimm) - Curing AIDS, with programming
 
 ## Lightning Talks - 5 minutes.
 
