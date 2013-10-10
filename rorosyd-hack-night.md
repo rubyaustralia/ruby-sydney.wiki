@@ -47,7 +47,7 @@ Drinks & pizza generously sponsored by [Ninefold](http://ninefold.com). Thanks g
 8. Wei Zeng ([@gzzengwei](https://twitter.com/gzzengwei))
 9. Nikolay Nemshilov ([@nemshilov](https://twitter.com/nemshilov))
 10. Hal Henke ([@not_on_twitter - for_reals](https://twitter.com/))
-11. 
+11. Jimmy Zhang ([@mengqingz](https://twitter.com/mengqingz))
 12. 
 13. 
 14. 
