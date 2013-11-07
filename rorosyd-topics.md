@@ -3,7 +3,7 @@
 ## Presentations - 15 minutes.
 
 * Your Name [@tweets_as](https://twitter.com/tweets_as) - Title
-* Your Name [@tweets_as](https://twitter.com/tweets_as) - Title
+* Nicholas Jefferson - A new Ruby web framework
 
 ## Lightning Talks - 5 minutes.
 
