@@ -8,5 +8,6 @@
 
 ## Lightning Talks - 5 minutes.
 
-* Your Name [@tweets_as](https://twitter.com/tweets_as) - Title
 * Matthew Delves [@mattdelves](https://twitter.com/mattdelves) - ActionController::Live
+
+Thanks everyone for volunteering. I think we have enough to keep us entertained for the night. If anyone else wants to give a talk, could you do it in December? Or perhaps standby in case a speaker can't make it?
