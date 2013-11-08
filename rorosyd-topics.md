@@ -2,7 +2,7 @@
 
 ## Presentations - 15 minutes.
 
-* Your Name [@tweets_as](https://twitter.com/tweets_as) - Title
+* Rob Howard [@damncabbage](https://twitter.com/damncabbage) - *How do I change my code without breaking everything? (Basic Refactoring)*
 * Nicholas Jefferson - A new Ruby web framework
 
 ## Lightning Talks - 5 minutes.
