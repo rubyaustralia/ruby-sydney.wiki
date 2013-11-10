@@ -9,10 +9,10 @@
 ## Lightning Talks - 5 minutes.
 
 * Matthew Delves [@mattdelves](https://twitter.com/mattdelves) - ActionController::Live
+* Shamim Jahandideh [@shamim_j](https://twitter.com/shamim_j) - Demo your tests
 
 ## Standby
 
 * Sebastian Porto [@sebasporto](https://twitter.com/sebasporto) - Safe testing with Bogus
-* Shamim Jahandideh [@shamim_j](https://twitter.com/shamim_j) - Demo your tests
 
 Thanks everyone for volunteering. I think we have enough to keep us entertained for the night. If anyone else wants to give a talk, could you do it in December? Or perhaps standby in case a speaker can't make it?
