@@ -2,7 +2,6 @@
 
 ## Presentations - 15 minutes.
 
-* Rob Howard [@damncabbage](https://twitter.com/damncabbage) - *How do I change my code without breaking everything? (Basic Refactoring)*
 * Nicholas Jefferson - A new Ruby web framework
 * Keith Pitty [@keithpitty](https://twitter.com/keithpitty) - *Better OO Design for Rails*
 
