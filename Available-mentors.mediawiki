@@ -42,5 +42,5 @@ If you're open to being a mentor, add your name below. Just to make it a bit mor
 | [http://bottledup.net Leonard Garvey] || Sydney (remote is fine) || Evenings some Fridays || Yes || Yes || &nbsp; || Ruby, Rails, Sinatra, SQL, Git, Agile, Testing, Startups, JS, CSS || &nbsp; || Via [https://twitter.com/lgarvey twitter]
 
 |-
-| [http://sentia.com.au Michael Cindric] || Sydney (remote is fine) || Evenings some Fridays || Yes || Yes || &nbsp; || Ruby, Rails, SQL, Git, Agile, Testing, Startups, JS, CSS, iOS || &nbsp; || Via [https://twitter.com/michaelcindric twitter or email (michael.cindric at sentia dot com dot au)]
+| [http://sentia.com.au Michael Cindric] || Sydney (remote is fine) || Evenings some Fridays || Yes || Yes || &nbsp; || Ruby, Rails, SQL, Git, Agile, Testing, Startups, JS, CSS, iOS || &nbsp; || Via [https://twitter.com/michaelcindric twitter] or email (michael.cindric at sentia dot com dot au)
 |}
