@@ -23,7 +23,7 @@ If you're open to being a mentor, add your name below. Just to make it a bit mor
 |- 
 | [http://taylorluk.com Taylor Luk] || &nbsp; || &nbsp; || Yes || Yes || &nbsp; || Ruby, Javascript, HTML, UI/UX, Architecture, Startup || &nbsp; || Via [http://twitter.com/taylor_luk twitter] or email (me at taylorluk.com)
 |-
-| [http://vertis.io Luke Chadwick] || Melbourne || &nbsp; || Yes || Yes || &nbsp; || Ruby, Rails, MongoDB, Git, Architecture, BDD and TDD, Agile, DevOps || &nbsp; || Via [http://twitter.com/vertis twitter] or email (me@vertis.io)
+| [http://vertis.io Luke Chadwick] || Melbourne || &nbsp; || Yes || Yes || &nbsp; || Ruby, Rails, MongoDB, Git, Architecture, BDD and TDD, Agile, DevOps || &nbsp; || Via [http://twitter.com/vertis twitter] or email (me@vertis.io). I mostly meet and mentor on the weekends (but email questions are fine too).
 |-
 | [http://fredwu.me Fred Wu] || Melbourne || &nbsp; || Yes || Yes || &nbsp; || Ruby, Rails, PHP, CSS, HTML, JavaScript, UX, UI, IA || &nbsp; || Via [http://twitter.com/fredwu twitter] or email (ifredwu at gmail.com)
 |-
