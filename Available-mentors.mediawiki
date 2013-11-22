@@ -13,8 +13,6 @@ If you're open to being a mentor, add your name below. Just to make it a bit mor
 |- 
 | [http://pythonic.com.au/ Nicholas Jefferson] || &nbsp; || &nbsp; || &nbsp; || Yes || Yes || PostgreSQL, Ruby || * || Via email (nicholas at my domain dot com dot au).
 |- 
-| [http://avantbard.com Gabe Hollombe] || &nbsp; || &nbsp; || Yes || Yes || &nbsp; || CSS, HTML, JavaScript, Ruby, etc || &nbsp; || Via [http://twitter.com/gabehollombe twitter] or email (gabe at my domain dot com).
-|- 
 | [http://chrisdarroch.com Chris Darroch] || Gdansk, Poland (normally Sydney) || Sporadic, via email || Yes || Yes || &nbsp; || Design (UI, IA), CSS, HTML, JavaScript, Git || &nbsp; || Via [http://twitter.com/chrisdarroch twitter] or email (me at my domain dot com).
 |- 
 | [http://dynamicclarity.com Steven Ringo] || &nbsp; || &nbsp; || Yes || Yes || &nbsp; || HTML, CSS, Ruby, Rails, Git, SQL, architectures || They call me mentoringo || Via [http://twitter.com/stevenringo twitter] or email (steven at dynamicclarity.com)]
