@@ -9,8 +9,6 @@ If you're open to being a mentor, add your name below. Just to make it a bit mor
 |- 
 | [http://ivanvanderbyl.github.com Ivan Vanderbyl] || Melbourne || Available sometimes || Yes || Yes || &nbsp; || Ruby, Rails, Ember.js, Testing, Interaction Design || &nbsp; || Via [http://twitter.com/ivanvanderbyl Twitter].
 |- 
-| [http://rhnh.net Xavier Shay] || &nbsp; || &nbsp; || Yes || Yes || &nbsp; || &nbsp; || &nbsp; || Via [http://twitter.com/xshay twitter] or email (xavier at my domain dot net).
-|- 
 | [http://pythonic.com.au/ Nicholas Jefferson] || &nbsp; || &nbsp; || &nbsp; || Yes || Yes || PostgreSQL, Ruby || * || Via email (nicholas at my domain dot com dot au).
 |- 
 | [http://chrisdarroch.com Chris Darroch] || Gdansk, Poland (normally Sydney) || Sporadic, via email || Yes || Yes || &nbsp; || Design (UI, IA), CSS, HTML, JavaScript, Git || &nbsp; || Via [http://twitter.com/chrisdarroch twitter] or email (me at my domain dot com).
