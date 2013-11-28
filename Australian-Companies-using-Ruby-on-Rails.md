@@ -12,6 +12,7 @@
 * trikeapps
 
 ##Sydney
-* ninefold
+* Ninefold
 * FrontFoot
 * [Kinesis](http://kinesis.org)
+* [Bulletproof](http://bulletproof.net.au)
