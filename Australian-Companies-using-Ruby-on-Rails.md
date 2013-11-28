@@ -8,8 +8,8 @@
 * Locomote
 * [Lonely Planet](http://www.lonelyplanet.com/) | [LP Tech Blog](http://hackpackers.lonelyplanet.com), 9 Rails developers in Melb, other teams in London + Franklin, TN
 * [Project Project](http://projectproject.com.au), 6 Rails developers
-* RealEstate
-* Redbubble
+* [RealEstate](http://realestate.com.au)
+* [Redbubble](http://redbubble.com)
 * Trikeapps
 * [ZenDesk](http://www.zendesk.com)
 
