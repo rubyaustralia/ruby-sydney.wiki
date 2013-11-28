@@ -41,13 +41,13 @@
 * [Kwela Solutions](http://www.kwelasolutions.com/)
 * [Ninefold](http://ninefold.com/)
 * [MoZo](http://www.mozo.com.au)
-* [OneBigSwitch]
+* [OneBigSwitch](http://www.onebigswitch.com.au)
 * [RateCity.com.au](http://ratecity.com.au)
 * [TuShare](http://www.tushare.com)
-* [MarketBoomer]
+* [MarketBoomer](http://www.marketboomer.com.au)
 * [Brand New Media](http://www.brandnewmedia.com.au)
-* [Fairfax]
+* [Fairfax](http://www.fairfaxmedia.com.au)
 * [OneShift]
-* [Search Academy]
-* [YourTutor]
+* [Search Academy](http://www.searchacademy.com.au)
+* [YourTutor](yourtutor.com.au)
 * [JobReady]
