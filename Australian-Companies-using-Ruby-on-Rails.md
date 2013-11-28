@@ -31,6 +31,7 @@
 * [Redbubble](http://redbubble.com)
 * [Trikeapps](http://trikeapps.com/)
 * [Zendesk](http://www.zendesk.com)
+* [Hooroo](https://hooroo.com/), Owned by Qantas
 
 ## Sydney
 * [AnyPrice.com.au](http://anyprice.com.au)
