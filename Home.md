@@ -3,6 +3,7 @@
 * **[[Melbourne-Ruby-Hack-Nights]]**
 * **[[Melbourne-Ruby-for-Newbies-night]]**
 * **[[Melbourne-Games-Night]]**
+* **[[Aussie companies using Ruby on Rails|Australian-Companies-using-Ruby-on-Rails]]**
 * [[Rails buglist|bug list]]
 * [[Get a Mentor / Be a Mentor|mentoring]] ([[Available Mentors]])
 * [[tips for giving a talk]]
