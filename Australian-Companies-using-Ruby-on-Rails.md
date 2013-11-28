@@ -1,19 +1,20 @@
 ## Melbourne:
-* cogent
-* dius
-* envato
-* excite
-* flippa
-* locomote
-* lonely planet
+* Cogent
+* Dius
+* Envato
+* Excite
+* Flippa
+* [Inspire9](http://development.inspire9.com)
+* Locomote
+* Lonely Planet
 * [Project Project](http://projectproject.com.au), 6 Rails developers
-* realestate
-* redbubble
-* trikeapps
+* RealEstate
+* Redbubble
+* Trikeapps
 
 ##Sydney
-* Ninefold
+* [Bulletproof](http://bulletproof.net.au)
 * [FrontFoot](http://frontfoot.com.au)
 * [Kinesis](http://kinesis.org), 3 Rails developers
-* [Bulletproof](http://bulletproof.net.au)
+* Ninefold
 * [TuShare](http://www.tushare.com)
