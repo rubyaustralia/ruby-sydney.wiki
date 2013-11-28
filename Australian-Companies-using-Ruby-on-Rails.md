@@ -1,3 +1,14 @@
+## Adelaide
+* [Adelaide University](http://www.adelaide.edu.au), a few rails developers
+* [App Majik](http://appmajik.com)
+* [Clintel](http://www.clintel.com.au)
+* [Connexion Systems](http://connexion.com.au), 2 or 3 rails developers
+* [eChannel Search](http://www.e-channel.com.au), a few rails developers
+* [Free Range Future](http://freerangefuture.com), a few rails developers
+* [Katalyst](http://katalyst.com.au)
+* [SeaLink](http://www.sealink.com.au), 5 Rails developers
+* [VinoMofo](https://vinomofo.com)
+
 ## Canberra
 * [Australian Medical Council](http://www.amc.org.au), 5 Rails developers
 * [OPUS Group](http://www.opusgroup.com.au/), 3 Rails developers
