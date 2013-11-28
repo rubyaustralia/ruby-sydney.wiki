@@ -14,13 +14,14 @@
 * [OPUS Group](http://www.opusgroup.com.au/), 3 Rails developers
 
 ## Melbourne
+* [Allori](http://allori.com/), 3.4 Rails developers
 * [BlocksGlobal](http://www.blocksglobal.com)
 * [Cogent](http://www.cogent.co/)
 * [Dius](http://dius.com.au/)
 * [Envato](http://envato.com), "a lot" of Rails developers
 * Excite
 * [Flippa](https://flippa.com/)
-* [SitePoint](http://sitepoint.com/)
+* [Hooroo](https://hooroo.com/), Owned by Qantas
 * [Inspire9](http://development.inspire9.com)
 * [Locomote](http://www.locomote.com.au/)
 * [Lonely Planet](http://www.lonelyplanet.com/) | [LP Tech Blog](http://hackpackers.lonelyplanet.com), 9 Rails developers in Melb, other teams in London + Franklin, TN
@@ -29,9 +30,9 @@
 * [Project Project](http://projectproject.com.au), 6 Rails developers
 * [RealEstate](http://realestate.com.au)
 * [Redbubble](http://redbubble.com)
+* [SitePoint](http://sitepoint.com/)
 * [Trikeapps](http://trikeapps.com/)
 * [Zendesk](http://www.zendesk.com)
-* [Hooroo](https://hooroo.com/), Owned by Qantas
 
 ## Sydney
 * [AnyPrice.com.au](http://anyprice.com.au)
