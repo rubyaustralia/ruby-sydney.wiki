@@ -7,6 +7,7 @@
 * [Inspire9](http://development.inspire9.com)
 * Locomote
 * [Lonely Planet](http://www.lonelyplanet.com/) | [LP Tech Blog](http://hackpackers.lonelyplanet.com), 9 Rails developers in Melb, other teams in London + Franklin, TN
+* [MYOB](http://myob.com.au)
 * [Project Project](http://projectproject.com.au), 6 Rails developers
 * [RealEstate](http://realestate.com.au)
 * [Redbubble](http://redbubble.com)
