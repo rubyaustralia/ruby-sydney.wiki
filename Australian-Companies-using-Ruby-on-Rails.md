@@ -6,7 +6,7 @@
 * flippa
 * locomote
 * lonely planet
-* projectproject (5 rails developers - [projectproject.com.au](http://projectproject.com.au))
+* [Project Project](http://projectproject.com.au), 6 Rails developers
 * realestate
 * redbubble
 * trikeapps
