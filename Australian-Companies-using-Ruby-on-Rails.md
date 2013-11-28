@@ -18,5 +18,6 @@
 * [Bulletproof](http://bulletproof.net.au)
 * [FrontFoot](http://frontfoot.com.au)
 * [Kinesis](http://kinesis.org), 3 Rails developers
+* [Kwela Solutions](http://www.kwelasolutions.com/)
 * [Ninefold](http://ninefold.com/)
 * [TuShare](http://www.tushare.com)
