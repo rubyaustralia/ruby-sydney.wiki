@@ -40,5 +40,14 @@
 * [Kinesis](http://kinesis.org), 3 Rails developers
 * [Kwela Solutions](http://www.kwelasolutions.com/)
 * [Ninefold](http://ninefold.com/)
+* [MoZo](http://www.mozo.com.au)
+* [OneBigSwitch]
 * [RateCity.com.au](http://ratecity.com.au)
 * [TuShare](http://www.tushare.com)
+* [MarketBoomer]
+* [Brand New Media](http://www.brandnewmedia.com.au)
+* [Fairfax]
+* [OneShift]
+* [Search Academy]
+* [YourTutor]
+* [JobReady]
