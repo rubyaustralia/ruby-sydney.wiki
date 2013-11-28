@@ -1,3 +1,7 @@
+## Canberra
+* [Australian Medical Council](http://www.amc.org.au), 5 Rails developers
+* [OPUS Group](http://www.opusgroup.com.au/), 3 Rails developers
+
 ## Melbourne
 * [Cogent](http://www.cogent.co/)
 * [Dius](http://dius.com.au/)
