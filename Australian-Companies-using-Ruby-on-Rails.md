@@ -3,6 +3,7 @@
 * [OPUS Group](http://www.opusgroup.com.au/), 3 Rails developers
 
 ## Melbourne
+* [BlocksGlobal](http://www.blocksglobal.com)
 * [Cogent](http://www.cogent.co/)
 * [Dius](http://dius.com.au/)
 * [Envato](http://envato.com), "a lot" of Rails developers
