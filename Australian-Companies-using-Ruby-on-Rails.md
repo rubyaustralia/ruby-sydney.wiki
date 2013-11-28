@@ -1,22 +1,22 @@
 ## Melbourne
-* Cogent
-* Dius
+* [Cogent](http://www.cogent.co/)
+* [Dius](http://dius.com.au/)
 * [Envato](http://envato.com), "a lot" of Rails developers
 * Excite
-* Flippa
+* [Flippa](https://flippa.com/)
 * [Inspire9](http://development.inspire9.com)
-* Locomote
+* [Locomote](http://www.locomote.com.au/)
 * [Lonely Planet](http://www.lonelyplanet.com/) | [LP Tech Blog](http://hackpackers.lonelyplanet.com), 9 Rails developers in Melb, other teams in London + Franklin, TN
 * [MYOB](http://myob.com.au)
 * [Project Project](http://projectproject.com.au), 6 Rails developers
 * [RealEstate](http://realestate.com.au)
 * [Redbubble](http://redbubble.com)
-* Trikeapps
+* [Trikeapps](http://trikeapps.com/)
 * [ZenDesk](http://www.zendesk.com)
 
 ## Sydney
 * [Bulletproof](http://bulletproof.net.au)
 * [FrontFoot](http://frontfoot.com.au)
 * [Kinesis](http://kinesis.org), 3 Rails developers
-* Ninefold
+* [Ninefold](http://ninefold.com/)
 * [TuShare](http://www.tushare.com)
