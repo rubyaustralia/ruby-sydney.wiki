@@ -18,7 +18,7 @@
 * [BlocksGlobal](http://www.blocksglobal.com)
 * [Cogent](http://www.cogent.co/)
 * [Dius](http://dius.com.au/)
-* [Envato](http://envato.com), "a lot" of Rails developers
+* [Envato](http://envato.com), About 40ish Rails/other devs across 3 product teams
 * Excite
 * [Flippa](https://flippa.com/)
 * [Hooroo](https://hooroo.com/), Owned by Qantas
