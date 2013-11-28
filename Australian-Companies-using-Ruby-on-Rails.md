@@ -10,6 +10,7 @@
 * realestate
 * redbubble
 * trikeapps
+* [TuShare](http://www.tushare.com)
 
 ##Sydney
 * Ninefold
