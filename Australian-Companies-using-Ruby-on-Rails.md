@@ -29,7 +29,7 @@
 * [RealEstate](http://realestate.com.au)
 * [Redbubble](http://redbubble.com)
 * [Trikeapps](http://trikeapps.com/)
-* [ZenDesk](http://www.zendesk.com)
+* [Zendesk](http://www.zendesk.com)
 
 ## Sydney
 * [AnyPrice.com.au](http://anyprice.com.au)
