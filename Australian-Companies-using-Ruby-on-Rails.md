@@ -14,4 +14,4 @@
 ##Sydney
 * ninefold
 * FrontFoot
-* [kinesis](http://kinesis.org)
+* [Kinesis](http://kinesis.org)
