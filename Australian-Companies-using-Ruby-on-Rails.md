@@ -6,7 +6,7 @@
 * Flippa
 * [Inspire9](http://development.inspire9.com)
 * Locomote
-* [Lonely Planet](http://www.lonelyplanet.com/)[LP Tech Blog](http://hackpackers.lonelyplanet.com), 9 Rails developers in Melb, other teams in London + Franklin, TN
+* [Lonely Planet](http://www.lonelyplanet.com/) | [LP Tech Blog](http://hackpackers.lonelyplanet.com), 9 Rails developers in Melb, other teams in London + Franklin, TN
 * [Project Project](http://projectproject.com.au), 6 Rails developers
 * RealEstate
 * Redbubble
