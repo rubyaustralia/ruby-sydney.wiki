@@ -1,4 +1,4 @@
-## Melbourne:
+## Melbourne
 * Cogent
 * Dius
 * Envato
@@ -12,7 +12,7 @@
 * Redbubble
 * Trikeapps
 
-##Sydney
+## Sydney
 * [Bulletproof](http://bulletproof.net.au)
 * [FrontFoot](http://frontfoot.com.au)
 * [Kinesis](http://kinesis.org), 3 Rails developers
