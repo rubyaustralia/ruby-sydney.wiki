@@ -14,5 +14,5 @@
 ##Sydney
 * Ninefold
 * [FrontFoot](http://frontfoot.com.au)
-* [Kinesis](http://kinesis.org)
+* [Kinesis](http://kinesis.org), 3 developers
 * [Bulletproof](http://bulletproof.net.au)
