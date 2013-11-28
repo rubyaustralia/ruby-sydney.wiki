@@ -11,6 +11,7 @@
 * RealEstate
 * Redbubble
 * Trikeapps
+* [ZenDesk](http://www.zendesk.com)
 
 ## Sydney
 * [Bulletproof](http://bulletproof.net.au)
