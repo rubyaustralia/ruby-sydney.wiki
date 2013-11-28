@@ -17,7 +17,7 @@
 * [BlocksGlobal](http://www.blocksglobal.com)
 * [Cogent](http://www.cogent.co/)
 * [Dius](http://dius.com.au/)
-* [Envato](http://envato.com), "a lot" of Rails developers
+* [Envato](http://envato.com), "a lot" of Rails developers ![alot](https://dl.dropboxusercontent.com/u/526394/alot.png)
 * Excite
 * [Flippa](https://flippa.com/)
 * [SitePoint](http://sitepoint.com/)
