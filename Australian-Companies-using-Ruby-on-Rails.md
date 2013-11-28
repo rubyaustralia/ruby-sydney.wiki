@@ -10,10 +10,10 @@
 * realestate
 * redbubble
 * trikeapps
-* [TuShare](http://www.tushare.com)
 
 ##Sydney
 * Ninefold
 * [FrontFoot](http://frontfoot.com.au)
 * [Kinesis](http://kinesis.org), 3 Rails developers
 * [Bulletproof](http://bulletproof.net.au)
+* [TuShare](http://www.tushare.com)
