@@ -12,6 +12,7 @@
 ## Canberra
 * [Australian Medical Council](http://www.amc.org.au), 5 Rails developers
 * [OPUS Group](http://www.opusgroup.com.au/), 3 Rails developers
+* [Fat Zebra](https://www.fatzebra.com.au)
 
 ## Melbourne
 * [Allori](http://allori.com/), 3.4 Rails developers
