@@ -55,3 +55,4 @@
 * [YourTutor](yourtutor.com.au)
 * [JobReady]
 * [Macquarie University] (http://units.mq.edu.au), 8 rails devs and 3 other internal Rails apps
+* [Red Ant - Sydney Rails development agency](http://redant.com.au)
