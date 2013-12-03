@@ -37,6 +37,8 @@
 * [Zendesk](http://www.zendesk.com)
 
 ## Sydney
+* [ABC Shop](https://shop.abc.net.au/)
+* [Active Memory](https://www.activememory.com/)
 * [AnyPrice.com.au](http://anyprice.com.au)
 * [Bulletproof](http://bulletproof.net.au)
 * [FrontFoot](http://frontfoot.com.au)
