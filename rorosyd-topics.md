@@ -7,4 +7,5 @@
 
 ## Lightning Talks - 5 minutes.
 
+* Harry Curotta [@hiharryhere](https://twitter.com/hiharryhere) - *Rollercoaster on Rails: 1 year post career change*
 * Your Name [@tweets_as](https://twitter.com/tweets_as) - *Title*
