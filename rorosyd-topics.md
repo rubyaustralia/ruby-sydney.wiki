@@ -9,4 +9,4 @@
 
 * Harry Curotta [@hiharryhere](https://twitter.com/hiharryhere) - *Rollercoaster on Rails: 1 year post career change*
 * Jon Rowe [@jonrowe](https::/twitter.com/JonRowe) - *Beta Beta Beta*
-* Your Name [@tweets_as](https://twitter.com/tweets_as) - *Title*
+* Adrian Macneil [@adrianmacneil](https://twitter.com/adrianmacneil) - *Bower tames your front end dependencies*
