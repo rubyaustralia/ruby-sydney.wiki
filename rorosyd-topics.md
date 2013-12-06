@@ -8,4 +8,5 @@
 ## Lightning Talks - 5 minutes.
 
 * Harry Curotta [@hiharryhere](https://twitter.com/hiharryhere) - *Rollercoaster on Rails: 1 year post career change*
+* Jon Rowe [@jonrowe](https::/twitter.com/JonRowe) - *Beta Beta Beta*
 * Your Name [@tweets_as](https://twitter.com/tweets_as) - *Title*
