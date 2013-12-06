@@ -3,7 +3,7 @@
 ## Presentations - 15 minutes.
 
 * Rob Howard [@damncabbage](https://twitter.com/damncabbage) - *How do I change my code without breaking everything? (Basic Refactoring)*
-* Your Name [@tweets_as](https://twitter.com/tweets_as) - *Title*
+* Julio Cesar Ody [@julio_ody](https://twitter.com/julio_ody) - *How not to Freelance*
 
 ## Lightning Talks - 5 minutes.
 
