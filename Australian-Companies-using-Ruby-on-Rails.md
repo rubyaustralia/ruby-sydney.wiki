@@ -7,6 +7,7 @@
 * [Free Range Future](http://freerangefuture.com), a few rails developers
 * [Katalyst](http://katalyst.com.au)
 * [SeaLink](http://www.sealink.com.au), 5 Rails developers
+* [Shifty Jelly](http://blog.shiftyjelly.com/about)
 * [VinoMofo](https://vinomofo.com)
 
 ## Canberra
@@ -58,6 +59,6 @@
 * [JobReady]
 * [Macquarie University] (http://units.mq.edu.au), 8 rails devs and 3 other internal Rails apps
 * [Red Ant - Sydney Rails development agency](http://redant.com.au)
-* [Fujitsu Australia Software Technology] - (http://fastware.com.au/)
-* [JN Solutions] - (http://jnsolutions.com.au/)
-* [Oneflare] - (www.oneflare.com)
+* [Fujitsu Australia Software Technology](http://fastware.com.au/)
+* [JN Solutions](http://jnsolutions.com.au/)
+* [Oneflare](http://www.oneflare.com)
