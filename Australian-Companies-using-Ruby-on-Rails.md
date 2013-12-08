@@ -63,5 +63,5 @@
 * [JN Solutions](http://jnsolutions.com.au/)
 * [Oneflare](http://www.oneflare.com)
 
-Brisbane
+## Brisbane
 * [Two Red Kites](http://tworedkites.com) A bunch of rails devs
