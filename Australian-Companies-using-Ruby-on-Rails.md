@@ -10,6 +10,9 @@
 * [Shifty Jelly](http://blog.shiftyjelly.com/about)
 * [VinoMofo](https://vinomofo.com)
 
+## Brisbane
+* [Two Red Kites](http://tworedkites.com) A bunch of rails devs
+
 ## Canberra
 * [Australian Medical Council](http://www.amc.org.au), 5 Rails developers
 * [OPUS Group](http://www.opusgroup.com.au/), 3 Rails developers
@@ -62,6 +65,3 @@
 * [Fujitsu Australia Software Technology](http://fastware.com.au/)
 * [JN Solutions](http://jnsolutions.com.au/)
 * [Oneflare](http://www.oneflare.com)
-
-## Brisbane
-* [Two Red Kites](http://tworedkites.com) A bunch of rails devs
