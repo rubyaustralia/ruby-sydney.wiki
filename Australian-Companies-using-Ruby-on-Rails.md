@@ -24,9 +24,9 @@
 * [Cogent](http://www.cogent.co/)
 * [Dius](http://dius.com.au/)
 * [Envato](http://envato.com), About 40ish Rails/other devs across 3 product teams
-* Excite
 * [Flippa](https://flippa.com/)
 * [Hooroo](https://hooroo.com/), Owned by Qantas
+* [IBSA](http://www.ibsa.com.au)
 * [Impact Data](https://mysquawkbox.com/)
 * [Inspire9](http://development.inspire9.com)
 * [Locomote](http://www.locomote.com.au/)
@@ -37,6 +37,7 @@
 * [RealEstate](http://realestate.com.au)
 * [Redbubble](http://redbubble.com)
 * [SitePoint](http://sitepoint.com/)
+* [The Conversation](http://theconversation.com), 4 Rails developers
 * [Trikeapps](http://trikeapps.com/)
 * [Zendesk](http://www.zendesk.com)
 
