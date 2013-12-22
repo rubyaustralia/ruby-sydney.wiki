@@ -11,8 +11,6 @@ If you're open to being a mentor, add your name below. Just to make it a bit mor
 |- 
 | [http://pythonic.com.au/ Nicholas Jefferson] || &nbsp; || &nbsp; || &nbsp; || Yes || Yes || PostgreSQL, Ruby || * || Via email (nicholas at my domain dot com dot au).
 |- 
-| [http://chrisdarroch.com Chris Darroch] || Gdansk, Poland (normally Sydney) || Sporadic, via email || Yes || Yes || &nbsp; || Design (UI, IA), CSS, HTML, JavaScript, Git || &nbsp; || Via [http://twitter.com/chrisdarroch twitter] or email (me at my domain dot com).
-|- 
 | [http://www.abreckner.com Anthony Breckner] || &nbsp; || &nbsp; || Yes || Yes || Yes || Ruby, Rails, Javascript, CSS || &nbsp; || Via [http://twitter.com/skuunk twitter] or email (abreckner at my domain)
 |- 
 | [http://taylorluk.com Taylor Luk] || &nbsp; || &nbsp; || Yes || Yes || &nbsp; || Ruby, Javascript, HTML, UI/UX, Architecture, Startup || &nbsp; || Via [http://twitter.com/taylor_luk twitter] or email (me at taylorluk.com)
