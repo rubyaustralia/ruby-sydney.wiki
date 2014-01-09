@@ -1,10 +1,11 @@
-## Tuesday, 10 December 2013 from 6:30 (for 7pm) @ [Trinity Bar](http://maps.google.com.au/maps/place?cid=12629933912907935072)
+## Tuesday, 14 January 2014 from 6:30 (for 7pm) @ [Trinity Bar](http://maps.google.com.au/maps/place?cid=12629933912907935072)
 
 ## Presentations - 15 minutes.
 
-* Rob Howard [@damncabbage](https://twitter.com/damncabbage) - *How do I change my code without breaking everything? (Basic Refactoring)*
+* Nick Sutterer [@apotonick](https://twitter.com/apotonick) - *What Is Roar And Why Does Katy Perry Sing About It?*
 * Your Name [@tweets_as](https://twitter.com/tweets_as) - *Title*
 
 ## Lightning Talks - 5 minutes.
 
+* Jason Gellatly [@tweets_as](https://twitter.com/tweets_as) - *Something documentation from RSpec or Something*
 * Your Name [@tweets_as](https://twitter.com/tweets_as) - *Title*
