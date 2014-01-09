@@ -60,9 +60,10 @@
 * [OneShift]
 * [Search Academy](http://www.searchacademy.com.au)
 * [YourTutor](yourtutor.com.au)
-* [JobReady]
+* [JobReady](http://www.jobready.com.au)
 * [Macquarie University] (http://units.mq.edu.au), 8 rails devs and 3 other internal Rails apps
 * [Red Ant - Sydney Rails development agency](http://redant.com.au)
 * [Fujitsu Australia Software Technology](http://fastware.com.au/)
 * [JN Solutions](http://jnsolutions.com.au/)
 * [Oneflare](http://www.oneflare.com)
+* [Vodafone](http://www.vodafone.com.au)
