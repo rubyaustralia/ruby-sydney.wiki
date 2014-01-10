@@ -7,5 +7,5 @@
 
 ## Lightning Talks - 5 minutes.
 
-* Jason Gellatly [@tweets_as](https://twitter.com/tweets_as) - *Something documentation from RSpec or Something*
+* Jason Gellatly [@xyzjace](https://twitter.com/xyzjace) - *Generating API documentation from your test suite*
 * Toby Hede [@tobyhede](https://twitter.com/tobyhede) - *Flogging the horse until dead - 7 Languages in 5 minutes*
