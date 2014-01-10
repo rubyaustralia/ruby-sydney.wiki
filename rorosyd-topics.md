@@ -7,5 +7,5 @@
 
 ## Lightning Talks - 5 minutes.
 
-* Jason Gellatly [@xyzjace](https://twitter.com/xyzjace) - *Generating API documentation from your test suite*
+* Jason Gellatly [@jasongellatly](https://twitter.com/JasonGellatly) - *Generating API documentation from your test suite*
 * Toby Hede [@tobyhede](https://twitter.com/tobyhede) - *Flogging the horse until dead - 7 Languages in 5 minutes*
