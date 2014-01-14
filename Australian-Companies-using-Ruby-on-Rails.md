@@ -12,6 +12,7 @@
 
 ## Brisbane
 * [Two Red Kites](http://tworedkites.com) A bunch of rails devs
+* [Netengine](http://www.netengine.com.au)
 
 ## Canberra
 * [Australian Medical Council](http://www.amc.org.au), 5 Rails developers
@@ -42,6 +43,7 @@
 * [Zendesk](http://www.zendesk.com)
 
 ## Sydney
+* [GetVero](https://www.getvero.com/)
 * [ABC Shop](https://shop.abc.net.au/)
 * [ABC Active Memory](https://www.activememory.com/)
 * [AnyPrice.com.au](http://anyprice.com.au)
