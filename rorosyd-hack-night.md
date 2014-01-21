@@ -29,7 +29,7 @@ _2 Market St, Sydney 2000_
 
 Call David on 0413 191 438 to be let in.
 
-Sign up [here](http://www.meetup.com/Ruby-On-Rails-Oceania-Sydney/events/161681172/)
+Sign up at the [Ruby on Rails Oceania Sydney meetup.com](http://www.meetup.com/Ruby-On-Rails-Oceania-Sydney/events/161681172/)
 
 
 ## Hack Night @ Ninefold
