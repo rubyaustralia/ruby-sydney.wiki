@@ -29,7 +29,7 @@ _2 Market St, Sydney 2000_
 
 Call David on 0413 191 438 to be let in.
 
-Add your name to the waiting list below:
+Add your name to the attendance list below:
 
 ### Names
 
