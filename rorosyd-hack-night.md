@@ -83,7 +83,7 @@ Drinks & pizza generously sponsored by [Ninefold](http://ninefold.com). Thanks g
 10. Hal Henke ([@not_on_twitter - for_reals](https://twitter.com/))
 11. Jimmy Zhang ([@mengqingz](https://twitter.com/mengqingz))
 12. Chris Stratton ([@raggedcritical](https://twitter.com/raggedcritical))
-13. Stuart Coyle ([@stuartcoyle](https://twitter.com/stuart_coyle))
+13. Stuart Coyle ([@stuart_coyle](https://twitter.com/stuart_coyle))
 14. 
 15. 
 16. 
