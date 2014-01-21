@@ -35,7 +35,7 @@ Add your name to the waiting list below:
 
 1. David Parry ([@suranyami](http://twitter.com/suranyami))
 2. Toby Hede ([@tobyhede](http://twitter.com/tobyhede))
-3. 
+3. Jon Rowe ([@JonRowe](http://twitter.com/JonRowe))
 4. 
 5. 
 6. 
