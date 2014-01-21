@@ -1,3 +1,61 @@
+## Elixir Hack Night @ Ninefold
+
+At the last ROROSyd meetup there was interest expressed in an Elixir Hack Night.
+
+Suggested topic is the omnipresent "Conway's life".
+
+### Preparation
+
+Install Elixir on your machine. This will install Erlang and the downloads & compile time can be significant, so probably do this in advance.
+
+*OSX*:
+
+    brew update
+    brew install elixir
+
+**Linux**:
+
+    sudo apt-get install elixir -y
+
+Also, if you've not implemented Conway's Life before, check that out: [Wikipedia](http://en.wikipedia.org/wiki/Conway%27s_life)
+
+*Tuesday 28 January 2014, 6pm til 10:30ish*
+
+**Ninefold**
+_Level 15, Allianz Building_   
+_2 Market St, Sydney 2000_   
+**(Entry on Kent St)**
+[Map](http://goo.gl/maps/500TE)
+
+Call David on 0413 191 438 to be let in.
+
+Add your name to the waiting list below:
+
+### Names
+
+1. David Parry ([@suranyami](http://twitter.com/suranyami))
+2. Toby Hede ([@tobyhede](http://twitter.com/tobyhede))
+3. 
+4. 
+5. 
+6. 
+7. 
+8. 
+9. 
+10. 
+11. 
+12. 
+13. 
+14. 
+15. 
+16. 
+17. 
+18. 
+19. 
+20. 
+
+
+
 ## Hack Night @ Ninefold
 
 This event is open to both experienced and newer developers.
