@@ -29,31 +29,7 @@ _2 Market St, Sydney 2000_
 
 Call David on 0413 191 438 to be let in.
 
-Add your name to the attendance list below:
-
-### Names
-
-1. David Parry ([@suranyami](http://twitter.com/suranyami))
-2. Toby Hede ([@tobyhede](http://twitter.com/tobyhede))
-3. Jon Rowe ([@JonRowe](http://twitter.com/JonRowe))
-4. 
-5. 
-6. 
-7. 
-8. 
-9. 
-10. 
-11. 
-12. 
-13. 
-14. 
-15. 
-16. 
-17. 
-18. 
-19. 
-20. 
-
+Sign up [here](http://www.meetup.com/Ruby-On-Rails-Oceania-Sydney/events/161681172/)
 
 
 ## Hack Night @ Ninefold
