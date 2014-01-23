@@ -16,8 +16,8 @@
 
 ## Canberra
 * [Australian Medical Council](http://www.amc.org.au), 5 Rails developers
-* [OPUS Group](http://www.opusgroup.com.au/), 3 Rails developers
 * [Fat Zebra](https://www.fatzebra.com.au)
+* [OPUS Group](http://www.opusgroup.com.au/), 3 Rails developers
 
 ## Melbourne
 * [Allori](http://allori.com/), 3.4 Rails developers
@@ -43,29 +43,30 @@
 * [Zendesk](http://www.zendesk.com)
 
 ## Sydney
-* [GetVero](https://www.getvero.com/)
 * [ABC Shop](https://shop.abc.net.au/)
 * [ABC Active Memory](https://www.activememory.com/)
 * [AnyPrice.com.au](http://anyprice.com.au)
+* [Brand New Media](http://www.brandnewmedia.com.au)
 * [Bulletproof](http://bulletproof.net.au)
+* [Fairfax](http://www.fairfaxmedia.com.au)
 * [FrontFoot](http://frontfoot.com.au)
+* [Fujitsu Australia Software Technology](http://fastware.com.au/)
+* [GetVero](https://www.getvero.com/)
+* [JN Solutions](http://jnsolutions.com.au/)
+* [JobReady](http://www.jobready.com.au)
 * [Kinesis](http://kinesis.org), 3 Rails developers
 * [Kwela Solutions](http://www.kwelasolutions.com/)
+* [Macquarie University] (http://units.mq.edu.au), 8 rails devs and 3 other internal Rails apps
+* [MarketBoomer](http://www.marketboomer.com.au)
 * [Ninefold](http://ninefold.com/)
 * [MoZo](http://www.mozo.com.au)
 * [OneBigSwitch](http://www.onebigswitch.com.au)
-* [RateCity.com.au](http://ratecity.com.au)
-* [TuShare](http://www.tushare.com)
-* [MarketBoomer](http://www.marketboomer.com.au)
-* [Brand New Media](http://www.brandnewmedia.com.au)
-* [Fairfax](http://www.fairfaxmedia.com.au)
-* [OneShift]
-* [Search Academy](http://www.searchacademy.com.au)
-* [YourTutor](yourtutor.com.au)
-* [JobReady](http://www.jobready.com.au)
-* [Macquarie University] (http://units.mq.edu.au), 8 rails devs and 3 other internal Rails apps
-* [Red Ant - Sydney Rails development agency](http://redant.com.au)
-* [Fujitsu Australia Software Technology](http://fastware.com.au/)
-* [JN Solutions](http://jnsolutions.com.au/)
 * [Oneflare](http://www.oneflare.com)
+* [OneShift]
+* [RateCity.com.au](http://ratecity.com.au)
+* [Red Ant - Sydney Rails development agency](http://redant.com.au)
+* [Search Academy](http://www.searchacademy.com.au)
+* [TuShare](http://www.tushare.com)
 * [Vodafone](http://www.vodafone.com.au)
+* [YourTutor](yourtutor.com.au)
+* [Zibbet](http://www.zibbet.com)
