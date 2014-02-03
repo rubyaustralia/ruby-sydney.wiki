@@ -3,6 +3,7 @@
 ## Presentations - 15 minutes.
 
 * Lecky Lao [@leckylao](https://twitter.com/leckylao) - *WebSocket + Sidekiq = Easy Rails Internal Notification System (No more pusher and Faye)*
+* Steven Ringo [@stevenringo](https://twitter.com/stevenringo) - *Writing and maintaining APIs that delight*
 
 ## Lightning Talks - 5 minutes.
 
