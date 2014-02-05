@@ -4,6 +4,7 @@
 
 * Lecky Lao [@leckylao](https://twitter.com/leckylao) - *WebSocket + Sidekiq = Easy Rails Internal Notification System (No more pusher and Faye)*
 * Steven Ringo [@stevenringo](https://twitter.com/stevenringo) - *Writing and maintaining APIs that delight*
+* Dan Draper [@danieldraper](https://twitter.com/danieldraper) - *The 7 Habits of Highly Effective Coders (Beta)*
 
 ## Lightning Talks - 5 minutes.
 
