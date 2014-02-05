@@ -9,4 +9,9 @@
 ## Lightning Talks - 5 minutes.
 
 * Trung Lê [@joneslee85](https://twitter.com/joneslee85) - Refactor Rails controller
+
+We're full!
+
+Add your name below in case of a no-show:
+
 * Your Name [@tweet_as](https://twitter.com/tweet_as) - your topic
