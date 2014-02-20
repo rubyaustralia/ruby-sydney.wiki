@@ -38,4 +38,4 @@ If you're open to being a mentor, add your name below. Just to make it a bit mor
 |-
 | [http://lookahead.com.au Matt Allen] || Melbourne || Weekdays, office hours || Yes || Yes || &nbsp; || Ruby, Rails, Startups, Job Advice || &nbsp; || Via [https://twitter.com/mattallen twitter] or email (matta@lookahead.com.au)
 |-
-| [http://markgandolfo.com Mark Gandolfo] || Brisbane || Available Sometimes || Yes || Yes || Yes || Ruby, Rails, HAML, SASS Startups, Strategy, Agile, Analytics || &nbsp; || Via [https://twitter.com/markgandolfo twitter] or email (mark@gandolfo.com.au)||}
+| [http://markgandolfo.com Mark Gandolfo] || Brisbane || Available Sometimes || Yes || Yes || Yes || Ruby, Rails, HAML, SASS Startups, Strategy, Agile, Analytics || &nbsp; || Via [https://twitter.com/markgandolfo twitter] or email (mark@gandolfo.com.au) ||}
