@@ -36,4 +36,6 @@ If you're open to being a mentor, add your name below. Just to make it a bit mor
 |-
 | [http://sentia.com.au Michael Cindric] || Sydney (remote is fine) || Evenings some Fridays || Yes || Yes || &nbsp; || Ruby, Rails, SQL, Git, Agile, Testing, Startups, JS, CSS, iOS || &nbsp; || Via [https://twitter.com/michaelcindric twitter] or email (michael.cindric at sentia dot com dot au)
 |-
-| [http://lookahead.com.au Matt Allen] || Melbourne || Weekdays, office hours || Yes || Yes || &nbsp; || Ruby, Rails, Startups, Job Advice || &nbsp; || Via [https://twitter.com/mattallen twitter] or email (matta@lookahead.com.au)||}
+| [http://lookahead.com.au Matt Allen] || Melbourne || Weekdays, office hours || Yes || Yes || &nbsp; || Ruby, Rails, Startups, Job Advice || &nbsp; || Via [https://twitter.com/mattallen twitter] or email (matta@lookahead.com.au)
+|-
+| [http://markgandolfo.com Mark Gandolfo] || Brisbane || Available Sometimes || Yes || Yes || Yes || Ruby, Rails, HAML, SASS Startups, Strategy, Agile, Analytics || &nbsp; || Via [https://twitter.com/markgandolfo twitter] or email (mark@gandolfo.com.au)||}
