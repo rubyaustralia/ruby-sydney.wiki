@@ -40,4 +40,4 @@ If you're open to being a mentor, add your name below. Just to make it a bit mor
 |-
 | Sameera || Sydney || Weekends, Evenings (remote is fine) || Yes || Yes || &nbsp; || Ruby, Rails, Agile, Testing || &nbsp; || Via [https://twitter.com/sameera207 twitter] or email sameera207@gmail.com
 |- 
-| [http://jsf.io Jared Fraser] || London || Mornings, some evenings || Yes || Yes || &nbsp; || Ruby, Rails, SQL, Git, Agile, Testing, JS, CSS || &nbsp; || Via [https://twitter.com/modsognir twitter] or email (dev@jsf.io) ||}
+| [http://jsf.io Jared Fraser] || London (remote) || Mornings, some evenings || Yes || Yes || &nbsp; || Ruby, Rails, SQL, Git, Agile, Testing, JS, CSS || &nbsp; || Via [https://twitter.com/modsognir twitter] or email (dev@jsf.io) ||}
