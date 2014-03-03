@@ -3,7 +3,7 @@
 ## Presentations - 15 minutes.
 
 * Your Name [@tweet_as](https://twitter.com/tweet_as) - your topic
-* Trung Lê [@joneslee85](https://twitter.com/joneslee85) - Refactor Rails's abused STI code for Object Factory
+* Trung Lê [@joneslee85](https://twitter.com/joneslee85) - Refactor Rails's code that wrongly used STI for Template Method Pattern
 
 ## Lightning Talks - 5 minutes.
 
