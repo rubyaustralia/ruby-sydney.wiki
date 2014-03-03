@@ -2,7 +2,7 @@
 
 ## Presentations - 15 minutes.
 
-* Lachie Cox [@lachiecox](https://twitter.com/lachiecox) - Docker
+* Your Name [@tweet_as](https://twitter.com/tweet_as) - your topic
 * Your Name [@tweet_as](https://twitter.com/tweet_as) - your topic
 
 ## Lightning Talks - 5 minutes.
