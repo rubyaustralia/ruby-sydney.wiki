@@ -8,4 +8,4 @@
 ## Lightning Talks - 5 minutes.
 
 * Your Name [@tweet_as](https://twitter.com/tweet_as) - your topic
-* Your Name [@tobyhede](https://twitter.com/tobyhede) - Microservices - Argle bargle, or fooforaw?
+* Toby Hede [@tobyhede](https://twitter.com/tobyhede) - Microservices - Argle bargle, or fooforaw?
