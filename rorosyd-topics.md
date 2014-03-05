@@ -2,10 +2,10 @@
 
 ## Presentations - 15 minutes.
 
-* Your Name [@tweet_as](https://twitter.com/tweet_as) - your topic
+* Jude Sutton [@slowjud](https://twitter.com/slowjud) - Mongoid ate my homework
 * Trung Lê [@joneslee85](https://twitter.com/joneslee85) - Refactor Rails's code that wrongly used STI for Template Method Pattern
 
 ## Lightning Talks - 5 minutes.
 
-* Jude Sutton [@slowjud](https://twitter.com/slowjud) - Mongoid ate my homework
+* Your Name [@tweet_as](https://twitter.com/tweet_as) - your topic
 * Toby Hede [@tobyhede](https://twitter.com/tobyhede) - Microservices - Argle bargle, or fooforaw?
