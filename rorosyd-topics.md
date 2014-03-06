@@ -9,3 +9,4 @@
 
 * Your Name [@tweet_as](https://twitter.com/tweet_as) - your topic
 * Toby Hede [@tobyhede](https://twitter.com/tobyhede) - Microservices - Argle bargle, or fooforaw?
+* Roger Qiu [@snapsearchio] (https://twitter.com/snapsearchio) - Search Engine Optimisation for Javascript Single Page Applications
