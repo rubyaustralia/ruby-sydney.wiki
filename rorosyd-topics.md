@@ -3,7 +3,7 @@
 ## Presentations - 15 minutes.
 
 * Jude Sutton [@slowjud](https://twitter.com/slowjud) - Mongoid ate my homework
-* Trung Lê [@joneslee85](https://twitter.com/joneslee85) - Refactor Rails's code that wrongly used STI for Template Method Pattern
+* Trung Lê [@joneslee85](https://twitter.com/joneslee85) - Abuse the abusable ActiveRecord
 
 ## Lightning Talks - 5 minutes.
 
