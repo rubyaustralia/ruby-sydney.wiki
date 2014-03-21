@@ -2,7 +2,7 @@
 
 ## Lightning Talks Bonanza - 5 minutes each.
 
-* Name [@tweets_as](https://twitter.com/tweets_as) - Title - Level: (Beginner/Mid/Expert/All)
+* Catherine Jones [@CathJones0](https://twitter.com/tweets_as) - Rails Girls SoC  - Level: (All)
 * Name [@tweets_as](https://twitter.com/tweets_as) - Title - Level: (Beginner/Mid/Expert/All)
 * Name [@tweets_as](https://twitter.com/tweets_as) - Title - Level: (Beginner/Mid/Expert/All)
 * Name [@tweets_as](https://twitter.com/tweets_as) - Title - Level: (Beginner/Mid/Expert/All)
