@@ -3,9 +3,9 @@
 
 ## Lightning Talks Bonanza - 5 minutes each.
 
-* Catherine Jones [@CathJones0](https://twitter.com/tweets_as) - Rails Girls SoC  - Level: (All)
+* Catherine Jones [@CathJones0](https://twitter.com/CathJones0) - Rails Girls SoC  - Level: (All)
 * Nikolay Nemshilov [@nemshilov](https://twitter.com/nemshilov) - An awesome hack to make your tests run N times faster - (Mid/Expert)
-* Name [@tweets_as](https://twitter.com/tweets_as) - Title - Level: (Beginner/Mid/Expert/All)
+* David Parry [@suranyami](https://twitter.com/suranyami) - Installing Elixir on the Raspberry Pi - Level: (Mid)
 * Name [@tweets_as](https://twitter.com/tweets_as) - Title - Level: (Beginner/Mid/Expert/All)
 * Name [@tweets_as](https://twitter.com/tweets_as) - Title - Level: (Beginner/Mid/Expert/All)
 * Name [@tweets_as](https://twitter.com/tweets_as) - Title - Level: (Beginner/Mid/Expert/All)
