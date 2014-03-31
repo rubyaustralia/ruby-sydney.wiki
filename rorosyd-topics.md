@@ -6,7 +6,7 @@
 * Catherine Jones [@CathJones0](https://twitter.com/CathJones0) - Rails Girls SoC  - Level: (All)
 * Nikolay Nemshilov [@nemshilov](https://twitter.com/nemshilov) - An awesome hack to make your tests run N times faster - (Mid/Expert)
 * David Parry [@suranyami](https://twitter.com/suranyami) - Installing Elixir on the Raspberry Pi - Level: (Mid)
-* Name [@tweets_as](https://twitter.com/tweets_as) - Title - Level: (Beginner/Mid/Expert/All)
+* Joss Paling [@joshuapaling](https://twitter.com/joshuapaling) - After InstallFest - Next Steps - Level: Beginner
 * Name [@tweets_as](https://twitter.com/tweets_as) - Title - Level: (Beginner/Mid/Expert/All)
 * Name [@tweets_as](https://twitter.com/tweets_as) - Title - Level: (Beginner/Mid/Expert/All)
 * Name [@tweets_as](https://twitter.com/tweets_as) - Title - Level: (Beginner/Mid/Expert/All)
