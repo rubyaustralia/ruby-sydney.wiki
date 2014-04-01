@@ -7,7 +7,7 @@
 * Nikolay Nemshilov [@nemshilov](https://twitter.com/nemshilov) - An awesome hack to make your tests run N times faster - (Mid/Expert)
 * David Parry [@suranyami](https://twitter.com/suranyami) - Installing Elixir on the Raspberry Pi - Level: (Mid)
 * Joss Paling [@joshuapaling](https://twitter.com/joshuapaling) - After InstallFest - Next Steps - Level: Beginner
-* Name [@tweets_as](https://twitter.com/tweets_as) - Title - Level: (Beginner/Mid/Expert/All)
+* Ralph Wintle [@ralphwintle](https://twitter.com/ralphwintle) - Design Patterns for Beginners (sort of) - Level: Mid
 * Name [@tweets_as](https://twitter.com/tweets_as) - Title - Level: (Beginner/Mid/Expert/All)
 * Name [@tweets_as](https://twitter.com/tweets_as) - Title - Level: (Beginner/Mid/Expert/All)
 * Name [@tweets_as](https://twitter.com/tweets_as) - Title - Level: (Beginner/Mid/Expert/All)
