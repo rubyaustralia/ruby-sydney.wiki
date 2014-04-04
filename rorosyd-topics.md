@@ -8,6 +8,6 @@
 * David Parry [@suranyami](https://twitter.com/suranyami) - Installing Elixir on the Raspberry Pi - Level: (Mid)
 * Joss Paling [@joshuapaling](https://twitter.com/joshuapaling) - After InstallFest - Next Steps - Level: Beginner
 * Ralph Wintle [@ralphwintle](https://twitter.com/ralphwintle) - Design Patterns for Beginners (sort of) - Level: Mid
-* JonRowe [@JonRowe](https://twitter.com/JonRowe) - My First Tests - Level: (Beginner)
+* JonRowe [@JonRowe](https://twitter.com/JonRowe) - My First Tests - Level: Beginner
 * Name [@tweets_as](https://twitter.com/tweets_as) - Title - Level: (Beginner/Mid/Expert/All)
 * Name [@tweets_as](https://twitter.com/tweets_as) - Title - Level: (Beginner/Mid/Expert/All)
