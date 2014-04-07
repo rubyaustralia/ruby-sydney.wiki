@@ -10,11 +10,7 @@
 * Ralph Wintle [@ralphwintle](https://twitter.com/ralphwintle) - Design Patterns for Beginners (sort of) - Level: Mid
 * JonRowe [@JonRowe](https://twitter.com/JonRowe) - My First Tests - Level: Beginner
 * Trung Lê [@joneslee85](https://twitter.com/joneslee85) - Rails Naming Convention - Level: All
-* Name [@tweets_as](https://twitter.com/tweets_as) - Title - Level: (Beginner/Mid/Expert/All)
-
-
-#### Bench:
-
-I am happy to be a reserve for any cancellations or time-filling as required
 * Toby Hede [@tobyhede](https://twitter.com/tobyhede) - 'Everything is terrible and so can you' - Level: All
+
+OK, we're full :-)
 
