@@ -2,11 +2,11 @@
 
 === For Presenting ===
 
-* Prepare you presentation. For, like, more than 5 minutes before the talk.
+* Prepare your presentation. For, like, more than 5 minutes before the talk.
 * Practise your presentation.
 * Your slides don't need to be super-slick glossy and keynote themed. You don't even need slides if that works for your talk.
 ** having said that, people will be able to tell how well you've prepared, regardless of the medium you choose.
-* Prepare you presentation.
+* Prepare your presentation.
 * Live-coding is for the brave-of-heart.
 * Long-form talks are '''15 minutes in length + interruptions + discussion'''. Keep that in mind when preparing and practising.
 
