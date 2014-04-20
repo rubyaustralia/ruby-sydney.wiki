@@ -4,11 +4,11 @@ Please note: **We are moving from the Trinity Bar**. Will update it here once th
 
 ## Presentations - 15 minutes each
 
-* Your name. Topic. Level: (All) [@twitter](https://twitter.com/yourname)
-* Your name. Topic. Level: (All) [@twitter](https://twitter.com/yourname)
+* Your name. Topic. Level: (All/Beginner/Advanced) [@twitter](https://twitter.com/yourname)
+* Your name. Topic. Level: (All/Beginner/Advanced) [@twitter](https://twitter.com/yourname)
 
 ## Lightning Talks - 5 minutes each.
 
-* Your name. Topic. Level: (All) [@twitter](https://twitter.com/yourname)
-* Your name. Topic. Level: (All) [@twitter](https://twitter.com/yourname)
-* Your name. Topic. Level: (All) [@twitter](https://twitter.com/yourname)
+* Your name. Topic. Level: (All/Beginner/Advanced) [@twitter](https://twitter.com/yourname)
+* Your name. Topic. Level: (All/Beginner/Advanced) [@twitter](https://twitter.com/yourname)
+* Your name. Topic. Level: (All/Beginner/Advanced) [@twitter](https://twitter.com/yourname)
