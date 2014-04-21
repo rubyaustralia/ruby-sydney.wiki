@@ -4,7 +4,7 @@ Please note: **We are moving from the Trinity Bar**. Will update it here once th
 
 ## Presentations - 15 minutes each
 
-* Rob Howard [@damncabbage](https://twitter.com/damncabbage) - "Testing and Monitoring with RSpec" - Level: Intermediate
+* Rob Howard ([@damncabbage](https://twitter.com/damncabbage)) - "Testing and Monitoring with RSpec" - Level: Intermediate
 * Your name. Topic. Level: (All/Beginner/Advanced) [@twitter](https://twitter.com/yourname)
 
 ## Lightning Talks - 5 minutes each.
