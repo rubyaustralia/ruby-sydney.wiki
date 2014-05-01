@@ -42,6 +42,13 @@
 * [Trikeapps](http://trikeapps.com/)
 * [Zendesk](http://www.zendesk.com)
 
+## Perth
+* [Brown Beagle Software](http://brownbeagle.com.au)
+* [Finely Sliced](http://finelysliced.com.au)
+* [MadPilot Productions](http://www.madpilot.com.au)
+* [Pin Payments](https://pin.net.au)
+* [The Frontier Group](http://www.thefrontiergroup.com.au)
+
 ## Sydney
 * [ABC Shop](https://shop.abc.net.au/)
 * [ABC Active Memory](https://www.activememory.com/)
