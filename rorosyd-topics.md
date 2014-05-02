@@ -5,7 +5,7 @@ Please note: **We are moving from the Trinity Bar**. Will update it here once th
 ## Presentations - 15 minutes each
 
 * Rob Howard ([@damncabbage](https://twitter.com/damncabbage)) - "Testing and Monitoring with RSpec" - Level: Intermediate
-* Your name. Topic. Level: (All/Beginner/Advanced) [@twitter](https://twitter.com/yourname)
+* Nikolay Nemshilov. "Will teach you some ASCII magic". Level: (Beginner/Intermediate) [@nemshilov](https://twitter.com/nemshilov)
 * Mark Ratjens ([@MarkRatjens](https://twitter.com/MarkRatjens)) - "This is not the greatest presentation in the world, this is just a tribute" - ~20 mins
 
 ## Lightning Talks - 5 minutes each.
