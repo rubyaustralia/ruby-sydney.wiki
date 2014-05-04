@@ -1,6 +1,6 @@
-## Tuesday, 13 May 2014 from 6:30 (for 7pm) @ [TBA](http://en.wikipedia.org/wiki/To_be_announced).
+## Tuesday, 13 May 2014 from 6:30 (for 7pm) @ [King St Brewhouse](http://kingstbrewhouse.com.au/contact/).
 
-Please note: **We are moving from the Trinity Bar**. Will update it here once the new venue has been finalised.
+## Note the venue has moved from the Trinity Bar to King St Brewhouse.
 
 ## Presentations - 15 minutes each
 
