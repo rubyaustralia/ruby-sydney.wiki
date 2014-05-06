@@ -10,6 +10,7 @@
 
 ## Lightning Talks - 5 minutes each.
 
-* Steven Ringo. "Prezto!" Level: (All) [@stevenringo](https://twitter.com/stevenringo)
+* Steven Ringo. "Prezto!" Level: (All) [@stevenringo](https://twitter.com/stevenringo) OR
+* Steven Ringo. TDDHH Level: (All) [@stevenringo](https://twitter.com/stevenringo)
 * Your name. Topic. Level: (All/Beginner/Advanced) [@twitter](https://twitter.com/yourname)
 * Your name. Topic. Level: (All/Beginner/Advanced) [@twitter](https://twitter.com/yourname)
