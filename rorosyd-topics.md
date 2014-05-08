@@ -12,5 +12,5 @@
 
 * Steven Ringo. "Prezto!" Level: (All) [@stevenringo](https://twitter.com/stevenringo) OR
 * Steven Ringo. TDDHH Level: (All) [@stevenringo](https://twitter.com/stevenringo)
-* Sam Saffron. Logster, why you need it: (All) [@samsaffron](https://twitter.com/samsaffron)
-* Your name. Topic. Level: (All/Beginner/Advanced) [@twitter](https://twitter.com/yourname)
+* Sam Saffron. Logster, why you need it: (All) [@samsaffron](https://twitter.com/samsaffron) AND/OR
+* Sam Saffron. Deploying logster.info, live demo: (All) [@samsaffron](https://twitter.com/samsaffron)
