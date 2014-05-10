@@ -4,7 +4,6 @@
 
 ## Presentations - 15 minutes each
 
-* Rob Howard ([@damncabbage](https://twitter.com/damncabbage)) - "Testing and Monitoring with RSpec" - Level: Intermediate
 * Nikolay Nemshilov. "Will teach you some ASCII magic". Level: (Beginner/Intermediate) [@nemshilov](https://twitter.com/nemshilov)
 * Mark Ratjens ([@MarkRatjens](https://twitter.com/MarkRatjens)) - "This is not the greatest presentation in the world, this is just a tribute" - ~20 mins
 
