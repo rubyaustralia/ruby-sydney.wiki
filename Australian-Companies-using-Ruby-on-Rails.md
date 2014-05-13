@@ -59,6 +59,7 @@
 * [FrontFoot](http://frontfoot.com.au)
 * [Fujitsu Australia Software Technology](http://fastware.com.au/)
 * [GetVero](https://www.getvero.com/)
+* [Issue](https://issue.by/) 3 Ruby dev, Cloud publishing in Rails, Mobile in Rubymotion
 * [JN Solutions](http://jnsolutions.com.au/)
 * [JobReady](http://www.jobready.com.au)
 * [Kinesis](http://kinesis.org), 3 Rails developers
