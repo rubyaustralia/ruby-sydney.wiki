@@ -74,6 +74,7 @@
 * [RateCity.com.au](http://ratecity.com.au)
 * [Red Ant - Sydney Rails development agency](http://redant.com.au)
 * [Search Academy](http://www.searchacademy.com.au)
+* [Terem Technologies](http://terem.com.au)
 * [TuShare](http://www.tushare.com)
 * [Vodafone](http://www.vodafone.com.au)
 * [YourTutor](yourtutor.com.au)
