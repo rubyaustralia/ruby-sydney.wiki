@@ -10,4 +10,4 @@
 ## Lightning Talks - 5 minutes each.
 
 * Your name. Topic. Level: (All/Beginner/Advanced) [@twitter](https://twitter.com/yourname)
-* Your name. Topic. Level: (All/Beginner/Advanced) [@twitter](https://twitter.com/yourname)
+* Catherine Jones Rails Girls Summer of Code update. Level: (All) [@cathjones0](https://twitter.com/cathjones0)
