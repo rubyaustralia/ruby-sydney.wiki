@@ -13,3 +13,4 @@
 * Catherine Jones. Rails Girls Summer of Code update. Level: (All) 
 * Mikel Lindsaar. Installfest and the Community. Level: (All) [@lindsaar](https://twitter.com/lindsaar)
 * Richard Heycock. Customising your remote session. Level: (ssh) [@filterfish](https://twitter.com/filterfish)
+* Leonard Garvey. tmux Level: (intermediate/advanced) [@lgarvey](https://twitter.com/lgarvey)
