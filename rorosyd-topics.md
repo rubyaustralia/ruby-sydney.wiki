@@ -9,7 +9,6 @@
 
 ## Lightning Talks - 5 minutes each.
 
-* Steven Ringo. Bye bye params. Hello keyword arguments. Level: (Beginner/Mid) [@stevenringo](https://twitter.com/stevenringo)
 * Catherine Jones. Rails Girls Summer of Code update. Level: (All) 
 * Mikel Lindsaar. Installfest and the Community. Level: (All) [@lindsaar](https://twitter.com/lindsaar)
 * Richard Heycock. Customising your remote session. Level: (ssh) [@filterfish](https://twitter.com/filterfish)
