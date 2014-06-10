@@ -4,7 +4,7 @@
 
 ## Presentations - 15 minutes each
 
-* Your name. Topic. Level: (All/Beginner/Advanced) [@twitter](https://twitter.com/yourname)
+* Jon Rowe. Upgrading RSpec. Level: (All) [@JonRowe](https://twitter.com/JonRowe)
 * Your name. Topic. Level: (All/Beginner/Advanced) [@twitter](https://twitter.com/yourname)
 
 ## Lightning Talks - 5 minutes each.
