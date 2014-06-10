@@ -11,4 +11,4 @@
 
 * Steven Ringo. Bye bye params. Hello keyword arguments. Level: (Beginner/Mid) [@stevenringo](https://twitter.com/stevenringo)
 * Catherine Jones. Rails Girls Summer of Code update. Level: (All) 
-* Chloe Fisher. Installfest and the Community. Level: (All) [@chloejfisher]
+* Chloe Fisher. Installfest and the Community. Level: (All) [@chloejfisher](https://twitter.com/chloejfisher)
