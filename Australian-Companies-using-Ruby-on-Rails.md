@@ -23,6 +23,7 @@
 * [Allori](http://allori.com/), 3.4 Rails developers
 * [BlocksGlobal](http://www.blocksglobal.com)
 * [Cogent](http://www.cogent.co/)
+* [CultureAmp](http://www.cultureamp.com/)
 * [Dius](http://dius.com.au/)
 * [Envato](http://envato.com), About 40ish Rails/other devs across 3 product teams
 * [Flippa](https://flippa.com/)
