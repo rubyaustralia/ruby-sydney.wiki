@@ -5,7 +5,6 @@
 ## Presentations - 15 minutes each
 
 * Jon Rowe. Upgrading RSpec. Level: (All) [@JonRowe](https://twitter.com/JonRowe)
-* Trung Le. Lotus Framework for whom who hate the *prick*. Level: (Advanced) [@joneslee85](https://twitter.com/joneslee85)
 
 ## Lightning Talks - 5 minutes each.
 
