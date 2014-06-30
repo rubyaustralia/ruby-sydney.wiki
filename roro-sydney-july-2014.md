@@ -5,4 +5,6 @@ Keith Pitty - The Only Way to Test - [@keithpitty](https://twitter.com/keithpitt
 
 ### Lightning Talks - 5 minutes each
 
+Toby Hede - Something something dark side - [@tobyhede](https://twitter.com/tobyhede) 
+
 
