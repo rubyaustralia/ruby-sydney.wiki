@@ -3,7 +3,7 @@
 ## Note the venue has moved from the Trinity Bar to King St Brewhouse.
 
 ## Presentations - 15 minutes each
-Keith Pitty - The Only Way to Test - @keithpitty 
+Keith Pitty - The Only Way to Test - [@keithpitty](https://twitter.com/keithpitty)
 
 ## Lightning Talks - 5 minutes each
 
