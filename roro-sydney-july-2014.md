@@ -1,6 +1,7 @@
 ## Tuesday, 8 July 2014 from 6:30 (for 7pm) @ [King St Brewhouse](http://kingstbrewhouse.com.au/contact/).
 
 ### Presentations - 15 minutes each
+
 Keith Pitty - The Only Way to Test - [@keithpitty](https://twitter.com/keithpitty)
 Ryan Bigg - Using POROs to test ideas - [@ryanbigg](https://twitter.com/ryanbigg)
 
