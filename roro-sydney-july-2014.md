@@ -12,4 +12,4 @@ Toby Hede - Something something dark side - [@tobyhede](https://twitter.com/toby
 
 Kym McInerney - Tapping the Core (rorosyd presentation request submission) - [@holodigm](https://twitter.com/holodigm)
 
-
+Jason Kotchoff - App development with rails & [titanium](http://www.appcelerator.com/titanium) - [@_StockLight](https://twitter.com/_StockLight)
