@@ -10,6 +10,6 @@ Ryan Bigg - Using POROs to test ideas - [@ryanbigg](https://twitter.com/ryanbigg
 
 Toby Hede - Something something dark side - [@tobyhede](https://twitter.com/tobyhede)
 
-Kym McInerney - Tapping the Core (RoRO Talk request submission) - [@holodigm](https://twitter.com/holodigm)
+Kym McInerney - Tapping the Core (rorosyd presentation request submission) - [@holodigm](https://twitter.com/holodigm)
 
 
