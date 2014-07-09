@@ -23,7 +23,7 @@ If you're open to being a mentor, add your name below. Just to make it a bit mor
 |-
 | [http://ihacked.it Lady Linx] || &nbsp; || &nbsp; || Yes || Yes || &nbsp; || Ruby on Rails Vulnerability Assessments, Information Security || &nbsp; || Via  email (linx at ihacked.it)
 |-
-| [http://robhoward.id.au Rob Howard] || Sydney (Remote is fine) || Late evenings, weekends || Yes || &nbsp; || Yes || Ruby, Rails, Git, Sass, PHP -> Ruby, Events Management || Backbone, Ember.js, Haskell || Via [https://twitter.com/damncabbage twitter] or at rob@robhoward.id.au
+| [http://robhoward.id.au Rob Howard] || Sydney (Remote is fine) || Late evenings, weekends || Yes || &nbsp; || Yes || Ruby, Git, PHP -> Ruby, Events Management || Haskell || Via [https://twitter.com/damncabbage twitter] or at rob@robhoward.id.au
 |-
 | [http://www.mariovisic.com Mario Visic] || Melbourne || Evenings || Yes || &nbsp; || &nbsp; || Ruby, Rails, JavaScript, HTML, CSS || &nbsp; || Via [https://twitter.com/mariovisic twitter] or at mario@mariovisic.com
 |-
