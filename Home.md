@@ -1,3 +1,4 @@
+* **[[rorosyd August 2014|roro-sydney-august-2014]]**
 * **[[rorosyd July 2014|roro-sydney-july-2014]]**
 * **[[confirmed topics for rorosyd|confirmed topics for rorosyd]]**
 * **[[rorosyd Hack Night info|rorosyd hack night]]**
