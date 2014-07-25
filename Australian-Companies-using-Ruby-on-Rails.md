@@ -75,6 +75,7 @@
 * [OneShift]
 * [RateCity.com.au](http://ratecity.com.au)
 * [Red Ant - Sydney Rails development agency](http://redant.com.au)
+* [reinteractive - Australia wide Rails development agency](http://reinteractive.net)
 * [Search Academy](http://www.searchacademy.com.au)
 * [Terem Technologies](http://terem.com.au)
 * [TuShare](http://www.tushare.com)
