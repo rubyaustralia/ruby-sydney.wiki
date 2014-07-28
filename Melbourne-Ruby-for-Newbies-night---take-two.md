@@ -6,4 +6,6 @@ Please add to the list of talks below with talks you'd like to hear
 If you'd like to give a lightning talk, please volunteer your name beside the subject or hit up Mario on twitter [@mariovisic](http://twitter.com/mariovisic)
 
 ## Lightning talks (5 minutes)
-* 
+* (Top) 5 Gems that will change your newbie life
+* Databases: a primer
+* So I've been to Installfest or Rails girls what next?
