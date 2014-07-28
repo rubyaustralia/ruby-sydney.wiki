@@ -3,7 +3,7 @@ On Wednesday October 29th 2014, we plan to run a Ruby for Newbies night! We hope
 ### If you're a ruby-newbie
 Please add to the list of talks below with talks you'd like to hear
 ### Seasoned Professionals
-If you'd like to give a lightning talk, please volunteer your name beside the subject or hit up Mario on twitter [@j10io](http://twitter.com/mariovisic)
+If you'd like to give a lightning talk, please volunteer your name beside the subject or hit up Mario on twitter [@mariovisic](http://twitter.com/mariovisic)
 
 ## Lightning talks (5 minutes)
 * 
