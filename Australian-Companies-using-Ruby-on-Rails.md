@@ -20,10 +20,13 @@
 * [OPUS Group](http://www.opusgroup.com.au/), 3 Rails developers
 
 ## Melbourne
+* [Aconex](http://www.aconex.com/), bitcontender 
 * [Allori](http://allori.com/), 3.4 Rails developers
+* [BikeExchange] (http://www.bikeexchange.com.au/)
 * [BlocksGlobal](http://www.blocksglobal.com)
 * [Cogent](http://www.cogent.co/)
 * [CultureAmp](http://www.cultureamp.com/)
+* [Classified Ad Ventures] (www.classifiedadventures.com/)
 * [Dius](http://dius.com.au/)
 * [Envato](http://envato.com), About 40ish Rails/other devs across 3 product teams
 * [Flippa](https://flippa.com/)
