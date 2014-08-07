@@ -6,4 +6,6 @@ Andrew Harvey - Building an app without Rails: Sinatra & Friends - [@mootpointer
 Jack Watson-Hamblin - The Long Title: "Your Blueprint To Sharing And Testing Ruby Code Between All Kinds Of Projects" - [@FluffyJack](https://twitter.com/FluffyJack)
 
 ### Lightning Talks - 5 minutes each
-None as yet. Feel free to put you hand up!
+Rob Sharp - Plays Well With Others: A Beginners Guide to Contributing Open Source Code - [@sharponium](https://twitter.com/sharponium)
+
+Only one so far - please feel free to put your hand up!
