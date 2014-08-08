@@ -11,4 +11,4 @@ Rob Sharp - Plays Well With Others: A Beginners Guide to Contributing Open Sourc
 Jack Jiang - the next big thing: bringing people together.
 https://www.facebook.com/jackjjr
 
-Only one so far - please feel free to put your hand up!
+please feel free to put your hand up!
