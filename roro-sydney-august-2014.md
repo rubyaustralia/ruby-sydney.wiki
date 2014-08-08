@@ -8,4 +8,7 @@ Jack Watson-Hamblin - The Long Title: "Your Blueprint To Sharing And Testing Rub
 ### Lightning Talks - 5 minutes each
 Rob Sharp - Plays Well With Others: A Beginners Guide to Contributing Open Source Code - [@sharponium](https://twitter.com/sharponium)
 
+Jack Jiang - the next big thing: bringing people together.
+https://www.facebook.com/jackjjr
+
 Only one so far - please feel free to put your hand up!
