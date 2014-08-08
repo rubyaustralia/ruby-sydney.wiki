@@ -17,6 +17,7 @@
 ## Canberra
 * [Australian Medical Council](http://www.amc.org.au), 5 Rails developers
 * [Fat Zebra](https://www.fatzebra.com.au)
+* [Icelab](http://icelab.com.au)
 * [OPUS Group](http://www.opusgroup.com.au/), 3 Rails developers
 
 ## Melbourne
@@ -32,6 +33,7 @@
 * [Flippa](https://flippa.com/)
 * [Hooroo](https://hooroo.com/), Owned by Qantas
 * [IBSA](http://www.ibsa.com.au)
+* [Icelab](http://icelab.com.au)
 * [Impact Data](https://mysquawkbox.com/)
 * [Inspire9](http://development.inspire9.com)
 * [Locomote](http://www.locomote.com.au/)
