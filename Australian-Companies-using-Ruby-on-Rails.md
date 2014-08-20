@@ -30,6 +30,7 @@
 * [Classified Ad Ventures] (www.classifiedadventures.com/)
 * [Dius](http://dius.com.au/)
 * [Envato](http://envato.com), About 40ish Rails/other devs across 3 product teams
+* [Ferocia](http://ferocia.com.au)
 * [Flippa](https://flippa.com/)
 * [Hooroo](https://hooroo.com/), Owned by Qantas
 * [IBSA](http://www.ibsa.com.au)
