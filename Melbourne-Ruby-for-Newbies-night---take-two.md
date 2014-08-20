@@ -10,3 +10,4 @@ If you'd like to give a lightning talk, please volunteer your name beside the su
 * Databases: a primer
 * So I've been to Installfest or Rails girls what next?
 * How to learn - top tips for teaching yourself to code
+* Error Driven Development - Natasha Postolovski ([@npostolovski](http://twitter.com/npostolovski)
