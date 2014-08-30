@@ -1,3 +1,7 @@
+Next Meetup
+
+Taylor Luk - Building Fast & Slick Hybrid App in RubyMotion [@taylor_luk](http://twitter.com/taylor_luk)
+
 ## Tuesday, 8 July 2014 from 6:30 (for 7pm) @ [King St Brewhouse](http://kingstbrewhouse.com.au/contact/).
 
 ### Presentations - 15 minutes each
@@ -6,7 +10,7 @@ Keith Pitty - The Only Way to Test - [@keithpitty](https://twitter.com/keithpitt
 
 Ryan Bigg - Using POROs to test ideas - [@ryanbigg](https://twitter.com/ryanbigg)
 
-Taylor Luk - Building Fast & Slick Hybrid App in RubyMotion [@taylor_luk](http://twitter.com/taylor_luk)
+
 
 ### Lightning Talks - 5 minutes each
 
