@@ -1,6 +1,7 @@
 Tuesday, 9 September 2014 from 6:30 (for 7pm start) @ King St Brewhouse.
 
 **Presentations - 15 minutes each**
+
 Polymer web components - [@coderdan](https://twitter.com/coderdan)
 
 **Lightning Talks - 5 minutes each**
