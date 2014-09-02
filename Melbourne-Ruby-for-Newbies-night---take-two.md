@@ -9,6 +9,6 @@ If you'd like to give a lightning talk, please volunteer your name beside the su
 * (Top) 5 Gems that will change your newbie life
 * Databases: a primer
 * So I've been to Installfest or Rails girls what next?
-* How to learn - top tips for teaching yourself to code
+* How to learn - top tips for teaching yourself to code ([@quamen](http://twitter.com/quamen))
 * Error Driven Development - Natasha Postolovski ([@npostolovski](http://twitter.com/npostolovski))
 * Learning by Doing: The stuff I learnt by screwing up - Darcy Laycock ([@sutto](https://twitter.com/Sutto))
