@@ -10,4 +10,4 @@ Docker + Elixir + Websockets - [@suranyami](https://twitter.com/suranyami)
 
 **Lightning Talks - 5 minutes each**
 
-Please feel free to put your hand up!
+The zen of Lotus Framework - [@joneslee85](https://twitter.com/joneslee85)
