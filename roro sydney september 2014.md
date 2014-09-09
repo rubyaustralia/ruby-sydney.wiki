@@ -9,3 +9,4 @@ Problems when Multiple Things Use a Database at the Same Time - [@damncabbage](h
 **Lightning Talks - 5 minutes each**
 
 Why should you give Lotus a go - [@joneslee85](https://twitter.com/joneslee85)
+Rails 4.2 seems Adequate - [@lgarvey](https://twitter.com/lgarvey)
