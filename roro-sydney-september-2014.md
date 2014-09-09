@@ -8,4 +8,4 @@ Problems when Multiple Things Use a Database at the Same Time - [@damncabbage](h
 
 **Lightning Talks - 5 minutes each**
 
-The zen of Lotus Framework - [@joneslee85](https://twitter.com/joneslee85)
+Why should you give Lotus a go - [@joneslee85](https://twitter.com/joneslee85)
