@@ -5,6 +5,7 @@
 * [Connexion Systems](http://connexion.com.au), 2 or 3 rails developers
 * [eChannel Search](http://www.e-channel.com.au), a few rails developers
 * [Free Range Future](http://freerangefuture.com), a few rails developers
+* [Good Dog Design](http://www.gooddogdesign.com), 4 Rails developers
 * [Katalyst](http://katalyst.com.au)
 * [SeaLink](http://www.sealink.com.au), 5 Rails developers
 * [Shifty Jelly](http://blog.shiftyjelly.com/about)
