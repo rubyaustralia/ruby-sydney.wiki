@@ -12,3 +12,4 @@ If you'd like to give a lightning talk, please volunteer your name beside the su
 * How to learn - top tips for teaching yourself to code ([@quamen](http://twitter.com/quamen) or if this is deemed too similar to @sutto I'll talk to any topic that needs it, maybe 'inject is for wizards and other enumerables')
 * Error Driven Development - Natasha Postolovski ([@npostolovski](http://twitter.com/npostolovski))
 * Learning by Doing: The stuff I learnt by screwing up - Darcy Laycock ([@sutto](https://twitter.com/Sutto))
+* Looking back on what I learned during my first year of coding - Rhiana ([@rhianaheath](https://twitter.com/RhianaHeath)) (Won't necessarily be all about code, mostly about the experience and challenges of changing career, so I think will be different enough from the other talks) 
