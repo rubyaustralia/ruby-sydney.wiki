@@ -1,3 +1,4 @@
+* **[[rorosyd November 2014|rorosyd-November-2014-Rails-Girls-Edition]]**
 * **[[rorosyd October 2014|rorosyd-October-2014]]**
 * **[[rorosyd September 2014|roro-sydney-september-2014]]**
 * **[[rorosyd August 2014|roro-sydney-august-2014]]**
@@ -11,3 +12,4 @@
 * [[Rails buglist|bug list]]
 * [[Get a Mentor / Be a Mentor|mentoring]] ([[Available Mentors]])
 * [[tips for giving a talk]]
+
