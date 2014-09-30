@@ -1,0 +1,1 @@
+An exciting night of talks from the Sydney Rails Girls community.
