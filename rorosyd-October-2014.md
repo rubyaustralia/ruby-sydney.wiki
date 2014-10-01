@@ -2,7 +2,7 @@ Tuesday, 14 October 2014 from 6:30 (for 7pm start) @ King St Brewhouse.
 
 **Presentations - 15 minutes each**
 * Docker - [@lachie](https://twitter.com/lachie)
-* How to write a commit message - [@carlwoodward](https://twitter.com/carlwoodward)
+* How to write a commit message - [@cjwoodward](https://twitter.com/cjwoodward)
 
 **Lightning Talks - 5 minutes each**
 
