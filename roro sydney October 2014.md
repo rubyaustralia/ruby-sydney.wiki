@@ -8,4 +8,4 @@ Tuesday, 14 October 2014 from 6:30 (for 7pm start) @ King St Brewhouse.
 **Lightning Talks - 5 minutes each**
 
 * How to write a commit message - [@cjwoodward](https://twitter.com/cjwoodward)
-* A whirlwind tour to ActiveJob - [@cjoneslee85](https://twitter.com/joneslee85)
+* A whirlwind tour to ActiveJob - [@joneslee85](https://twitter.com/joneslee85)
