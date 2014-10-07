@@ -14,3 +14,4 @@ If you'd like to give a lightning talk, please volunteer your name beside the su
 * Start Testing, Today! - Natasha Postolovski ([@npostolovski](http://twitter.com/npostolovski))
 * Learning by Doing: The stuff I learnt by screwing up - Darcy Laycock ([@sutto](https://twitter.com/Sutto))
 * Looking back on what I learned during my first year of coding - Rhiana ([@rhianaheath](https://twitter.com/RhianaHeath)) (Won't necessarily be all about code, mostly about the experience and challenges of changing career, so I think will be different enough from the other talks) 
+* The hardest code I now understand - Jared ([@JaredShay])
