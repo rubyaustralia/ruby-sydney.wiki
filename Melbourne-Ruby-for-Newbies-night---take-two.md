@@ -11,6 +11,6 @@ If you'd like to give a lightning talk, please volunteer your name beside the su
 * So I've been to Installfest or Rails girls what next?
 * How to learn - top tips for teaching yourself to code 
 * 'inject is for wizards and other enumerables' - [@quamen](http://twitter.com/quamen)
-* Error Driven Development - Natasha Postolovski ([@npostolovski](http://twitter.com/npostolovski))
+* Learning to Love Testing - Natasha Postolovski ([@npostolovski](http://twitter.com/npostolovski))
 * Learning by Doing: The stuff I learnt by screwing up - Darcy Laycock ([@sutto](https://twitter.com/Sutto))
 * Looking back on what I learned during my first year of coding - Rhiana ([@rhianaheath](https://twitter.com/RhianaHeath)) (Won't necessarily be all about code, mostly about the experience and challenges of changing career, so I think will be different enough from the other talks) 
