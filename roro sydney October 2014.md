@@ -9,3 +9,4 @@ Tuesday, 14 October 2014 from 6:30 (for 7pm start) @ King St Brewhouse.
 
 * How to write a commit message - [@cjwoodward](https://twitter.com/cjwoodward)
 * A whirlwind tour to ActiveJob - [@joneslee85](https://twitter.com/joneslee85)
+* Big Data Analytics with Rails, Elasticsearch and Hadooop - [@cvhoang](https://twitter.com/cvhoang)
