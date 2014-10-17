@@ -11,5 +11,5 @@
 * [[Rails buglist|bug list]]
 * [[Get a Mentor / Be a Mentor|mentoring]] ([[Available Mentors]])
 * [[tips for giving a talk]]
-* **[[Talk Videos]]**
+* **[[rorosyd presentation videos]]**
 
