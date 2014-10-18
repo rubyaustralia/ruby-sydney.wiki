@@ -1,5 +1,5 @@
 ## Adelaide
-* [Adelaide University](http://www.adelaide.edu.au), a few rails developers
+* [Adelaide University](http://www.adelaide.edu.au), 10-15 rails developers
 * [App Majik](http://appmajik.com)
 * [Clintel](http://www.clintel.com.au)
 * [Connexion Systems](http://connexion.com.au), 2 or 3 rails developers
