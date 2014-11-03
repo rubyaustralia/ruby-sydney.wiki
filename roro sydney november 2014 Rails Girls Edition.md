@@ -8,5 +8,7 @@ Tuesday, 11 November 2014 from 6:30 (for 7pm start) @ King St Brewhouse.
 
 * Improving gender diversity in your workforce - [@cathjones0](https://twitter.com/cathjones0)
 
+* Performance Tips for Apps - [@clairettran](https://twitter.com/clairettran)
+
 **Lightning Talks - 5 minutes each**
 
