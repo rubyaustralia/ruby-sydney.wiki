@@ -1,3 +1,4 @@
+* **[[rorosyd December 2014|roro-sydney-december-2014]]**
 * **[[rorosyd November 2014 - Rails-Girls-Edition|roro-sydney-November-2014-Rails-Girls-Edition]]**
 * **[[rorosyd October 2014|roro-sydney-October-2014]]**
 * **[[rorosyd September 2014|roro-sydney-september-2014]]**
