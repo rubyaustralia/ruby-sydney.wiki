@@ -52,6 +52,7 @@
 
 ## Perth
 * [Brown Beagle Software](http://brownbeagle.com.au)
+* [BirdBrain Logic](https://www.birdbrain.com.au)
 * [Finely Sliced](http://finelysliced.com.au)
 * [MadPilot Productions](http://www.madpilot.com.au)
 * [Pin Payments](https://pin.net.au)
