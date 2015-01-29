@@ -43,4 +43,6 @@ If you're open to being a mentor, add your name below. Just to make it a bit mor
 | [http://jsf.io Jared Fraser] || London (remote) || Mornings, some evenings || Yes || Yes || &nbsp; || Ruby, Rails, SQL, Git, Agile, Testing, JS, CSS || &nbsp; || Via [https://twitter.com/modsognir twitter] or email (dev@jsf.io)
 |-
 | [http://notahat.com Pete Yandell] || Melbourne || Weekends, possibly evenings || Yes || Yes || &nbsp; || Ruby, Rails, architecture, scaling, startups || Happy to mentor beginners, e.g. folks from Railsgirls, General Assemb.ly || Via [https://twitter.com/notahat] or email pete@notahat.com 
+|-
+| [http://garethtownsend.info Gareth Townsend] || Melbourne || Weekends, possibly evenings || Yes || Yes || &nbsp; || Ruby, Rails, Testing, Agile || &nbsp; || Via [https://twitter.com/quamen] or email gareth.townsend@me.com 
 ||}
