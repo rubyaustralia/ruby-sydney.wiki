@@ -3,7 +3,7 @@
 * [App Majik](http://appmajik.com)
 * [Clintel](http://www.clintel.com.au)
 * [Connexion Systems](http://connexion.com.au), 2 or 3 rails developers
-* [eChannel Search](http://www.e-channel.com.au), a few rails developers
+* [Dynamic Creative](http://www.dynamiccreative.com), a few rails developers (previously e-channel)
 * [Free Range Future](http://freerangefuture.com), a few rails developers
 * [Good Dog Design](http://www.gooddogdesign.com), 4 Rails developers
 * [Katalyst](http://katalyst.com.au)
