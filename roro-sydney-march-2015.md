@@ -13,4 +13,6 @@ We're still looking for more so -> https://github.com/rails-oceania/roro/milesto
 
 **Lightning Talks - 5 minutes each**
 
-None as yet, so jump in at: https://github.com/rails-oceania/roro/milestones/rorosyd-march-2015
+* Debugging ruby network requests with chrome devtools  - Max B [@gingermusketeer](https://twitter.com/gingermusketeer)
+
+We're still looking for more so -> https://github.com/rails-oceania/roro/milestones/rorosyd-march-2015
