@@ -8,8 +8,7 @@ Our sponsor this month is the wonderful [LookAhead Search](http://www.lookahead.
 
 * Lotus Framework - a perfect choice for backend API: Trung Lee [@joneslee85](http://twitter.com/joneslee85)
 * EventMachine with ssl/TLS - Mark T [@paradisaeidae](https://twitter.com/paradisaeidae)
-
-We're still looking for more so -> https://github.com/rails-oceania/roro/milestones/rorosyd-march-2015
+• The Full Monty Hall - My Bad Livecoding Skills Exposed - James Sadler [@freshtonic](https://twitter.com/freshtonic)
 
 **Lightning Talks - 5 minutes each**
 
