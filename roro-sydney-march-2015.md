@@ -14,5 +14,3 @@ Our sponsor this month is the wonderful [LookAhead Search](http://www.lookahead.
 
 * Debugging ruby network requests with chrome devtools  - Max B [@gingermusketeer](https://twitter.com/gingermusketeer)
 * Profiling rails apps with the x-ray-machine - Nick Nemshilov - [@nemshilov](https://twitter.com/nemshilov)
-
-We're still looking for more so -> https://github.com/rails-oceania/roro/milestones/rorosyd-march-2015
