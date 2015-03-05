@@ -88,6 +88,7 @@
 * [Search Academy](http://www.searchacademy.com.au)
 * [Sentia](http://sentia.com.au) 
 * [Terem Technologies](http://terem.com.au)
+* [Proxima](http://proxima.io)
 * [TuShare](http://www.tushare.com)
 * [Vodafone](http://www.vodafone.com.au)
 * [YourTutor](http://yourtutor.com.au)
