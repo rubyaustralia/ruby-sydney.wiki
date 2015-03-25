@@ -1,3 +1,4 @@
+* **[[rorosyd April 2015|roro-sydney-april-2015]]**
 * **[[rorosyd March 2015|roro-sydney-march-2015]]**
 * **[[rorosyd February 2015|roro-sydney-february-2015]]**
 * **[[rorosyd December 2014|roro-sydney-december-2014]]**
