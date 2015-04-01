@@ -1,6 +1,7 @@
 ## Tuesday, 14 April 2014 from 6:30 (for 7pm start) @ King St Brewhouse.
 
 **Presentations - 15 minutes each**
-* Disentangle a new fangled image mangler - [glasnt](https://twitter.com/glasnt)
+* Disentangle a new fangled image mangler - [@glasnt](https://twitter.com/glasnt)
+* A (hagiographical) history of object relational mapping - [@maetl](https://twitter.com/maetl)
 
 **Lightning Talks - 5 minutes each**
