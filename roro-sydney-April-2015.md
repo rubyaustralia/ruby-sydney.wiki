@@ -5,3 +5,4 @@
 * A (hagiographical) history of object relational mapping - [@maetl](https://twitter.com/maetl)
 
 **Lightning Talks - 5 minutes each**
+* Debugging ruby network requests with chrome devtools - [@gingermusketeer](https://twitter.com/gingermusketeer)
