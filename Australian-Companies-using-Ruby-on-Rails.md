@@ -73,7 +73,7 @@
 * [Issue](https://issue.by/) 3 Ruby dev, Cloud publishing in Rails, Mobile in Rubymotion
 * [JN Solutions](http://jnsolutions.com.au/)
 * [JobReady](http://www.jobready.com.au)
-* [Kinesis](http://kinesis.org), 3 Rails developers
+* [Kinesis](http://kinesis.org)
 * [Kwela Solutions](http://www.kwelasolutions.com/)
 * [Macquarie University] (http://units.mq.edu.au), 8 rails devs and 3 other internal Rails apps
 * [MarketBoomer](http://www.marketboomer.com.au)
