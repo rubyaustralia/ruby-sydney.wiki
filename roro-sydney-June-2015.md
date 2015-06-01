@@ -1,0 +1,10 @@
+## Tuesday, 9 June 2015 from 6:30 (for 7pm start) @ King St Brewhouse.
+
+We are sponsored this month by the awesome crew [@LookaheadSearch](https://twitter.com/LookaheadSearch)
+
+**Presentations - 15 minutes each**
+
+
+**Lightning Talks - 5 minutes each**
+
+None as yet so jump in!
