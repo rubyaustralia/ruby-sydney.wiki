@@ -6,5 +6,4 @@ We are sponsored this month by the awesome crew [@LookaheadSearch](https://twitt
 
 
 **Lightning Talks - 5 minutes each**
-
-None as yet so jump in!
+* Regex in Ruby - Beginner [@leckylao](https://twitter.com/leckylao)
