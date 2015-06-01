@@ -7,3 +7,5 @@ We are sponsored this month by the awesome crew [@LookaheadSearch](https://twitt
 
 **Lightning Talks - 5 minutes each**
 * Regex in Ruby - Beginner [@leckylao](https://twitter.com/leckylao)
+
+We're looking for more talks so head to the [Issues page](https://github.com/rails-oceania/roro/issues)
