@@ -82,15 +82,16 @@
 * [OneBigSwitch](http://www.onebigswitch.com.au)
 * [Oneflare](http://www.oneflare.com)
 * [OneShift]
+* [OurDeal](http://www.ourdeal.com.au)
+* [Proxima](http://proxima.io)
 * [RateCity.com.au](http://ratecity.com.au)
 * [Red Ant - Sydney Rails development agency](http://redant.com.au)
 * [reinteractive](http://reinteractive.net) 15 Rails devs - Australia wide Rails Dev and Ops
 * [Search Academy](http://www.searchacademy.com.au)
 * [Sentia](http://sentia.com.au) 
 * [Terem Technologies](http://terem.com.au)
-* [Proxima](http://proxima.io)
+* [Trineo](http://trineo.com)
 * [TuShare](http://www.tushare.com)
 * [Vodafone](http://www.vodafone.com.au)
 * [YourTutor](http://yourtutor.com.au)
 * [Zibbet](http://www.zibbet.com)
-* [OurDeal](http://www.ourdeal.com.au)
