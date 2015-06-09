@@ -3,6 +3,7 @@
 We are sponsored this month by the awesome crew [@LookaheadSearch](https://twitter.com/LookaheadSearch)
 
 **Presentations - 15 minutes each**
+* Using Deis to deploy with docker - [@tobyhede](https://twitter.com/@tobyhede)
 
 
 **Lightning Talks - 5 minutes each**
