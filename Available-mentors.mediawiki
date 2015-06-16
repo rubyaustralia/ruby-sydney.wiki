@@ -50,6 +50,6 @@ If you're open to being a mentor, add your name below. Just to make it a bit mor
 | Glen Crawford || Melbourne || Fridays and weekends || Yes || Yes || &nbsp; || Ruby, Rails, RSpec, Git, Architecture || &nbsp; || [https://twitter.com/glencraw4d @glencraw4d] or glencraw4d@gmail.com 
 
 |-
-| [https://twitter.com/jms_ James Ottaway] || Brisbane || Various || Yes || No || &nbsp; || Ruby, Rails, Git, RSpec || &nbsp; || [https://twitter.com/jms_ @jms_] or [mailto:mentoring@james.ottaway.io hello@james.ottaway.io]
+| [https://twitter.com/jms_ James Ottaway] || Brisbane || Various || Yes || No || &nbsp; || Ruby, Rails, Git, RSpec || &nbsp; || [https://twitter.com/jms_ @jms_] or hello@james.ottaway.io
 
 ||}
