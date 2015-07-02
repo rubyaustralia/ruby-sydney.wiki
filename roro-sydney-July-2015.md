@@ -5,7 +5,7 @@ Sponsorship this month is open.
 **Presentations - 15 minutes each**
 * Where Rails Magic Goes Wrong - [@fluffyjack](https://twitter.com/@fluffyjack)
 * App developer as a Web developer - (Hybrid apps with Ionic Framework) - [@sameera207](https://twitter.com/sameera207)
-* Monads in Ruby - [@carlwoodward](https://twitter.com/carlwoodward
+* Monads in Ruby - [@carlwoodward](https://twitter.com/carlwoodward)
 
 
 **Lightning Talks - 5 minutes each**
