@@ -10,6 +10,6 @@ Sponsorship this month is open.
 
 **Lightning Talks - 5 minutes each**
 
-* Why readable tests are important and one trick to set you straight - Dan Draper [@danieldraper](https://twitter.com/danieldraper]
+None yet
 
 We're looking for more talks so head to the [Issues page](https://github.com/rails-oceania/roro/issues)
