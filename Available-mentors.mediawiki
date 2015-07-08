@@ -29,7 +29,7 @@ If you're open to being a mentor, add your name below. Just to make it a bit mor
 |-
 | [http://www.mariovisic.com Mario Visic] || Melbourne || Evenings || Yes || &nbsp; || &nbsp; || Ruby, Rails, JavaScript, HTML, CSS || &nbsp; || Via [https://twitter.com/mariovisic twitter] or at mario@mariovisic.com
 |-
-| [http://keithpitty.com Keith Pitty] || NSW Central Coast (remote is fine) || Evenings || Yes || Yes || &nbsp; || Ruby, Rails, Sinatra, SQL, Git, Agile, Testing || &nbsp; || Via [https://twitter.com/keithpitty twitter] or at keith@keithpitty.com
+| [http://keithpitty.com Keith Pitty] || NSW Central Coast (remote is fine) || Evenings || No || Yes || &nbsp; || Ruby, Rails, Sinatra, SQL, Git, Agile, Testing || &nbsp; || Via [https://twitter.com/keithpitty twitter] or at keith@keithpitty.com
 |-
 | [http://bottledup.net Leonard Garvey] || Sydney (remote is fine) || Evenings some Fridays || Yes || Yes || &nbsp; || Ruby, Rails, Sinatra, SQL, Git, Agile, Testing, Startups, JS, CSS || &nbsp; || Via [https://twitter.com/lgarvey twitter]
 
