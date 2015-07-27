@@ -42,7 +42,6 @@
 * [Lonely Planet](http://www.lonelyplanet.com/) | [LP Tech Blog](http://hackpackers.lonelyplanet.com), 9 Rails developers in Melb, other teams in London + Franklin, TN
 * [MeetLinkShare](http://meetlinkshare.com)
 * [MYOB](http://myob.com.au)
-* [Project Project](http://projectproject.com.au)
 * [RealEstate](http://realestate.com.au)
 * [Redbubble](http://redbubble.com)
 * [SitePoint](http://sitepoint.com/)
