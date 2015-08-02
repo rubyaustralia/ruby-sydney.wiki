@@ -14,6 +14,7 @@
 ## Brisbane
 * [NetEngine](http://www.netengine.com.au), 10 rails developers
 * [Two Red Kites](http://tworedkites.com) A bunch of rails devs
+* [eReserve](http://ereserve.com.au) Educational startup
 
 ## Canberra
 * [Australian Medical Council](http://www.amc.org.au), 5 Rails developers
