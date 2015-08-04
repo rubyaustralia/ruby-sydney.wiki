@@ -3,6 +3,8 @@
 Sponsorship this month is open.
 
 **Presentations - 15 minutes each**
+* WebSocket in Ruby and on Rails - Pros and Cons of ActionCable: Lecky [@lecklao](http://twitter.com/lecklao)
+* Using React with Rails - Shamim [@shamim_j](https://twitter.com/shamim_j)
 
 **Lightning Talks - 5 minutes each**
 
