@@ -63,7 +63,7 @@
 * [ABC Active Memory](https://www.activememory.com/)
 * [AirService](https://www.airservice.com)
 * [AnyPrice.com.au](http://anyprice.com.au)
-* [Blake eLearning](http://dev.blake.com.au/blog/2013/08/06/welcome/)
+* [Blake eLearning](http://dev.blake.com.au)
 * [Brand New Media](http://www.brandnewmedia.com.au)
 * [Bulletproof](http://bulletproof.net.au)
 * [Fairfax](http://www.fairfaxmedia.com.au)
