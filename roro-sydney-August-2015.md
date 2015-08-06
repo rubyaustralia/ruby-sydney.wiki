@@ -7,7 +7,7 @@ Sponsorship this month is open.
 * Using React with Rails - Shamim [@shamim_j](https://twitter.com/shamim_j)
 
 **Lightning Talks - 5 minutes each**
-* How to unslow your rails dev server in 5 mins or less: Nikolay [@madrabbit](https://twitter.com/madrabbit)
+* How to unslow your rails dev server in 5 mins or less: Nikolay [@nemshilov](https://twitter.com/nemshilov)
 
 
 We're looking for more talks so head to the [Issues page](https://github.com/rails-oceania/roro/issues)
