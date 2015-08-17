@@ -16,6 +16,9 @@
 * [Two Red Kites](http://tworedkites.com) A bunch of rails devs
 * [eReserve](http://ereserve.com.au) Educational startup
 
+## Gold Coast
+* [LiteracyPlanet](http://www.literacyplanet.com), 1 rails developer
+
 ## Canberra
 * [Australian Medical Council](http://www.amc.org.au), 5 Rails developers
 * [Fat Zebra](https://www.fatzebra.com.au)
