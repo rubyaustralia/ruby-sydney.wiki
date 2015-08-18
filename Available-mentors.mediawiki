@@ -3,7 +3,7 @@ If you're open to being a mentor, add your name below. Just to make it a bit mor
 {| 
 ! Name !! Location !! Availability !! Free !! Paid !! Swap !! Have !! Want !! Contact
 |- 
-| [https://onlinedevschool.com] || Central Timezone || Daytime || No || Yes || &nbsp; || Ruby, Rails, Testing, Javascript, Coffeescript, HTML/CSS || &nbsp; || Via [https://onlinedevschool.com OnlineDevSchool] or email (hello@onlinedevschool.com).
+| [https://onlinedevschool.com Jim OKelly] || Central Timezone || Daytime || No || Yes || &nbsp; || Ruby, Rails, Testing, Javascript, Coffeescript, HTML/CSS || &nbsp; || Via [https://onlinedevschool.com Online Dev School] or email (hello@onlinedevschool.com).
 |- 
 | [http://freelancing-gods.com Pat Allan] || Melbourne || &nbsp; || Yes || Yes || &nbsp; || Ruby, Rails, Testing, Sphinx || &nbsp; || Via [http://twitter.com/pat twitter] or email (pat at my domain dot com).
 |- 
