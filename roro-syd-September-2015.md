@@ -3,7 +3,7 @@
 Sponsorship this month is open.
 
 **Presentations - 15 minutes each**
-* Building decentralised clusters with Ruby and Serf: Jason Langenauer [@jasonl](https://twitter.com/jasonl)
+* Building decentralised clusters with Ruby and Serf: Jason Langenauer [@ataraxite](https://twitter.com/ataraxite)
 
 **Lightning Talks - 5 minutes each**
 * Composition: Rob Howard [@damncabbage](https://twitter.com/damncabbage)
