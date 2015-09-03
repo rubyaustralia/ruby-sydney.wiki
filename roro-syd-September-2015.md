@@ -1,6 +1,6 @@
 ## Tuesday, 8 September 2015 from 6:30 (for 7pm start) @ King St Brewhouse.
 
-Sponsorship this month is open.
+Big thanks to the awesome crew [@LookaheadSearch](https://twitter.com/LookaheadSearch) for sponsoring RoRO this month.
 
 **Presentations - 15 minutes each**
 * Building decentralised clusters with Ruby and Serf: Jason Langenauer [@ataraxite](https://twitter.com/ataraxite)
