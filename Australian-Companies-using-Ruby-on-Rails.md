@@ -20,6 +20,7 @@
 
 ## Gold Coast
 * [LiteracyPlanet](http://www.literacyplanet.com), 1 rails developer
+* [LocalSearch](http://www.localsearch.com.au), 6 rails developers
 
 ## Canberra
 * [Australian Medical Council](http://www.amc.org.au), 5 Rails developers
