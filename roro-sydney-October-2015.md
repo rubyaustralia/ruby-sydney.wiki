@@ -1,4 +1,4 @@
-## Tuesday, 12 October 2015 from 6:30 (for 7pm start) @ King St Brewhouse.
+## Tuesday, 13 October 2015 from 6:30 (for 7pm start) @ King St Brewhouse.
 
 **Presentations - 15 minutes each**
 
