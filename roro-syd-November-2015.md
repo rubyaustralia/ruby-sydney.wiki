@@ -3,7 +3,7 @@
 **Presentations - 15 minutes each**
 
 * The bare minimum developers should know about SEO - Joss Paling [@joshuapaling](https://twitter.com/joshuapaling)
-* Hopscotch: simplifying complex business logic - Garrett Heinlen [@GoGoGarrett])https://twitter.com/GoGoGarrett)
+* Hopscotch: simplifying complex business logic - Garrett Heinlen [@GoGoGarrett](https://twitter.com/GoGoGarrett)
 * RSpec and Rails without `rspec-rails` - Jon Rowe [@JonRowe](https://twitter.com/jonrowe)
 
 **Lightning Talks - 5 minutes each**
