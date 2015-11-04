@@ -8,4 +8,6 @@
 
 **Lightning Talks - 5 minutes each**
 
+* RuboCop: Automatic code style checking for Ruby - Andrew Grim [@agrimm](https://twitter.com/agrimm)
+
 We're looking for more talks so head to the [Issues page](https://github.com/rails-oceania/roro/issues)
