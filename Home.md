@@ -1,3 +1,5 @@
+Welcome! If you're wanting to request or submit a presentation for RoRO meetup, head on over to the [Issues page](https://github.com/rails-oceania/roro/issues)
+
 * **[[rorosyd November 2015|roro-sydney-november-2015]]**
 * **[[rorosyd October 2015|roro-sydney-october-2015]]**
 * **[[rorosyd September 2015|roro-sydney-september-2015]]**
