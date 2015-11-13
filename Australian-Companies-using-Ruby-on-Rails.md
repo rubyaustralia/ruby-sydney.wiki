@@ -31,6 +31,7 @@
 * [OPUS Group](http://www.opusgroup.com.au/), 3 Rails developers
 
 ## Melbourne
+* [ProduceRun](http://www.producerun.com/), ProduceRun
 * [Aconex](http://www.aconex.com/), bitcontender 
 * [Allori](http://allori.com.au), 3.4 Rails developers
 * [BikeExchange] (http://www.bikeexchange.com.au/)
