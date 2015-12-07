@@ -9,4 +9,6 @@ This month we are sponsored by the awesome [@LookaheadSearch](https://twitter.co
 
 **Lightning Talks - 5 minutes each**
 
+* CORS in APIs with Rails 4 - Wu Qing [@wiserfirst](https://twitter.com/wiserfirst)
+
 We're looking for more talks so head to the [Issues page](https://github.com/rails-oceania/roro/issues)
