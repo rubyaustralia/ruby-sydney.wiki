@@ -55,7 +55,6 @@
 * [LIFX](https://www.lifx.com/)
 * [Locomote](http://www.locomote.com.au/)
 * [Lonely Planet](http://www.lonelyplanet.com/) | [LP Tech Blog](http://hackpackers.lonelyplanet.com), 9 Rails developers in Melb, other teams in London + Franklin, TN
-* [MeetLinkShare](http://meetlinkshare.com)
 * [MYOB](http://myob.com.au)
 * [RealEstate](http://realestate.com.au)
 * [Redbubble](http://redbubble.com)
@@ -76,7 +75,6 @@
 * [ABC Shop](https://shop.abc.net.au/)
 * [ABC Active Memory](https://www.activememory.com/)
 * [AirService](https://www.airservice.com)
-* [AnyPrice.com.au](http://anyprice.com.au)
 * [Blake eLearning](http://dev.blake.com.au)
 * [Brand New Media](http://www.brandnewmedia.com.au)
 * [Bulletproof](http://bulletproof.net.au)
@@ -90,9 +88,9 @@
 * [Kinesis](http://kinesis.org)
 * [Kwela Solutions](http://www.kwelasolutions.com/)
 * [Macquarie University] (http://units.mq.edu.au), 8 rails devs and 3 other internal Rails apps
-* [MarketBoomer](http://www.marketboomer.com.au)
-* [Ninefold](http://ninefold.com/)
+* [MarketBoomer](http://www.marketboomer.com.au), 8 devs all Rails
 * [MoZo](http://www.mozo.com.au)
+* [Ninefold](http://ninefold.com/)
 * [OneBigSwitch](http://www.onebigswitch.com.au)
 * [Oneflare](http://www.oneflare.com)
 * [OneShift]
