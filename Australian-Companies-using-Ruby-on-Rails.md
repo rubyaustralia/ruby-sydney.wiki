@@ -37,6 +37,7 @@
 * [BikeExchange] (http://www.bikeexchange.com.au/)
 * [BlocksGlobal](http://www.blocksglobal.com)
 * [Cogent](http://www.cogent.co/)
+* [CoinJar](http://www.coinjar.com/)
 * [CultureAmp](http://www.cultureamp.com/)
 * [Classified Ad Ventures] (www.classifiedadventures.com/)
 * [DiUS](http://dius.com.au/) (offices in Melbourne and Sydney)
