@@ -19,6 +19,7 @@
 * [Two Red Kites](http://tworedkites.com) A bunch of rails devs
 * [YourTutor](http://yourtutor.com.au) a couple of remote rails devs.
 * [MEDrefer](https://www.medrefer.com.au/)
+* [Tappr](https://www.mytappr.com/)
 
 ## Gold Coast
 * [LiteracyPlanet](http://www.literacyplanet.com), 1 rails developer
