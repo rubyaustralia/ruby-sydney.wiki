@@ -45,6 +45,7 @@
 * [Envato](http://envato.com), About 40ish Rails/other devs across 3 product teams
 * [Ferocia](http://ferocia.com.au)
 * [Flippa](https://flippa.com/)
+* [GreenSync](http://www.greensync.com.au/)
 * [Hardhat](http://hardhat.com.au/)
 * [Hooroo](https://hooroo.com/), Owned by Qantas
 * [IBSA](http://www.ibsa.com.au)
