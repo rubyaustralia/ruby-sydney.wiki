@@ -49,6 +49,7 @@
 * [Icelab](http://icelab.com.au)
 * [Impact Data](https://mysquawkbox.com/)
 * [Inspire9](http://development.inspire9.com)
+* [LIFX](https://www.lifx.com/)
 * [Locomote](http://www.locomote.com.au/)
 * [Lonely Planet](http://www.lonelyplanet.com/) | [LP Tech Blog](http://hackpackers.lonelyplanet.com), 9 Rails developers in Melb, other teams in London + Franklin, TN
 * [MeetLinkShare](http://meetlinkshare.com)
