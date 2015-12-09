@@ -52,7 +52,6 @@
 * [Inspire9](http://development.inspire9.com)
 * [LIFX](https://www.lifx.com/)
 * [Locomote](http://www.locomote.com.au/)
-* [Lonely Planet](http://www.lonelyplanet.com/) | [LP Tech Blog](http://hackpackers.lonelyplanet.com), 9 Rails developers in Melb, other teams in London + Franklin, TN
 * [Marketplacer] (http://www.marketplacer.com/)
 * [MYOB](http://myob.com.au)
 * [ProduceRun](http://www.producerun.com/), ProduceRun
