@@ -82,6 +82,7 @@
 * [FrontFoot](http://frontfoot.com.au)
 * [Fujitsu Australia Software Technology](http://fastware.com.au/)
 * [GetVero](https://www.getvero.com/)
+* [Givv](http://givvkiosk.com/)
 * [InvestmentLink/CashDeck](http://investmentlink.com.au) 2 Ruby/Rails devs
 * [Issue](https://issue.by/) 3 Ruby dev, Cloud publishing in Rails, Mobile in Rubymotion
 * [JN Solutions](http://jnsolutions.com.au/)
