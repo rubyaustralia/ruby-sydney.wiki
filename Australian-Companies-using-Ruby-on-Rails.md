@@ -33,7 +33,7 @@
 
 ## Melbourne
 * [ProduceRun](http://www.producerun.com/), ProduceRun
-* [Aconex](http://www.aconex.com/), bitcontender 
+* [Aconex](http://www.aconex.com/), BidContender 
 * [Allori](http://allori.com.au), 3.4 Rails developers
 * [BikeExchange] (http://www.bikeexchange.com.au/)
 * [BlocksGlobal](http://www.blocksglobal.com)
