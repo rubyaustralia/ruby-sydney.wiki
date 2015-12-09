@@ -9,7 +9,6 @@
 * [Katalyst](http://katalyst.com.au)
 * [SeaLink](http://www.sealink.com.au), 5 Rails developers
 * [Shifty Jelly](http://blog.shiftyjelly.com/about)
-* [VinoMofo](https://vinomofo.com)
 
 ## Brisbane
 * [Ennova] (http://ennova.com.au/)
@@ -62,6 +61,7 @@
 * [The Conversation](http://theconversation.com), 4 Rails developers
 * [Trikeapps](http://trikeapps.com/)
 * [Zendesk](http://www.zendesk.com)
+* [VinoMofo](https://vinomofo.com)
 
 ## Perth
 * [Brown Beagle Software](http://brownbeagle.com.au)
