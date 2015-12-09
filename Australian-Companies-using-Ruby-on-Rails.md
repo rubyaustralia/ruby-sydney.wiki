@@ -31,10 +31,9 @@
 * [OPUS Group](http://www.opusgroup.com.au/), 3 Rails developers
 
 ## Melbourne
-* [ProduceRun](http://www.producerun.com/), ProduceRun
+
 * [Aconex](http://www.aconex.com/), BidContender 
 * [Allori](http://allori.com.au), 3.4 Rails developers
-* [BikeExchange] (http://www.bikeexchange.com.au/)
 * [BlocksGlobal](http://www.blocksglobal.com)
 * [Cogent](http://www.cogent.co/)
 * [CoinJar](http://www.coinjar.com/)
@@ -54,7 +53,9 @@
 * [LIFX](https://www.lifx.com/)
 * [Locomote](http://www.locomote.com.au/)
 * [Lonely Planet](http://www.lonelyplanet.com/) | [LP Tech Blog](http://hackpackers.lonelyplanet.com), 9 Rails developers in Melb, other teams in London + Franklin, TN
+* [Marketplacer] (http://www.marketplacer.com/)
 * [MYOB](http://myob.com.au)
+* [ProduceRun](http://www.producerun.com/), ProduceRun
 * [RealEstate](http://realestate.com.au)
 * [Redbubble](http://redbubble.com)
 * [SitePoint](http://sitepoint.com/)
