@@ -56,7 +56,7 @@
 * [MYOB](http://myob.com.au)
 * [ProduceRun](http://www.producerun.com/), ProduceRun
 * [RealEstate](http://realestate.com.au)
-* [Redbubble](http://redbubble.com)
+* [Redbubble](http://redbubble.com), 20+ Rails devs [Apply here](http://grnh.se/dt0mq7)
 * [SitePoint](http://sitepoint.com/)
 * [The Conversation](http://theconversation.com), 4 Rails developers
 * [Trikeapps](http://trikeapps.com/)
