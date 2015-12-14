@@ -105,7 +105,7 @@
 * [Sentia](http://sentia.com.au) 
 * [Terem Technologies](http://terem.com.au)
 * [Trineo](http://trineo.com)
-* [TuShare](http://www.tushare.com)
+* [TuShare](http://www.tushare.com) - Now Closed
 * [Vodafone](http://www.vodafone.com.au)
 * [YourTutor](http://yourtutor.com.au)
 * [Zibbet](http://www.zibbet.com)
