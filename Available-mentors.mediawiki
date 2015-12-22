@@ -51,6 +51,6 @@ If you're open to being a mentor, add your name below. Just to make it a bit mor
 | [https://twitter.com/jms_ James Ottaway] || Brisbane || Various || Yes || No || &nbsp; || Ruby, Rails, Git, RSpec || &nbsp; || [https://twitter.com/jms_ @jms_] or hello@james.ottaway.io
 
 |- 
-| [https://github.com/AndriySand Andriy Samokhin] || Ukraine, Donetsk || Daytime, 7 days a week || Yes || Yes || &nbsp; || Ruby, Rails, Testing, Javascript, Jquery, Ajax || &nbsp; || Via  email (australize@i.ua).
+| [https://github.com/AndriySand Andriy Samokhin] || Ukraine, Donetsk || Daytime, 7 days a week || Yes || Yes || &nbsp; || Ruby, Rails, Testing, Javascript, Jquery, Ajax || &nbsp; || Via  email (australize@i.ua) or skype andrey.sanders.
 
 ||}
