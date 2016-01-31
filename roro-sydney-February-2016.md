@@ -2,13 +2,12 @@
 
 **Presentations - 15 minutes each**
 
-*Transitor: A PORO state machine in the spirit of Pundit! - [@coderdan](http://twitter.com/coderdan)
+* Transitor: A PORO state machine in the spirit of Pundit! - [@coderdan](http://twitter.com/coderdan)
 
 **Lightning Talks - 5 minutes each**
 
-*DGraph - Graph Database serving GraphQL - [@manishrjain](http://twitter.com/manishrjain)
-
-*Sorting Algorithms in Ruby - [@jessicace](http://twitter.com/jessicace)
+* DGraph - Graph Database serving GraphQL - [@manishrjain](http://twitter.com/manishrjain)
+* Sorting Algorithms in Ruby - [@jessicace](http://twitter.com/jessicace)
 
 
 
