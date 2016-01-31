@@ -7,6 +7,7 @@
 **Lightning Talks - 5 minutes each**
 
 *DGraph - Graph Database serving GraphQL - [@manishrjain](http://twitter.com/manishrjain)
+
 *Sorting Algorithms in Ruby - [@jessicace](http://twitter.com/jessicace)
 
 
