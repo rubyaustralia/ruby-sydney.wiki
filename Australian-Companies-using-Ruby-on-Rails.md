@@ -71,6 +71,7 @@
 * [MadPilot Productions](http://www.madpilot.com.au)
 * [Pin Payments](https://pin.net.au)
 * [The Frontier Group](http://www.thefrontiergroup.com.au)
+* [Appbot](https://appbot.co)
 
 ## Sydney
 * [ABC Shop](https://shop.abc.net.au/)
