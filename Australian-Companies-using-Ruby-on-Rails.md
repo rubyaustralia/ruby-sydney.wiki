@@ -30,6 +30,7 @@
 * [Fat Zebra](https://www.fatzebra.com.au)
 * [Icelab](http://icelab.com.au)
 * [OPUS Group](http://www.opusgroup.com.au/), 3 Rails developers
+* [Digital Transformation Office](https://www.dto.gov.au/)
 
 ## Melbourne
 
@@ -111,3 +112,4 @@
 * [Vodafone](http://www.vodafone.com.au)
 * [YourTutor](http://yourtutor.com.au)
 * [Zibbet](http://www.zibbet.com)
+* [Digital Transformation Office](https://www.dto.gov.au/)
