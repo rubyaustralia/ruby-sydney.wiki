@@ -20,7 +20,7 @@
 * [MEDrefer](https://www.medrefer.com.au/)
 * [Tappr](https://www.mytappr.com/)
 * [UrbisPro](http://www.urbispro.com.au) . Mapping and governement information for Land Surveyors. 
-* [UNITYAID](https://www.unityaid.com) - Crowdfunding Platform.
+* [Unityaid](https://www.unityaid.com) - Crowdfunding Platform.
 
 ## Gold Coast
 * [LiteracyPlanet](http://www.literacyplanet.com), 1 rails developer
