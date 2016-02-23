@@ -98,7 +98,7 @@
 * [MoZo](http://www.mozo.com.au)
 * [Ninefold](http://ninefold.com/)
 * [OneBigSwitch](http://www.onebigswitch.com.au)
-* [Oneflare](http://www.oneflare.com)
+* [Oneflare](https://www.oneflare.com.au)
 * [OneShift]
 * [OurDeal](http://www.ourdeal.com.au)
 * [Proxima](http://proxima.io)
