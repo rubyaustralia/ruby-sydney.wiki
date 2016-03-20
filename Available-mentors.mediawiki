@@ -53,4 +53,7 @@ If you're open to being a mentor, add your name below. Just to make it a bit mor
 |- 
 | [https://github.com/AndriySand Andriy Samokhin] || Ukraine, Donetsk || Daytime, 7 days a week || Yes || Yes || &nbsp; || Ruby, Rails, Testing, Javascript, Jquery, Ajax || &nbsp; || Via  email (australize@i.ua) or skype andrey.sanders.
 
+|- 
+| [https://github.com/ZimbiX Brendan Weibrecht] || Melbourne || Some weeknights, some weekends || Yes || Yes || Yes || Linux, Ruby, Rails, Git, HAML/Slim, CoffeeScript, Sass, HTML, CSS, JavaScript, jQuery, UI/UX || Elixir, Node, Haskell, Scala, Rust || [@ZimbiX](https://twitter.com/ZimbiX) or email brendan@weibrecht.net.au
+
 ||}
