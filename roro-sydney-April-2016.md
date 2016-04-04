@@ -7,7 +7,6 @@ Our sponsors this month, you guessed it! The awesome crew [@LookaheadSearch](htt
 **Presentations -  something a little different this month**
 
 * Event Sourcing, Part 2 - Sebastian von Conrad :: [@vonconrad](https://twitter.com/vonconrad) 
-
 Based on the reception of this talk at the recent RubyConfAU, Sebastian is kindly coming up to Sydney to give an indepth on the particulars of event sourcing
 
 * Empathy Driven Development Part 1: Documentation - Shamim Jahandideh :: [@shamim_j](https://twitter.com/shamim_j)
