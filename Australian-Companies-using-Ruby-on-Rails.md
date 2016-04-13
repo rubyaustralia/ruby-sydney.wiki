@@ -41,7 +41,7 @@
 * [Cogent](http://www.cogent.co/)
 * [CoinJar](http://www.coinjar.com/)
 * [CultureAmp](http://www.cultureamp.com/)
-* [Classified Ad Ventures] (www.classifiedadventures.com/)
+* [Classified Ad Ventures] (http://www.classifiedadventures.com/)
 * [DiUS](http://dius.com.au/) (offices in Melbourne and Sydney)
 * [Envato](http://envato.com), About 40ish Rails/other devs across 3 product teams
 * [Ferocia](http://ferocia.com.au)
