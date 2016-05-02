@@ -37,6 +37,7 @@
 
 * [Aconex](http://www.aconex.com/), BidContender 
 * [Allori](http://allori.com.au), 3.4 Rails developers
+* [Avant Consulting](http://avant.consulting), IT consultants and developers for hire
 * [BlocksGlobal](http://www.blocksglobal.com)
 * [Cogent](http://www.cogent.co/)
 * [CoinJar](http://www.coinjar.com/)
