@@ -12,4 +12,4 @@ Hi all, Our first meet at Pivotal Labs! [Level 11, 155 Clarence St Sydney](https
 
 * How the Digital Transformation Office used Ruby to prototype GOV.AU - Catherine Jones :: [@cathjones0](https://twitter.com/cathjones0)
 
-* Resume as Code advanced - paulfioravanti :: [@paulfioravanti](https://twitter.com/paulfioravanti)
+* Resume as Code - Paul Fioravanti :: [@paulfioravanti](https://twitter.com/paulfioravanti)
