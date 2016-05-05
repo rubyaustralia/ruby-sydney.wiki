@@ -8,7 +8,7 @@ Hi all, Our first meet at Pivotal Labs! [Level 11, 155 Clarence St Sydney](https
 * Work Study Groups - Why it's worth learning new languages - Garrett Heinlen :: [@gogogarrett](https://twitter.com/gogogarrett) 
 
 **Lightning Talks -  5 minutes**
-* Triple shot advanced intermediate - simonhildebrandt :: [@simonhildebrandt](https://twitter.com/simonhildebrandt)
+* Triple shot advanced intermediate - Simon Hildebrandt :: [@apocraphilia](https://twitter.com/apocraphilia)
 
 * How the Digital Transformation Office used Ruby to prototype GOV.AU - catherine-jones :: [@catherine-jones](https://twitter.com/catherine-jones)
 
