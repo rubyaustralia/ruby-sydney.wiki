@@ -1,4 +1,4 @@
-## Tuesday, 10 May 2016 from 6:30 (for 7pm start) @ Pivotal Labs.
+## Tuesday, 10 May 2016 from 6:30 (for 7pm start) @ Pivotal Labs [Level 11, 155 Clarence St Sydney](https://goo.gl/maps/k6v9wdomLWF2)
 
 Hi all, Our first meet at Pivotal Labs!
 
