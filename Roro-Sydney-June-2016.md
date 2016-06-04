@@ -10,7 +10,7 @@ This month we're having a focus on Clean Code...
 **Presentations -  15 minutes**
 * Empathy Driven Development Part 2 - Shamim Jahandideh :: [@shamim_j ](https://twitter.com/shamim_j)
 
-* Clean code; Later == never - Mark Agbuya :: [@markagbuya](https://twitter.com/markagbuya)
+* Clean code; Later == Never - Mark Agbuya :: [@markagbuya](https://twitter.com/markagbuya)
 
 **Lightning Talks -  5 minutes**
 * When Naming Becomes a Blocker - Tracy Mu Sung :: [@tracymusung](https://twitter.com/tracymusung)
