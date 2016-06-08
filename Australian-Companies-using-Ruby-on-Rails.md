@@ -97,6 +97,7 @@
 * [Macquarie University] (http://units.mq.edu.au), 8 rails devs and 3 other internal Rails apps
 * [MarketBoomer](http://www.marketboomer.com.au), 8 devs all Rails
 * [MoZo](http://www.mozo.com.au)
+* [Ninefold](http://ninefold.com) - Platform suspended
 * [OneBigSwitch](http://www.onebigswitch.com.au)
 * [Oneflare](https://www.oneflare.com.au)
 * [OneShift]
