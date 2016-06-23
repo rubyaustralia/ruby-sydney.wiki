@@ -7,6 +7,7 @@
 * [Free Range Future](http://freerangefuture.com), a few rails developers
 * [Good Dog Design](http://www.gooddogdesign.com), 4 Rails developers
 * [Katalyst](http://katalyst.com.au)
+* [MindVision](http://mindvision.com.au), 8 Rails developers
 * [SeaLink](http://www.sealink.com.au), 5 Rails developers
 * [Shifty Jelly](http://blog.shiftyjelly.com/about)
 
