@@ -8,7 +8,7 @@ Join us again at the Pivotal Labs office at [Level 11, 155 Clarence St Sydney](h
 This month we have two long presentations lined up, with spots still open for lightning talks.
 
 **Presentations -  15 minutes**
-* RSpec Q and A - Jon Rowe :: [@JonRowe ]https://twitter.com/JonRowe)
+* RSpec Q and A - Jon Rowe :: [@JonRowe ](https://twitter.com/JonRowe)
 
 * Representing gender in your database - Lachie Cox :: [@lachiecox](https://twitter.com/lachiecox)
 
