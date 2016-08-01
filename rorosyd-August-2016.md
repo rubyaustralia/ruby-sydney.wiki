@@ -6,7 +6,7 @@
 
 * Exploring the Rake gem - Rudy Yazdi :: [@RudyYazdi](https://twitter.com/rudyyazdi)
 
-* Command Prompt - Greg McIntyre :: [@gregorymcintyre](https://twitter.com/gregmcintyre)
+* Tips on the command prompt - Greg McIntyre :: [@gregorymcintyre](https://twitter.com/gregmcintyre)
 
 **Lightning Talks -  5 minutes**
 * Security things you need to know about - Jono Yeong :: [@jonoyeong](https://twitter.com/jonoyeong)
