@@ -81,9 +81,12 @@
 * [ABC Shop](https://shop.abc.net.au/)
 * [ABC Active Memory](https://www.activememory.com/)
 * [AirService](https://www.airservice.com)
+* [AirTasker](https://www.airtasker.com/)
+* [Amaysim](https://www.amaysim.com.au/)
 * [Blake eLearning](http://dev.blake.com.au)
 * [Brand New Media](http://www.brandnewmedia.com.au)
 * [Bulletproof](http://bulletproof.net.au)
+* [Car Next Door](https://www.carnextdoor.com.au/)
 * [Fairfax](http://www.fairfaxmedia.com.au)
 * [FrontFoot](http://frontfoot.com.au)
 * [Fujitsu Australia Software Technology](http://fastware.com.au/)
@@ -93,6 +96,7 @@
 * [Issue](https://issue.by/) 3 Ruby dev, Cloud publishing in Rails, Mobile in Rubymotion
 * [JN Solutions](http://jnsolutions.com.au/)
 * [JobReady](http://www.jobready.com.au)
+* [Jora](https://www.jora.com/)
 * [Kinesis](http://kinesis.org)
 * [Kwela Solutions](http://www.kwelasolutions.com/)
 * [Macquarie University] (http://units.mq.edu.au), 8 rails devs and 3 other internal Rails apps
