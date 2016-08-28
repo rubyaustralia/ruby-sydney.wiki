@@ -8,4 +8,4 @@ From Drummer to Developer - career change experiences and some of my tips as a n
 
 Using rails console more effectively - Sameera Gayan :: [@sameera207](http://www.twitter.com/sameera207)
 
-From 1 to 6 - guide for self learner to become intermediate  - Wayne Chu :: [wayne5540](http://www.twitter.com/wayne5540)
+CSS Code Smell Sanitation - A more robust way to review CSS pull requests - Fiona Chan :: [@mobywale](http://www.twitter.com/mobywhale)
