@@ -15,7 +15,7 @@
 * [Ennova] (http://ennova.com.au/)
 * [Everyday Hero] (https://www.everydayhero.com/au/)
 * [eReserve](http://ereserve.com.au) Educational startup
-* [NetEngine](http://www.netengine.com.au), 10 rails developers
+* [NetEngine](http://www.netengine.com.au), Rails and JS shop with 17 rails developers
 * [Two Red Kites](http://tworedkites.com) A bunch of rails devs
 * [YourTutor](http://yourtutor.com.au) a couple of remote rails devs.
 * [MEDrefer](https://www.medrefer.com.au/)
