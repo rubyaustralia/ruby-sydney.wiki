@@ -4,8 +4,8 @@ Level 11, 155 Clarence St Sydney
 
 Presentations - 15 minutes
 
-Your Hackable Brain - Joshua Paling :: [@joshuapaling](http://www.twitter.com/joshuapaling)
-
 Writing functional code in ruby - Brenton Annan :: [@iliveinapark](http://www.twitter.com/iliveinapark)
+
+Your Hackable Brain - Joshua Paling :: [@joshuapaling](http://www.twitter.com/joshuapaling)
 
 A reading of a gem: Down a rabbit hole - Mark Turner :: [@paradisaeidae](http://www.twitter.com/paradisaeidae)
