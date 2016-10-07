@@ -6,6 +6,6 @@ Presentations - 15 minutes
 
 Writing functional code in ruby - Brenton Annan :: [@iliveinapark](http://www.twitter.com/iliveinapark)
 
-Your Hackable Brain - Joshua Paling :: [@joshuapaling](http://www.twitter.com/joshuapaling)
+Single sign-on: SAML and Ruby - Hugh Evans :: [@hughevans](http://www.twitter.com/hughevans)
 
 A reading of a gem: Down a rabbit hole - Mark Turner :: [@paradisaeidae](http://www.twitter.com/paradisaeidae)
