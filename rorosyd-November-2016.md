@@ -6,6 +6,6 @@ Presentations - 15 minutes each
 
 Building a simple GraphQL API in Rails - Wayne Chu :: [@wayne5540](http://www.github.com/wayne5540)
 
-AdvancedVim - Richard Heycock :: [@filterfish](http://www.twitter.com/filterfish)
+Tips on Advanced Vim - Richard Heycock :: [@filterfish](http://www.twitter.com/filterfish)
 
 Fixing Flickering Tests - How to find those annoying tests that randomly fail in your test suite - Qing Wu :: [@wiserfirst](http://www.twitter.com/wiserfirst)
