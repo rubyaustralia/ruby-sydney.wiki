@@ -3,8 +3,6 @@ If you're open to being a mentor, add your name below. Just to make it a bit mor
 {| 
 ! Name !! Location !! Availability !! Free !! Paid !! Swap !! Have !! Want !! Contact
 |- 
-| [https://onlinedevschool.com Jim OKelly] || Central Timezone || Daytime || No || Yes || &nbsp; || Ruby, Rails, Testing, Javascript, Coffeescript, HTML/CSS || &nbsp; || Via [https://onlinedevschool.com Online Dev School] or email (hello@onlinedevschool.com).
-|- 
 | [http://freelancing-gods.com Pat Allan] || Melbourne || &nbsp; || Yes || Yes || &nbsp; || Ruby, Rails, Testing, Sphinx || &nbsp; || Via [http://twitter.com/pat twitter] or email (pat at my domain dot com).
 |- 
 | [http://lindsaar.net Mikel Lindsaar] || Sydney || &nbsp; || Yes || Yes || &nbsp; || &nbsp; || &nbsp; || Via [http://twitter.com/raasdnil twitter] or email (mikel at my domain dot net).
@@ -55,5 +53,6 @@ If you're open to being a mentor, add your name below. Just to make it a bit mor
 
 |- 
 | [https://github.com/ZimbiX Brendan Weibrecht] || Melbourne || Some weeknights, some weekends || Yes || Yes || Yes || Linux, Ruby, Rails, Git, HAML/Slim, CoffeeScript, Sass, HTML, CSS, JavaScript, jQuery, UI/UX || Elixir, Node, Haskell, Scala, Rust || [https://twitter.com/ZimbiX @ZimbiX] or email brendan@weibrecht.net.au
-
+|-
+| [https://onlinedevschool.com Jim OKelly] || Central Timezone (USA) || Daytime || No || Yes || &nbsp; || Ruby, Rails, Testing, Javascript, Coffeescript, HTML/CSS || &nbsp; || Via [https://onlinedevschool.com Online Dev School] or email (hello@onlinedevschool.com).
 ||}
