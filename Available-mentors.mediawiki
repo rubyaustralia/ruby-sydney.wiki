@@ -3,7 +3,7 @@ If you're open to being a mentor, add your name below. Just to make it a bit mor
 {| 
 ! Name !! Location !! Availability !! Free !! Paid !! Swap !! Have !! Want !! Contact
 |- 
-| [http://freelancing-gods.com Pat Allan] || Melbourne || &nbsp; || Yes || Yes || &nbsp; || Ruby, Rails, Testing, Sphinx || &nbsp; || Via [http://twitter.com/pat twitter] or email (pat at my domain dot com).
+| [http://freelancing-gods.com Pat Allan] || Melbourne || Rarely at the moment || Sometimes || Yes || &nbsp; || Ruby, Rails, Testing, Sphinx || &nbsp; || Via [http://twitter.com/pat twitter] or email (pat at my domain dot com).
 |- 
 | [http://lindsaar.net Mikel Lindsaar] || Sydney || &nbsp; || Yes || Yes || &nbsp; || &nbsp; || &nbsp; || Via [http://twitter.com/raasdnil twitter] or email (mikel at my domain dot net).
 |- 
