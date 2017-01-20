@@ -5,7 +5,7 @@ Come to our special Valentine's Day edition of RoroSyd! Just kidding, it's like 
 
 **Presentations -  15 minutes**
 
-*Is your application hacker-proof? Secure coding to the rescue! - Nina Juliadotter :: [@juliadotter](https://twitter.com/juliadotter)
+* Is your application hacker-proof? Secure coding to the rescue! - Nina Juliadotter :: [@juliadotter](https://twitter.com/juliadotter)
 
 * Best Practices To Scale Your Dev Team - Sara
 
