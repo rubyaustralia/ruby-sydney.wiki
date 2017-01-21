@@ -99,6 +99,7 @@
 * [JobReady](http://www.jobready.com.au)
 * [Jora](https://www.jora.com/)
 * [Kinesis](http://kinesis.org)
+* [Kore](http://kore.digital/custom-startup/#intro)
 * [Kwela Solutions](http://www.kwelasolutions.com/)
 * [Loan Market](https://www.loanmarket.com.au/)
 * [Macquarie University] (http://units.mq.edu.au), 8 rails devs and 3 other internal Rails apps
