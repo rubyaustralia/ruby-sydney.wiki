@@ -115,7 +115,7 @@
 * [Red Ant - Sydney Rails development agency](http://redant.com.au)
 * [reinteractive](http://reinteractive.net) 15 Rails devs - Australia wide Rails Dev and Ops
 * [Search Academy](http://www.searchacademy.com.au)
-* [Sentia](http://sentia.com.au) 
+* [Sentia](http://sentia.com.au) 15+ Rails devs
 * [Terem Technologies](http://terem.com.au)
 * [Trineo](http://trineo.com)
 * [TuShare](http://www.tushare.com) - Now Closed
