@@ -9,7 +9,7 @@ If you're open to being a mentor, add your name below. Just to make it a bit mor
 |- 
 | [http://ivanvanderbyl.github.com Ivan Vanderbyl] || Melbourne || Available sometimes || Yes || Yes || &nbsp; || Ruby, Rails, Ember.js, Testing, Interaction Design || &nbsp; || Via [http://twitter.com/ivanvanderbyl Twitter].
 |- 
-| [http://pythonic.com.au/ Nicholas Jefferson] || &nbsp; || &nbsp; || &nbsp; || Yes || Yes || PostgreSQL, Ruby || * || Via email (nicholas at my domain dot com dot au).
+| [http://pythonic.com.au/ Nicholas Jefferson] || &nbsp; || &nbsp; || &nbsp; || Yes || Yes || PostgreSQL, Ruby ||  || Via email (nicholas at my domain dot com dot au).
 |- 
 | [http://taylorluk.com Taylor Luk] || &nbsp; || &nbsp; || Yes || Yes || &nbsp; || Ruby, Javascript, HTML, UI/UX, Architecture, Startup || &nbsp; || Via [http://twitter.com/taylor_luk twitter] or email (me at taylorluk.com)
 |-
@@ -55,4 +55,8 @@ If you're open to being a mentor, add your name below. Just to make it a bit mor
 | [https://github.com/ZimbiX Brendan Weibrecht] || Melbourne || Some weeknights, some weekends || Yes || Yes || Yes || Linux, Ruby, Rails, Git, HAML/Slim, CoffeeScript, Sass, HTML, CSS, JavaScript, jQuery, UI/UX || Elixir, Node, Haskell, Scala, Rust || [https://twitter.com/ZimbiX @ZimbiX] or email brendan@weibrecht.net.au
 |-
 | [https://onlinedevschool.com Jim OKelly] || Central Timezone (USA) || Daytime || No || Yes || &nbsp; || Ruby, Rails, Testing, Javascript, Coffeescript, HTML/CSS || &nbsp; || Via [https://onlinedevschool.com Online Dev School] or email (hello@onlinedevschool.com).
-||}
+
+|- 
+| [https://github.com/tancnle Tan Le] || Melbourne || Evenings || Yes || Yes || &nbsp; || Ruby, Rails, Testing, Javascript || &nbsp; || Via [http://twitter.com/tancnle twitter] or email (tanle.oz at gmail dot com).
+
+|}
