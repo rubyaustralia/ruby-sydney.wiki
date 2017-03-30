@@ -3,7 +3,7 @@
 
 This month we've got a mix of tech and soft topics
 
-**Presentations **
+**Presentations**
 
 * Connecting with Others - on the topic of growing and maintaining a healthy tech community, Lucy Bain gave this talk as the Keynote at NZ's Python Conference last year - Lucy Bain :: [@lucykbain](https://twitter.com/lucykbain)
 
