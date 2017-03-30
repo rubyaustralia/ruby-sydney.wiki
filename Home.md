@@ -28,11 +28,7 @@ Welcome! If you're wanting to request or submit a presentation for RoRO meetup, 
 * **[[rorosyd August 2014|roro-sydney-august-2014]]**
 * **[[rorosyd July 2014|roro-sydney-july-2014]]**
 * **[[rorosyd Hack Night info|rorosyd hack night]]**
-* **[[Melbourne-Ruby-Hack-Nights]]**
-* **[[Melbourne-Ruby-for-Newbies-night]]**
-* **[[Melbourne-Games-Night]]**
 * **[[Aussie companies using Ruby on Rails|Australian-Companies-using-Ruby-on-Rails]]**
-* [[Rails buglist|bug list]]
 * [[Get a Mentor / Be a Mentor|mentoring]] ([[Available Mentors]])
 * [[tips for giving a talk]]
 * **[[roro presentation videos]]**
