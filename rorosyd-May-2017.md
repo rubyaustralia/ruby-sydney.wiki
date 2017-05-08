@@ -11,7 +11,7 @@ Start thinking of your post-roro catchup venue - Rivareno is too far. I'm thinki
 **Presentations -  15 minutes**
 * API Gateways - Richard Heycock :: [@filterfish](https://twitter.com/filterfish)
 
-* DGraph - Graph Database serving GraphQL - Sung Won Cho :: [@mikeswcho](https://twitter.com/mikeswcho)
+* Using Dgraph in Rails - Dgraph database with GraphQL - Sung Won Cho :: [@mikeswcho](https://twitter.com/mikeswcho)
 
 **Lightning Talk**
 * The Repository Pattern in Rails- Robert Gravina :: [@robertgravina](https://twitter.com/robertgravina)
