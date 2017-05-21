@@ -6,6 +6,6 @@ Level 11, 155 Clarence St Sydney
 
 **"What the Functional? (What, Why, How)** - Rob Howard :: [@damncabbage](https://twitter.com/damncabbage) 
 
-**Raspberry flavoured Ruby - Rob Cornish** :: [@robcornish](https://twitter.com/robcornish)
+**Raspberry flavoured Ruby** - Rob Cornish :: [@robcornish](https://twitter.com/robcornish)
 
 **Server-side split testing** - Nick Hibberd :: 
