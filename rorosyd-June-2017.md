@@ -1,8 +1,8 @@
-# Tuesday, 11 October 2016 from 6:00 (for 6:30pm start) @ Pivotal Labs
+## Tuesday, 11 October 2016 from 6:00 (for 6:30pm start) @ Pivotal Labs
 
 Level 11, 155 Clarence St Sydney
 
-## Presentations - 15 minutes
+### Presentations - 15 minutes
 
 **"What the Functional? (What, Why, How)** - Rob Howard :: [@damncabbage](https://twitter.com/damncabbage) 
 
