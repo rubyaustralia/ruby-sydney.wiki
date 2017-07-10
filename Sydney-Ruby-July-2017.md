@@ -8,4 +8,4 @@ Level 11, 155 Clarence St Sydney
 
 **MiniTest and Fixtures** - Jenny Nguyen :: [@knockycode](https://twitter.com/knockycode)
 
-**!Operators -  A shallow dive into what they are and where they come from ** - Kath Fleischer
+**!Operators -  A shallow dive into what they are and where they come from** - Kath Fleischer
