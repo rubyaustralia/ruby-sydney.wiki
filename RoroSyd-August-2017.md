@@ -12,4 +12,18 @@ The way it will work is: on arrival, you will write your name and talk idea on a
 
 Of course, we won't force you to talk. Particularly if you're new, or not comfortable with public speaking, it's OK to opt-out. But if you're a regular, we'd like you to come with a short talk prepared!
 
-Looking forward to seeing you all!
+We're looking forward to hearing from a variety of people on the night - so please think of anything you've found fun and/or useful, interesting, strange or helpful - and come and tell us all about it!
+
+Ideas might be:
+
+ - gems you use
+
+ - weird bugs you've discovered
+
+ - workflows or tools you like
+
+ - things you've made
+
+ - summaries of awesome talks you've seen elsewhere
+
+Looking forward to seeing you all there!
