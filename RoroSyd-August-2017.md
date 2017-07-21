@@ -8,11 +8,11 @@ It will also have the same great food and drinks you've come to love (and take a
 
 But that's where the similarities will end - because this August, we're adding the element of **surprise** to the event, and having our Mystery Lightning talks.
 
-The way it will work is: on arrival, you will write your name and talk idea on a piece of paper which we will put in a hat. Then over the course of the night we will draw names out of the hat to present.
+The way it will work is: on arrival, you will write your name and talk idea on a piece of paper which we will put in a hat. Then over the course of the night we will draw names out of the hat to present. Talks will be limited to **five minutes** in length.
 
 Of course, we won't force you to talk. Particularly if you're new, or not comfortable with public speaking, it's OK to opt-out. But if you're a regular, or an awesome generous person, we'd like you to come with a short talk prepared!
 
-**Ideas might be:**
+### Ideas might be:
 
  - gems you use
 
