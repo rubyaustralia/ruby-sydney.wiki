@@ -10,7 +10,7 @@ But that's where the similarities will end - because this August, we're adding t
 
 The way it will work is: on arrival, you will write your name and talk idea on a piece of paper which we will put in a hat. Then over the course of the night we will draw names out of the hat to present.
 
-Of course, we won't force you to talk. Particularly if you're new, or not comfortable with public speaking, it's OK to opt-out. But if you're a regular, we'd like you to come with a short talk prepared!
+Of course, we won't force you to talk. Particularly if you're new, or not comfortable with public speaking, it's OK to opt-out. But if you're a regular, or an awesome generous person, we'd like you to come with a short talk prepared!
 
 **Ideas might be:**
 
@@ -26,4 +26,4 @@ Of course, we won't force you to talk. Particularly if you're new, or not comfor
 
 Your talk doesn't have to be perfect or polished - you don't even need to use slides if you don't want to.
 
-We're looking forward to hearing from a variety of people on the night - so please think of anything you've found fun and/or useful, interesting, strange or helpful - and come and tell us all about it!
+We're looking forward to hearing from a variety of people on the night, so please think of anything you've found fun, useful, interesting, strange or helpful, and come and tell us all about it!
