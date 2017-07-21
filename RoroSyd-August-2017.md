@@ -12,3 +12,4 @@ The way it will work is: on arrival, you will write your name and talk idea on a
 
 Of course, we won't force you to talk. Particularly if you're new, or not comfortable with public speaking, it's OK to opt-out. But if you're a regular, we'd like you to come with a short talk prepared!
 
+Looking forward to seeing you all!
