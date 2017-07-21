@@ -30,3 +30,5 @@ Of course, we won't force you to talk. Particularly if you're new, or not comfor
 Your talk doesn't have to be perfect or polished - you don't even need to use slides if you don't want to.
 
 We're looking forward to hearing from a variety of people on the night, so please think of anything you've found fun, useful, interesting, strange or helpful, and come and tell us all about it!
+
+Then afterwards let's go and chat about it all at the pub or, if you can hack it, gelato.
