@@ -4,8 +4,9 @@ From 6:00 (for 6:30pm start) @ Pivotal Labs
 
 
 **Presentations -  15 minutes**
-* A Pull Request Has Been Submitted - Paulo Anchetta :: [@pauloanchetta](https://twitter.com/pauloancheta) 
+* A Pull Request Has Been Submitted - Paulo Ancheta :: [@pauloancheta](https://twitter.com/pauloancheta) 
 
-* Ruby Newbie - Bianca Power :: [@](https://twitter.com/)
+* Ruby Newbie - Bianca Power :: [@20by31](https://twitter.com/20by31)
 
-We're still looking for a lightning talk volunteer. 
+
+If you would like to give a lightning talk for October, please hit us up on our [issues page](https://github.com/rails-oceania/roro/issues) or shoot us an email at rorosydmeetup@gmail.com
