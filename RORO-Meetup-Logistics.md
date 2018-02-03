@@ -2,7 +2,7 @@
 
 ## Details
 
-- Meetup page: [Meetup page][]
+- [Meetup page][]
 - Location: [Pivotal Labs Sydney][] (Level 11)
 - Attendees will being arriving at 6:00, but at least one organiser will arrive by 5:30pm or earlier for venue setup and receipt of catering
 
