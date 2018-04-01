@@ -43,7 +43,7 @@
 ### Microphones
 - We're currently utilising both mics provided by Pivotal
 
-### Connector cords (HDMI, Lightning)
+### Connector cords (HDMI, Lightning, USB-C)
 - Pivotal currently provides an HDMI cord and lightning adapter at the lectern that we use for presenter computers.
 
 ## Other details
