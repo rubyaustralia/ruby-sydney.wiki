@@ -10,4 +10,4 @@
 
 ## **Lightning Talks - 5 minutes**
 - **When Sorry seems to the hardest Word** - _Catherine Jones_ :: [@cathjones0](https://twitter.com/cathjones0)
-- **Exercism: Nucleotide Count** - _Donna Zhou_ :: [@dancingTeeth](https://twitter.com/dancingTeeth)
+- **Exercism: Nucleotide Count** - _Donna Zhou_ :: [@failscasts](https://twitter.com/failscasts)
