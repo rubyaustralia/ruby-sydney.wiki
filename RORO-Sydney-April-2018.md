@@ -9,5 +9,5 @@
 - **Remote Work - lessons learned** - _Peter Sumskas_ :: [@brushbox](https://twitter.com/brushbox)
 
 ## **Lightning Talks - 5 minutes**
-- **When Sorry seems to the hardest Word** - _Catherine Jones_ :: [@cathjones0](https://twitter.com/cathjones0)
+- **When Sorry seems to be the hardest Word** - _Catherine Jones_ :: [@cathjones0](https://twitter.com/cathjones0)
 - **Exercism: Nucleotide Count** - _Donna Zhou_ :: [@failscasts](https://twitter.com/failscasts)
