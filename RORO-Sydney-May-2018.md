@@ -11,3 +11,4 @@
 ## **Lightning Talks - 5 minutes**
 - **Don't be so hard on yourself, Dummy!** - _Tracy Mu Sung_ :: [@TracyMuSung](https://twitter.com/TracyMuSung)
 - **Exercism: Roman Numerals** - _Mathew Button_
+- **Exercism: Rail Fence Cipher** - _Rob Cornish_ :: [@robcornish](https://twitter.com/robcornish)
