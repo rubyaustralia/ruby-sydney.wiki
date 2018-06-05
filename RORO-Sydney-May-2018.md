@@ -1,14 +1,12 @@
-# Tuesday, 8 May 2018
+# Tuesday, 12 June 2018
 - From 6:00 (for 6:30pm start) @ Airtasker 
 - [Level 3, 71 York St, Sydney](https://goo.gl/maps/dADqL1QY5Hp)
-- [Meetup page](https://www.meetup.com/Ruby-On-Rails-Oceania-Sydney/events/248715680/)
+- [Meetup page](https://www.meetup.com/Ruby-On-Rails-Oceania-Sydney/events/rxmjspyxjbqb/)
 
 
 ## **Presentations - 15 minutes**
-- **My Ruby Story - From political cartooning and animation to ruby developer** - _Lee Sheppard_ :: [@leesheppard](https://twitter.com/leesheppard) 
-- **Smaller is always better** - _Phil Nash_ :: [@philnash](https://twitter.com/philnash)
+- **Integrating elm into a rails app** - _Nick Hibberd_ 
 
 ## **Lightning Talks - 5 minutes**
-- **Don't be so hard on yourself, Dummy!** - _Tracy Mu Sung_ :: [@TracyMuSung](https://twitter.com/TracyMuSung)
-- **Exercism: Roman Numerals** - _Mathew Button_
-- **Exercism: Rail Fence Cipher** - _Rob Cornish_ :: [@robcornish](https://twitter.com/robcornish)
+- **When Sorry seems to the hardest Word** - _Cath Jones_ :: [@cathjones0](https://twitter.com/cathjones0)
+- **Exercism: Grade School** - _TBD_
