@@ -5,8 +5,9 @@
 
 
 ## **Presentations - 15 minutes**
-- **Integrating elm into a rails app** - _Nick Hibberd_ 
+- **Integrating elm into a rails app** - _Nick Hibberd_
+- **Blocks, Procs and Lambdas** - _Rob Howard_ :: [@damncabbage](https://twitter.com/damncabbage) 
 
 ## **Lightning Talks - 5 minutes**
 - **When Sorry seems to the hardest Word** - _Cath Jones_ :: [@cathjones0](https://twitter.com/cathjones0)
-- **Exercism: Grade School** - _TBD_
+- **Exercism: Grade School** - _Paul Fioravanti_ :: [@paulfioravanti](https://twitter.com/paulfioravanti)
