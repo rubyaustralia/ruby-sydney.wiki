@@ -10,4 +10,4 @@
 
 ## **Lightning Talks - 5 minutes**
 - **Learn to teach a Junior Developer** - _Jenny Nguyen_ :: [@knockycode](https://twitter.com/knockycode)
-- **Exercism: Accumulate** - _Yilmaz Gunduzalp_
+- **Exercism: Accumulate** - _Yilmaz Gunduzalp_ :: [@WebDevOs](https://twitter.com/WebDevOs)
