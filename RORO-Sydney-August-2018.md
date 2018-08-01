@@ -6,6 +6,7 @@
 
 ## **Presentations - 15 minutes**
 - **Successfully Outsourcing an Offshore ROR Team** - _Costa Koulis_ :: [@costakoulis](https://twitter.com/costakoulis)
+- **Breadth First Analysis** - _John Coote_ :: [@johnofsydney](https://twitter.com/johnofsydney)
 
 ## **Lightning Talks - 5 minutes**
 - **Fun with Enumerator** - _Aidan Samuel_ :: [@cyclotron3k](https://twitter.com/cyclotron3k)
